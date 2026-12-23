@@ -1,0 +1,39 @@
+combination,intersection,cohort,reports
+1000000,"Common adverse effects
+excluding neurologic/cognitive terms",iih,23
+0000001,Hematologic / hypersensitivity,iih,2
+0100000,Metabolic / electrolyte,glaucoma,16
+0100000,Metabolic / electrolyte,iih,43
+1100000,"Common adverse effects
+excluding neurologic/cognitive terms + Metabolic / electrolyte",iih,2
+1000000,"Common adverse effects
+excluding neurologic/cognitive terms",glaucoma,33
+0010000,Renal,iih,8
+1000100,"Common adverse effects
+excluding neurologic/cognitive terms + Neurologic / cognitive",glaucoma,5
+0010000,Renal,glaucoma,4
+1100000,"Common adverse effects
+excluding neurologic/cognitive terms + Metabolic / electrolyte",glaucoma,3
+0001000,Pregnancy related,iih,12
+1000010,"Common adverse effects
+excluding neurologic/cognitive terms + Ocular",glaucoma,2
+0110000,Metabolic / electrolyte + Renal,glaucoma,11
+1100100,"Common adverse effects
+excluding neurologic/cognitive terms + Metabolic / electrolyte + Neurologic / cognitive",glaucoma,1
+1000100,"Common adverse effects
+excluding neurologic/cognitive terms + Neurologic / cognitive",iih,2
+1000010,"Common adverse effects
+excluding neurologic/cognitive terms + Ocular",iih,2
+1110000,"Common adverse effects
+excluding neurologic/cognitive terms + Metabolic / electrolyte + Renal",glaucoma,2
+0000100,Neurologic / cognitive,glaucoma,3
+1010000,"Common adverse effects
+excluding neurologic/cognitive terms + Renal",glaucoma,2
+0000001,Hematologic / hypersensitivity,glaucoma,1
+0000010,Ocular,glaucoma,3
+0000010,Ocular,iih,1
+0110000,Metabolic / electrolyte + Renal,iih,1
+0001000,Pregnancy related,glaucoma,2
+0000100,Neurologic / cognitive,iih,1
+1100100,"Common adverse effects
+excluding neurologic/cognitive terms + Metabolic / electrolyte + Neurologic / cognitive",iih,1

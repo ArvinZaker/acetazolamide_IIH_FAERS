@@ -1,0 +1,6 @@
+group,pregnancy_neonatal,reports,events
+acetazolamide_IIH,FALSE,243,31
+acetazolamide_glaucoma,FALSE,261,51
+topiramate_IIH,FALSE,88,5
+acetazolamide_IIH,TRUE,35,0
+acetazolamide_glaucoma,TRUE,2,0

@@ -1,0 +1,5 @@
+cohort,covariate,missing_reports,total_reports,missing_percent
+glaucoma,age,41,263,15.5893536121673
+iih,age,74,278,26.6187050359712
+glaucoma,sex,34,263,12.9277566539924
+iih,sex,50,278,17.9856115107914

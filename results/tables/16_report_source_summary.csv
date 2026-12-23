@@ -1,0 +1,55 @@
+cohort,denominator,source_measure,reports,percent
+altitude,61,Populated DEMO literature reference,35,57.3770491803279
+altitude,61,RPSR code LIT,0,0
+altitude,61,Either literature indicator,35,57.3770491803279
+altitude,61,Any RPSR code,7,11.4754098360656
+altitude,61,RPSR code CSM,6,9.83606557377049
+altitude,61,RPSR code FGN,1,1.63934426229508
+altitude,61,RPSR code HP,1,1.63934426229508
+altitude,61,RPSR code UF,0,0
+altitude,61,No RPSR row,54,88.5245901639344
+glaucoma,263,Populated DEMO literature reference,150,57.0342205323194
+glaucoma,263,RPSR code LIT,0,0
+glaucoma,263,Either literature indicator,150,57.0342205323194
+glaucoma,263,Any RPSR code,22,8.36501901140684
+glaucoma,263,RPSR code CSM,7,2.66159695817491
+glaucoma,263,RPSR code FGN,2,0.760456273764259
+glaucoma,263,RPSR code HP,15,5.70342205323194
+glaucoma,263,RPSR code UF,0,0
+glaucoma,263,No RPSR row,241,91.6349809885932
+iih,278,Populated DEMO literature reference,180,64.7482014388489
+iih,278,RPSR code LIT,0,0
+iih,278,Either literature indicator,180,64.7482014388489
+iih,278,Any RPSR code,15,5.39568345323741
+iih,278,RPSR code CSM,9,3.23741007194245
+iih,278,RPSR code FGN,0,0
+iih,278,RPSR code HP,6,2.15827338129496
+iih,278,RPSR code UF,1,0.359712230215827
+iih,278,No RPSR row,263,94.6043165467626
+missing,116,Populated DEMO literature reference,19,16.3793103448276
+missing,116,RPSR code LIT,0,0
+missing,116,Either literature indicator,19,16.3793103448276
+missing,116,Any RPSR code,12,10.3448275862069
+missing,116,RPSR code CSM,4,3.44827586206897
+missing,116,RPSR code FGN,0,0
+missing,116,RPSR code HP,8,6.89655172413793
+missing,116,RPSR code UF,0,0
+missing,116,No RPSR row,104,89.6551724137931
+other_known,633,Populated DEMO literature reference,442,69.826224328594
+other_known,633,RPSR code LIT,3,0.4739336492891
+other_known,633,Either literature indicator,445,70.3001579778831
+other_known,633,Any RPSR code,28,4.42338072669826
+other_known,633,RPSR code CSM,16,2.52764612954186
+other_known,633,RPSR code FGN,4,0.631911532385466
+other_known,633,RPSR code HP,12,1.8957345971564
+other_known,633,RPSR code UF,0,0
+other_known,633,No RPSR row,605,95.5766192733017
+unknown,143,Populated DEMO literature reference,70,48.951048951049
+unknown,143,RPSR code LIT,0,0
+unknown,143,Either literature indicator,70,48.951048951049
+unknown,143,Any RPSR code,3,2.0979020979021
+unknown,143,RPSR code CSM,1,0.699300699300699
+unknown,143,RPSR code FGN,0,0
+unknown,143,RPSR code HP,2,1.3986013986014
+unknown,143,RPSR code UF,0,0
+unknown,143,No RPSR row,140,97.9020979020979

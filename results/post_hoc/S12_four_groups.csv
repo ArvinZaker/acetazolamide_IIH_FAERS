@@ -1,0 +1,41 @@
+group,outcome,events,reports,percent
+acet_only,Primary composite,27,237,11.3924050632911
+acet_only,Common adverse effects excluding cognitive terms,27,237,11.3924050632911
+acet_only,Neurologic or cognitive events,2,237,0.843881856540084
+acet_only,Metabolic or electrolyte events,41,237,17.2995780590717
+acet_only,Renal events,9,237,3.79746835443038
+acet_only,Hepatic events,0,237,0
+acet_only,Hematologic or hypersensitivity events,1,237,0.421940928270042
+acet_only,Ocular events,2,237,0.843881856540084
+acet_only,Pregnancy-related events,11,237,4.64135021097046
+acet_only,Product-use events,0,237,0
+acet_with_topi,Primary composite,4,41,9.75609756097561
+acet_with_topi,Common adverse effects excluding cognitive terms,3,41,7.31707317073171
+acet_with_topi,Neurologic or cognitive events,2,41,4.87804878048781
+acet_with_topi,Metabolic or electrolyte events,6,41,14.6341463414634
+acet_with_topi,Renal events,0,41,0
+acet_with_topi,Hepatic events,0,41,0
+acet_with_topi,Hematologic or hypersensitivity events,1,41,2.4390243902439
+acet_with_topi,Ocular events,1,41,2.4390243902439
+acet_with_topi,Pregnancy-related events,1,41,2.4390243902439
+acet_with_topi,Product-use events,0,41,0
+topi_only,Primary composite,5,45,11.1111111111111
+topi_only,Common adverse effects excluding cognitive terms,5,45,11.1111111111111
+topi_only,Neurologic or cognitive events,1,45,2.22222222222222
+topi_only,Metabolic or electrolyte events,0,45,0
+topi_only,Renal events,5,45,11.1111111111111
+topi_only,Hepatic events,0,45,0
+topi_only,Hematologic or hypersensitivity events,0,45,0
+topi_only,Ocular events,0,45,0
+topi_only,Pregnancy-related events,0,45,0
+topi_only,Product-use events,6,45,13.3333333333333
+topi_with_acet,Primary composite,0,43,0
+topi_with_acet,Common adverse effects excluding cognitive terms,0,43,0
+topi_with_acet,Neurologic or cognitive events,0,43,0
+topi_with_acet,Metabolic or electrolyte events,4,43,9.30232558139535
+topi_with_acet,Renal events,2,43,4.65116279069768
+topi_with_acet,Hepatic events,0,43,0
+topi_with_acet,Hematologic or hypersensitivity events,0,43,0
+topi_with_acet,Ocular events,0,43,0
+topi_with_acet,Pregnancy-related events,0,43,0
+topi_with_acet,Product-use events,1,43,2.32558139534884

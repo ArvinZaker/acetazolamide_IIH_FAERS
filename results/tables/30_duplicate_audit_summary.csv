@@ -1,0 +1,11 @@
+matching_rule,measure,value
+event_date,primary_cohort_reports,541
+event_date,eligible_for_exact_fingerprint,57
+event_date,candidate_clusters,5
+event_date,reports_in_candidate_clusters,11
+event_date,distinct_cases_in_candidate_clusters,11
+identical_event_terms,primary_cohort_reports,541
+identical_event_terms,eligible_for_exact_fingerprint,253
+identical_event_terms,candidate_clusters,13
+identical_event_terms,reports_in_candidate_clusters,30
+identical_event_terms,distinct_cases_in_candidate_clusters,30

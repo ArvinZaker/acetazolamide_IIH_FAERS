@@ -1,0 +1,13 @@
+group,measure,reports,total_reports
+acetazolamide_IIH,amount_and_unit,150,278
+acetazolamide_IIH,frequency,79,278
+acetazolamide_IIH,route,233,278
+acetazolamide_IIH,daily_dose,64,278
+topiramate_IIH,amount_and_unit,39,88
+topiramate_IIH,frequency,24,88
+topiramate_IIH,route,77,88
+topiramate_IIH,daily_dose,22,88
+acetazolamide_glaucoma,amount_and_unit,168,263
+acetazolamide_glaucoma,frequency,75,263
+acetazolamide_glaucoma,route,226,263
+acetazolamide_glaucoma,daily_dose,65,263

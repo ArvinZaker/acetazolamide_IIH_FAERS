@@ -1,0 +1,3 @@
+analysis,matching_rule,flagged_clusters,excluded_reports,iih_reports,iih_events,glaucoma_reports,glaucoma_events,difference_pp,difference_lcl_pp,difference_ucl_pp,odds_ratio,fisher_p
+one report per candidate cluster,event_date,5,6,278,31,257,48,-7.52596366486577,-13.634265899853,-1.49217429098682,0.546474358974358,0.0149746387335879
+one report per candidate cluster,identical_event_terms,13,17,269,31,255,49,-7.69152270573657,-13.908980699402,-1.51583411916956,0.547590464757332,0.0153023326727464

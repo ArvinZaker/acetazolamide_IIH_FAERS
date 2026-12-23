@@ -1,0 +1,35 @@
+label_item,pt,acet_all,topi_all,acet_only,topi_only
+Paresthesia,PARAESTHESIA,11,1,11,1
+Paresthesia,PARAESTHESIA ORAL,0,1,0,1
+Anorexia,DECREASED APPETITE,2,0,2,0
+Weight loss,WEIGHT DECREASED,3,0,3,0
+Weight loss,ABNORMAL LOSS OF WEIGHT,1,0,1,0
+Fatigue,FATIGUE,7,2,5,2
+Dizziness,DIZZINESS,7,1,6,1
+Somnolence,SOMNOLENCE,4,0,2,0
+Abnormal vision,VISION BLURRED,1,0,1,0
+Abnormal vision,VISUAL IMPAIRMENT,2,0,1,0
+Fever,PYREXIA,2,0,2,0
+Difficulty with memory,MEMORY IMPAIRMENT,3,0,1,0
+Difficulty with memory,AMNESIA,1,0,0,0
+Taste perversion,DYSGEUSIA,3,0,3,0
+Taste perversion,TASTE DISORDER,1,0,1,0
+Diarrhea,DIARRHOEA,3,1,2,1
+Hypoesthesia,HYPOAESTHESIA,4,1,4,1
+Hypoesthesia,HYPOAESTHESIA ORAL,1,1,1,1
+Nausea,NAUSEA,9,2,9,2
+Abdominal pain,ABDOMINAL PAIN,1,0,1,0
+Abdominal pain,ABDOMINAL PAIN UPPER,1,0,0,0
+Abdominal pain,ABDOMINAL PAIN LOWER,1,0,1,0
+Cognitive dysfunction (5.6),COGNITIVE DISORDER,1,1,1,1
+Cognitive dysfunction (5.6),CONFUSIONAL STATE,1,0,1,0
+Cognitive dysfunction (5.6),DISTURBANCE IN ATTENTION,0,0,0,0
+Cognitive dysfunction (5.6),BRAIN FOG,1,0,0,0
+Cognitive dysfunction (5.6),THINKING ABNORMAL,1,0,1,0
+Depression or mood (5.6),DEPRESSION,1,0,1,0
+Depression or mood (5.6),MOOD ALTERED,3,0,2,0
+Depression or mood (5.6),MOOD SWINGS,1,0,1,0
+Kidney stones (5.15),NEPHROLITHIASIS,2,3,2,1
+"Suicidal behaviour (5.5), sensitivity only",SUICIDAL IDEATION,1,1,1,1
+"Suicidal behaviour (5.5), sensitivity only",SUICIDE ATTEMPT,0,5,0,5
+"Suicidal behaviour (5.5), sensitivity only",INTENTIONAL SELF-INJURY,0,4,0,4

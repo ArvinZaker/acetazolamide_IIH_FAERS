@@ -1,0 +1,257 @@
+                    contrast                    analysis        term
+                      <char>                      <char>      <char>
+ 1: primary_acet_vs_topi_IIH    complete_case_unadjusted (Intercept)
+ 2: primary_acet_vs_topi_IIH    complete_case_unadjusted     exposed
+ 3: primary_acet_vs_topi_IIH           complete_case_age (Intercept)
+ 4: primary_acet_vs_topi_IIH           complete_case_age     exposed
+ 5: primary_acet_vs_topi_IIH           complete_case_age  age_decade
+ 6: primary_acet_vs_topi_IIH           complete_case_sex (Intercept)
+ 7: primary_acet_vs_topi_IIH           complete_case_sex     exposed
+ 8: primary_acet_vs_topi_IIH           complete_case_sex      female
+ 9: primary_acet_vs_topi_IIH       complete_case_age_sex (Intercept)
+10: primary_acet_vs_topi_IIH       complete_case_age_sex     exposed
+11: primary_acet_vs_topi_IIH       complete_case_age_sex  age_decade
+12: primary_acet_vs_topi_IIH       complete_case_age_sex      female
+13: primary_acet_vs_topi_IIH                   age_30_60 (Intercept)
+14: primary_acet_vs_topi_IIH                   age_30_60     exposed
+15: primary_acet_vs_topi_IIH                   age_30_60  age_decade
+16: primary_acet_vs_topi_IIH                   age_30_60      female
+17: primary_acet_vs_topi_IIH  exclude_pregnancy_neonatal (Intercept)
+18: primary_acet_vs_topi_IIH  exclude_pregnancy_neonatal     exposed
+19: primary_acet_vs_topi_IIH  exclude_pregnancy_neonatal  age_decade
+20: primary_acet_vs_topi_IIH  exclude_pregnancy_neonatal      female
+21: primary_acet_vs_topi_IIH exclude_other_drug_any_role (Intercept)
+22: primary_acet_vs_topi_IIH exclude_other_drug_any_role     exposed
+23: primary_acet_vs_topi_IIH exclude_other_drug_any_role  age_decade
+24: primary_acet_vs_topi_IIH exclude_other_drug_any_role      female
+25: primary_acet_vs_topi_IIH          exclude_literature (Intercept)
+26: primary_acet_vs_topi_IIH          exclude_literature     exposed
+27: primary_acet_vs_topi_IIH          exclude_literature  age_decade
+28: primary_acet_vs_topi_IIH          exclude_literature      female
+                    contrast                    analysis        term
+                      <char>                      <char>      <char>
+    model_converged model_iterations model_ll_change model_max_score
+             <lgcl>            <int>           <num>           <num>
+ 1:            TRUE                7   -1.421085e-14    7.327472e-15
+ 2:            TRUE                7   -1.421085e-14    7.327472e-15
+ 3:            TRUE                6    9.914913e-11    2.241172e-06
+ 4:            TRUE                6    9.914913e-11    2.241172e-06
+ 5:            TRUE                6    9.914913e-11    2.241172e-06
+ 6:            TRUE                9    0.000000e+00    1.228152e-09
+ 7:            TRUE                9    0.000000e+00    1.228152e-09
+ 8:            TRUE                9    0.000000e+00    1.228152e-09
+ 9:            TRUE                9    4.689582e-13    2.870409e-07
+10:            TRUE                9    4.689582e-13    2.870409e-07
+11:            TRUE                9    4.689582e-13    2.870409e-07
+12:            TRUE                9    4.689582e-13    2.870409e-07
+13:            TRUE                7    2.744827e-11    2.295083e-06
+14:            TRUE                7    2.744827e-11    2.295083e-06
+15:            TRUE                7    2.744827e-11    2.295083e-06
+16:            TRUE                7    2.744827e-11    2.295083e-06
+17:            TRUE                9    1.776357e-13    1.515651e-07
+18:            TRUE                9    1.776357e-13    1.515651e-07
+19:            TRUE                9    1.776357e-13    1.515651e-07
+20:            TRUE                9    1.776357e-13    1.515651e-07
+21:            TRUE                9    3.623768e-13    9.272479e-08
+22:            TRUE                9    3.623768e-13    9.272479e-08
+23:            TRUE                9    3.623768e-13    9.272479e-08
+24:            TRUE                9    3.623768e-13    9.272479e-08
+25:            TRUE                8    1.164580e-11    1.047213e-06
+26:            TRUE                8    1.164580e-11    1.047213e-06
+27:            TRUE                8    1.164580e-11    1.047213e-06
+28:            TRUE                8    1.164580e-11    1.047213e-06
+    model_converged model_iterations model_ll_change model_max_score
+             <lgcl>            <int>           <num>           <num>
+    model_beta_change profile_iterations_lower profile_iterations_upper
+                <num>                    <num>                    <num>
+ 1:      1.976156e-10                        4                        4
+ 2:      1.976156e-10                        5                        4
+ 3:      9.516147e-06                        6                        5
+ 4:      9.516147e-06                        6                        5
+ 5:      9.516147e-06                        4                        5
+ 6:      1.936851e-07                        5                        6
+ 7:      1.936851e-07                        5                        5
+ 8:      1.936851e-07                        6                        5
+ 9:      1.229714e-06                        7                        7
+10:      1.229714e-06                        6                        6
+11:      1.229714e-06                        6                        6
+12:      1.229714e-06                        7                        6
+13:      9.397775e-06                        8                        7
+14:      9.397775e-06                        7                        7
+15:      9.397775e-06                        6                        6
+16:      9.397775e-06                        7                        7
+17:      7.049636e-07                        7                        7
+18:      7.049636e-07                        6                        6
+19:      7.049636e-07                        6                        6
+20:      7.049636e-07                        7                        6
+21:      1.236866e-06                        7                        7
+22:      1.236866e-06                        6                        6
+23:      1.236866e-06                        6                        7
+24:      1.236866e-06                        7                        6
+25:      6.812988e-06                        8                        6
+26:      6.812988e-06                        7                        7
+27:      6.812988e-06                        7                        8
+28:      6.812988e-06                        7                        7
+    model_beta_change profile_iterations_lower profile_iterations_upper
+                <num>                    <num>                    <num>
+    profile_ll_lower profile_beta_lower profile_ll_upper profile_beta_upper
+               <num>              <num>            <num>              <num>
+ 1:     5.684342e-14       1.879486e-10     4.263256e-14       9.541547e-10
+ 2:     0.000000e+00       2.096996e-10     2.415845e-13       3.747486e-06
+ 3:     5.684342e-14       1.374990e-06     3.353762e-12       6.419824e-06
+ 4:     4.263256e-14       4.094102e-07     6.821210e-13       3.422164e-06
+ 5:     4.263256e-14       4.382487e-06     1.421085e-14       6.317191e-07
+ 6:     3.552714e-13       1.307055e-06     4.405365e-13       1.754280e-06
+ 7:     2.842171e-13       9.718806e-08     5.684342e-14       2.120043e-07
+ 8:     3.836931e-13       5.890307e-07     1.179501e-12       4.262357e-07
+ 9:     6.252776e-13       2.384050e-06     3.552714e-14       6.422796e-07
+10:     1.115552e-12       3.746422e-06     4.973799e-14       1.159773e-06
+11:     1.563194e-13       4.295928e-06     1.634248e-13       3.650204e-06
+12:     2.557954e-13       1.622301e-06     2.110312e-12       4.904174e-06
+13:     1.065814e-13       2.176695e-06     3.012701e-12       7.005497e-06
+14:     2.913225e-13       3.197980e-06     5.684342e-14       1.039236e-06
+15:     7.105427e-15       1.356342e-06     6.394885e-14       4.782655e-07
+16:     1.122658e-12       7.792234e-06     2.131628e-14       2.857721e-06
+17:     1.421085e-14       1.805691e-06     3.552714e-14       4.730297e-07
+18:     7.176482e-13       3.756640e-06     1.350031e-13       1.458467e-06
+19:     1.847411e-13       3.849257e-06     9.947598e-14       2.740344e-06
+20:     2.700062e-13       1.082719e-06     3.055334e-13       2.986127e-06
+21:     3.694822e-13       2.155106e-06     1.065814e-13       6.644574e-07
+22:     2.629008e-13       4.620398e-06     3.623768e-13       3.083362e-06
+23:     2.913225e-13       4.920449e-06     7.105427e-15       6.846148e-07
+24:     2.060574e-13       1.343842e-06     4.021672e-12       6.550274e-06
+25:     5.258016e-13       2.030831e-06     3.552714e-14       2.496005e-07
+26:     2.131628e-14       9.089693e-07     5.186962e-13       3.622443e-06
+27:     5.684342e-14       7.732970e-07     7.318590e-13       5.612226e-06
+28:     2.131628e-14       6.034413e-07     1.278977e-12       3.179883e-06
+    profile_ll_lower profile_beta_lower profile_ll_upper profile_beta_upper
+               <num>              <num>            <num>              <num>
+    profile_converged
+               <lgcl>
+ 1:              TRUE
+ 2:              TRUE
+ 3:              TRUE
+ 4:              TRUE
+ 5:              TRUE
+ 6:              TRUE
+ 7:              TRUE
+ 8:              TRUE
+ 9:              TRUE
+10:              TRUE
+11:              TRUE
+12:              TRUE
+13:              TRUE
+14:              TRUE
+15:              TRUE
+16:              TRUE
+17:              TRUE
+18:              TRUE
+19:              TRUE
+20:              TRUE
+21:              TRUE
+22:              TRUE
+23:              TRUE
+24:              TRUE
+25:              TRUE
+26:              TRUE
+27:              TRUE
+28:              TRUE
+    profile_converged
+               <lgcl>
+
+                          contrast                    analysis        term
+                            <char>                      <char>      <char>
+ 1:       primary_acet_vs_topi_IIH    complete_case_unadjusted (Intercept)
+ 2:       primary_acet_vs_topi_IIH    complete_case_unadjusted     exposed
+ 3:       primary_acet_vs_topi_IIH           complete_case_age (Intercept)
+ 4:       primary_acet_vs_topi_IIH           complete_case_age     exposed
+ 5:       primary_acet_vs_topi_IIH           complete_case_age  age_decade
+ 6:       primary_acet_vs_topi_IIH           complete_case_sex (Intercept)
+ 7:       primary_acet_vs_topi_IIH           complete_case_sex     exposed
+ 8:       primary_acet_vs_topi_IIH           complete_case_sex      female
+ 9:       primary_acet_vs_topi_IIH       complete_case_age_sex (Intercept)
+10:       primary_acet_vs_topi_IIH       complete_case_age_sex     exposed
+11:       primary_acet_vs_topi_IIH       complete_case_age_sex  age_decade
+12:       primary_acet_vs_topi_IIH       complete_case_age_sex      female
+13:       primary_acet_vs_topi_IIH                   age_30_60 (Intercept)
+14:       primary_acet_vs_topi_IIH                   age_30_60     exposed
+15:       primary_acet_vs_topi_IIH                   age_30_60  age_decade
+16:       primary_acet_vs_topi_IIH                   age_30_60      female
+17:       primary_acet_vs_topi_IIH  exclude_pregnancy_neonatal (Intercept)
+18:       primary_acet_vs_topi_IIH  exclude_pregnancy_neonatal     exposed
+19:       primary_acet_vs_topi_IIH  exclude_pregnancy_neonatal  age_decade
+20:       primary_acet_vs_topi_IIH  exclude_pregnancy_neonatal      female
+21:       primary_acet_vs_topi_IIH exclude_other_drug_any_role (Intercept)
+22:       primary_acet_vs_topi_IIH exclude_other_drug_any_role     exposed
+23:       primary_acet_vs_topi_IIH exclude_other_drug_any_role  age_decade
+24:       primary_acet_vs_topi_IIH exclude_other_drug_any_role      female
+25:       primary_acet_vs_topi_IIH          exclude_literature (Intercept)
+26:       primary_acet_vs_topi_IIH          exclude_literature     exposed
+27:       primary_acet_vs_topi_IIH          exclude_literature  age_decade
+28:       primary_acet_vs_topi_IIH          exclude_literature      female
+29: secondary_acet_IIH_vs_glaucoma    complete_case_unadjusted (Intercept)
+30: secondary_acet_IIH_vs_glaucoma    complete_case_unadjusted     exposed
+31: secondary_acet_IIH_vs_glaucoma           complete_case_age (Intercept)
+32: secondary_acet_IIH_vs_glaucoma           complete_case_age     exposed
+33: secondary_acet_IIH_vs_glaucoma           complete_case_age  age_decade
+34: secondary_acet_IIH_vs_glaucoma           complete_case_sex (Intercept)
+35: secondary_acet_IIH_vs_glaucoma           complete_case_sex     exposed
+36: secondary_acet_IIH_vs_glaucoma           complete_case_sex      female
+37: secondary_acet_IIH_vs_glaucoma                 all_reports (Intercept)
+38: secondary_acet_IIH_vs_glaucoma                 all_reports     exposed
+39: secondary_acet_IIH_vs_glaucoma                 all_reports  age_decade
+40: secondary_acet_IIH_vs_glaucoma                 all_reports      female
+41: secondary_acet_IIH_vs_glaucoma                   age_30_60 (Intercept)
+42: secondary_acet_IIH_vs_glaucoma                   age_30_60     exposed
+43: secondary_acet_IIH_vs_glaucoma                   age_30_60  age_decade
+44: secondary_acet_IIH_vs_glaucoma                   age_30_60      female
+                          contrast                    analysis        term
+                            <char>                      <char>      <char>
+             status warnings
+             <char>   <char>
+ 1: model_converged     none
+ 2: model_converged     none
+ 3: model_converged     none
+ 4: model_converged     none
+ 5: model_converged     none
+ 6: model_converged     none
+ 7: model_converged     none
+ 8: model_converged     none
+ 9: model_converged     none
+10: model_converged     none
+11: model_converged     none
+12: model_converged     none
+13: model_converged     none
+14: model_converged     none
+15: model_converged     none
+16: model_converged     none
+17: model_converged     none
+18: model_converged     none
+19: model_converged     none
+20: model_converged     none
+21: model_converged     none
+22: model_converged     none
+23: model_converged     none
+24: model_converged     none
+25: model_converged     none
+26: model_converged     none
+27: model_converged     none
+28: model_converged     none
+29: model_converged     none
+30: model_converged     none
+31: model_converged     none
+32: model_converged     none
+33: model_converged     none
+34: model_converged     none
+35: model_converged     none
+36: model_converged     none
+37: model_converged     none
+38: model_converged     none
+39: model_converged     none
+40: model_converged     none
+41: model_converged     none
+42: model_converged     none
+43: model_converged     none
+44: model_converged     none
+             status warnings
+             <char>   <char>

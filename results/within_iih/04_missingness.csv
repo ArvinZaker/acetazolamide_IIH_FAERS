@@ -1,0 +1,7 @@
+group,complete_case,reports,events,percent
+acetazolamide_IIH,TRUE,196,19,9.69387755102041
+acetazolamide_glaucoma,TRUE,217,41,18.8940092165899
+topiramate_IIH,TRUE,67,2,2.98507462686567
+acetazolamide_IIH,FALSE,82,12,14.6341463414634
+acetazolamide_glaucoma,FALSE,46,10,21.7391304347826
+topiramate_IIH,FALSE,21,3,14.2857142857143

@@ -1,0 +1,1583 @@
+pt,normalized_pt,report_count,mapped,family,primary_composite,disease_marker
+Drug ineffective,DRUG INEFFECTIVE,519,FALSE,unmapped_pt,0,0
+Off label use,OFF LABEL USE,433,FALSE,unmapped_pt,0,0
+Metabolic acidosis,METABOLIC ACIDOSIS,214,TRUE,metabolic_electrolyte,0,0
+Condition aggravated,CONDITION AGGRAVATED,186,FALSE,unmapped_pt,0,0
+Dyspnoea,DYSPNOEA,130,FALSE,unmapped_pt,0,0
+Headache,HEADACHE,120,TRUE,disease_marker,0,1
+Nausea,NAUSEA,119,TRUE,common_tolerability,1,0
+Hypokalaemia,HYPOKALAEMIA,111,TRUE,metabolic_electrolyte,0,0
+Product use in unapproved indication,PRODUCT USE IN UNAPPROVED INDICATION,110,FALSE,unmapped_pt,0,0
+Drug ineffective for unapproved indication,DRUG INEFFECTIVE FOR UNAPPROVED INDICATION,107,FALSE,unmapped_pt,0,0
+Drug hypersensitivity,DRUG HYPERSENSITIVITY,105,FALSE,unmapped_pt,0,0
+Paraesthesia,PARAESTHESIA,100,TRUE,common_tolerability,1,0
+Fatigue,FATIGUE,99,TRUE,common_tolerability,1,0
+Vomiting,VOMITING,97,TRUE,common_tolerability,1,0
+Acute kidney injury,ACUTE KIDNEY INJURY,92,TRUE,renal,0,0
+Dizziness,DIZZINESS,86,TRUE,common_tolerability,1,0
+Intraocular pressure increased,INTRAOCULAR PRESSURE INCREASED,83,FALSE,unmapped_pt,0,0
+Visual impairment,VISUAL IMPAIRMENT,81,TRUE,ocular,0,0
+Diarrhoea,DIARRHOEA,79,TRUE,common_tolerability,1,0
+Somnolence,SOMNOLENCE,78,FALSE,unmapped_pt,0,0
+Toxicity to various agents,TOXICITY TO VARIOUS AGENTS,78,FALSE,unmapped_pt,0,0
+Arthralgia,ARTHRALGIA,77,FALSE,unmapped_pt,0,0
+Asthenia,ASTHENIA,75,TRUE,common_tolerability,1,0
+Foetal exposure during pregnancy,FOETAL EXPOSURE DURING PREGNANCY,74,FALSE,unmapped_pt,0,0
+Drug interaction,DRUG INTERACTION,73,FALSE,unmapped_pt,0,0
+Rash,RASH,72,FALSE,unmapped_pt,0,0
+Drug intolerance,DRUG INTOLERANCE,69,FALSE,unmapped_pt,0,0
+Choroidal effusion,CHOROIDAL EFFUSION,67,FALSE,unmapped_pt,0,0
+Pain,PAIN,67,FALSE,unmapped_pt,0,0
+Angle closure glaucoma,ANGLE CLOSURE GLAUCOMA,64,FALSE,unmapped_pt,0,0
+Wheezing,WHEEZING,61,FALSE,unmapped_pt,0,0
+Hypoaesthesia,HYPOAESTHESIA,60,FALSE,unmapped_pt,0,0
+Toxic epidermal necrolysis,TOXIC EPIDERMAL NECROLYSIS,59,TRUE,hematologic_hypersensitivity,0,0
+Weight decreased,WEIGHT DECREASED,59,FALSE,unmapped_pt,0,0
+Abdominal discomfort,ABDOMINAL DISCOMFORT,56,FALSE,unmapped_pt,0,0
+Constipation,CONSTIPATION,55,FALSE,unmapped_pt,0,0
+Gait disturbance,GAIT DISTURBANCE,55,FALSE,unmapped_pt,0,0
+Anxiety,ANXIETY,53,FALSE,unmapped_pt,0,0
+Glaucoma,GLAUCOMA,53,FALSE,unmapped_pt,0,0
+Therapy non-responder,THERAPY NON-RESPONDER,51,FALSE,unmapped_pt,0,0
+Back pain,BACK PAIN,50,FALSE,unmapped_pt,0,0
+Choroidal detachment,CHOROIDAL DETACHMENT,50,FALSE,unmapped_pt,0,0
+Hypotension,HYPOTENSION,50,FALSE,unmapped_pt,0,0
+Loss of consciousness,LOSS OF CONSCIOUSNESS,50,FALSE,unmapped_pt,0,0
+Therapeutic product effect incomplete,THERAPEUTIC PRODUCT EFFECT INCOMPLETE,50,FALSE,unmapped_pt,0,0
+Abdominal pain,ABDOMINAL PAIN,48,FALSE,unmapped_pt,0,0
+Pruritus,PRURITUS,47,FALSE,unmapped_pt,0,0
+Pain in extremity,PAIN IN EXTREMITY,46,FALSE,unmapped_pt,0,0
+Pyrexia,PYREXIA,46,FALSE,unmapped_pt,0,0
+Vision blurred,VISION BLURRED,45,TRUE,ocular,0,0
+Drug reaction with eosinophilia and systemic symptoms,DRUG REACTION WITH EOSINOPHILIA AND SYSTEMIC SYMPTOMS,44,FALSE,unmapped_pt,0,0
+Photophobia,PHOTOPHOBIA,43,FALSE,unmapped_pt,0,0
+Treatment failure,TREATMENT FAILURE,43,FALSE,unmapped_pt,0,0
+Confusional state,CONFUSIONAL STATE,42,TRUE,neurologic_cognitive,1,0
+Erythema,ERYTHEMA,42,FALSE,unmapped_pt,0,0
+Hypoxia,HYPOXIA,42,FALSE,unmapped_pt,0,0
+Myalgia,MYALGIA,41,FALSE,unmapped_pt,0,0
+Contusion,CONTUSION,40,FALSE,unmapped_pt,0,0
+Anaphylactic reaction,ANAPHYLACTIC REACTION,39,TRUE,hematologic_hypersensitivity,0,0
+Blister,BLISTER,39,FALSE,unmapped_pt,0,0
+Completed suicide,COMPLETED SUICIDE,39,FALSE,unmapped_pt,0,0
+Death,DEATH,39,FALSE,unmapped_pt,0,0
+Hallucination,HALLUCINATION,39,FALSE,unmapped_pt,0,0
+Seizure,SEIZURE,39,FALSE,unmapped_pt,0,0
+Chills,CHILLS,38,FALSE,unmapped_pt,0,0
+Dysphagia,DYSPHAGIA,38,FALSE,unmapped_pt,0,0
+Malaise,MALAISE,38,FALSE,unmapped_pt,0,0
+Exposure during pregnancy,EXPOSURE DURING PREGNANCY,37,TRUE,pregnancy_related,0,0
+Lung disorder,LUNG DISORDER,37,FALSE,unmapped_pt,0,0
+Musculoskeletal stiffness,MUSCULOSKELETAL STIFFNESS,37,FALSE,unmapped_pt,0,0
+Renal impairment,RENAL IMPAIRMENT,37,TRUE,renal,0,0
+Rhinorrhoea,RHINORRHOEA,37,FALSE,unmapped_pt,0,0
+Dehydration,DEHYDRATION,35,FALSE,unmapped_pt,0,0
+Ear pain,EAR PAIN,35,FALSE,unmapped_pt,0,0
+Fall,FALL,35,FALSE,unmapped_pt,0,0
+Overdose,OVERDOSE,35,FALSE,unmapped_pt,0,0
+Decreased appetite,DECREASED APPETITE,34,FALSE,unmapped_pt,0,0
+Non-cardiogenic pulmonary oedema,NON-CARDIOGENIC PULMONARY OEDEMA,34,FALSE,unmapped_pt,0,0
+Oedema,OEDEMA,34,FALSE,unmapped_pt,0,0
+Oral pain,ORAL PAIN,34,FALSE,unmapped_pt,0,0
+Osteoarthritis,OSTEOARTHRITIS,34,FALSE,unmapped_pt,0,0
+Rheumatoid arthritis,RHEUMATOID ARTHRITIS,34,FALSE,unmapped_pt,0,0
+Thrombosis,THROMBOSIS,34,FALSE,unmapped_pt,0,0
+Dysphoria,DYSPHORIA,33,FALSE,unmapped_pt,0,0
+Interstitial lung disease,INTERSTITIAL LUNG DISEASE,33,FALSE,unmapped_pt,0,0
+Neck pain,NECK PAIN,33,FALSE,unmapped_pt,0,0
+Sjogren's syndrome,SJOGREN'S SYNDROME,33,FALSE,unmapped_pt,0,0
+Appetite disorder,APPETITE DISORDER,32,FALSE,unmapped_pt,0,0
+Disease progression,DISEASE PROGRESSION,32,FALSE,unmapped_pt,0,0
+Joint swelling,JOINT SWELLING,32,FALSE,unmapped_pt,0,0
+Thinking abnormal,THINKING ABNORMAL,32,FALSE,unmapped_pt,0,0
+Cognitive disorder,COGNITIVE DISORDER,31,TRUE,neurologic_cognitive,1,0
+Neurological symptom,NEUROLOGICAL SYMPTOM,31,FALSE,unmapped_pt,0,0
+Pulmonary embolism,PULMONARY EMBOLISM,31,FALSE,unmapped_pt,0,0
+Tenderness,TENDERNESS,31,FALSE,unmapped_pt,0,0
+Haemorrhagic diathesis,HAEMORRHAGIC DIATHESIS,30,FALSE,unmapped_pt,0,0
+Intracranial pressure increased,INTRACRANIAL PRESSURE INCREASED,30,TRUE,disease_marker,0,1
+Skin disorder,SKIN DISORDER,30,FALSE,unmapped_pt,0,0
+Therapy partial responder,THERAPY PARTIAL RESPONDER,30,FALSE,unmapped_pt,0,0
+Arthritis infective,ARTHRITIS INFECTIVE,29,FALSE,unmapped_pt,0,0
+Asthma,ASTHMA,29,FALSE,unmapped_pt,0,0
+Dry skin,DRY SKIN,29,FALSE,unmapped_pt,0,0
+Epilepsy,EPILEPSY,29,FALSE,unmapped_pt,0,0
+Hypothyroidism,HYPOTHYROIDISM,29,FALSE,unmapped_pt,0,0
+Intestinal obstruction,INTESTINAL OBSTRUCTION,29,FALSE,unmapped_pt,0,0
+Loss of personal independence in daily activities,LOSS OF PERSONAL INDEPENDENCE IN DAILY ACTIVITIES,29,FALSE,unmapped_pt,0,0
+Productive cough,PRODUCTIVE COUGH,29,FALSE,unmapped_pt,0,0
+Pulmonary alveolar haemorrhage,PULMONARY ALVEOLAR HAEMORRHAGE,29,FALSE,unmapped_pt,0,0
+Sickle cell anaemia with crisis,SICKLE CELL ANAEMIA WITH CRISIS,29,FALSE,unmapped_pt,0,0
+Sneezing,SNEEZING,29,FALSE,unmapped_pt,0,0
+Eosinophilic granulomatosis with polyangiitis,EOSINOPHILIC GRANULOMATOSIS WITH POLYANGIITIS,28,FALSE,unmapped_pt,0,0
+Obstructive airways disorder,OBSTRUCTIVE AIRWAYS DISORDER,28,FALSE,unmapped_pt,0,0
+Pulmonary fibrosis,PULMONARY FIBROSIS,28,FALSE,unmapped_pt,0,0
+Pulmonary vasculitis,PULMONARY VASCULITIS,28,FALSE,unmapped_pt,0,0
+Vasculitis,VASCULITIS,28,FALSE,unmapped_pt,0,0
+Visual acuity reduced,VISUAL ACUITY REDUCED,28,FALSE,unmapped_pt,0,0
+Arteriosclerosis,ARTERIOSCLEROSIS,27,FALSE,unmapped_pt,0,0
+Arteriosclerosis coronary artery,ARTERIOSCLEROSIS CORONARY ARTERY,27,FALSE,unmapped_pt,0,0
+Conjunctivitis allergic,CONJUNCTIVITIS ALLERGIC,27,FALSE,unmapped_pt,0,0
+Dust allergy,DUST ALLERGY,27,FALSE,unmapped_pt,0,0
+Full blood count abnormal,FULL BLOOD COUNT ABNORMAL,27,FALSE,unmapped_pt,0,0
+Haemoptysis,HAEMOPTYSIS,27,FALSE,unmapped_pt,0,0
+Mite allergy,MITE ALLERGY,27,FALSE,unmapped_pt,0,0
+Mycotic allergy,MYCOTIC ALLERGY,27,FALSE,unmapped_pt,0,0
+Nephrolithiasis,NEPHROLITHIASIS,27,TRUE,renal,0,0
+Neuritis,NEURITIS,27,FALSE,unmapped_pt,0,0
+Normochromic normocytic anaemia,NORMOCHROMIC NORMOCYTIC ANAEMIA,27,FALSE,unmapped_pt,0,0
+Respiratory failure,RESPIRATORY FAILURE,27,FALSE,unmapped_pt,0,0
+Sleep disorder due to a general medical condition,SLEEP DISORDER DUE TO A GENERAL MEDICAL CONDITION,27,FALSE,unmapped_pt,0,0
+Spirometry abnormal,SPIROMETRY ABNORMAL,27,FALSE,unmapped_pt,0,0
+Weight increased,WEIGHT INCREASED,27,FALSE,unmapped_pt,0,0
+Wound,WOUND,27,FALSE,unmapped_pt,0,0
+Antineutrophil cytoplasmic antibody positive,ANTINEUTROPHIL CYTOPLASMIC ANTIBODY POSITIVE,26,FALSE,unmapped_pt,0,0
+Forced expiratory volume decreased,FORCED EXPIRATORY VOLUME DECREASED,26,FALSE,unmapped_pt,0,0
+Maternal exposure during pregnancy,MATERNAL EXPOSURE DURING PREGNANCY,26,TRUE,pregnancy_related,0,0
+Respiratory symptom,RESPIRATORY SYMPTOM,26,FALSE,unmapped_pt,0,0
+Skin warm,SKIN WARM,26,FALSE,unmapped_pt,0,0
+Hyperkalaemia,HYPERKALAEMIA,25,FALSE,unmapped_pt,0,0
+Nodule,NODULE,25,FALSE,unmapped_pt,0,0
+Product use issue,PRODUCT USE ISSUE,25,TRUE,product_use_issue,0,0
+Respiratory distress,RESPIRATORY DISTRESS,25,FALSE,unmapped_pt,0,0
+Total lung capacity abnormal,TOTAL LUNG CAPACITY ABNORMAL,25,FALSE,unmapped_pt,0,0
+Treatment noncompliance,TREATMENT NONCOMPLIANCE,25,FALSE,unmapped_pt,0,0
+Cardiac failure,CARDIAC FAILURE,24,FALSE,unmapped_pt,0,0
+Cough,COUGH,24,FALSE,unmapped_pt,0,0
+Delirium,DELIRIUM,24,FALSE,unmapped_pt,0,0
+Hypertension,HYPERTENSION,24,FALSE,unmapped_pt,0,0
+Hyponatraemia,HYPONATRAEMIA,24,TRUE,metabolic_electrolyte,0,0
+Insomnia,INSOMNIA,24,FALSE,unmapped_pt,0,0
+Acidosis,ACIDOSIS,23,TRUE,metabolic_electrolyte,0,0
+Acute respiratory failure,ACUTE RESPIRATORY FAILURE,23,FALSE,unmapped_pt,0,0
+Hypercapnia,HYPERCAPNIA,23,FALSE,unmapped_pt,0,0
+Hair follicle tumour benign,HAIR FOLLICLE TUMOUR BENIGN,22,FALSE,unmapped_pt,0,0
+Inflammation,INFLAMMATION,22,FALSE,unmapped_pt,0,0
+Oxygen saturation decreased,OXYGEN SATURATION DECREASED,22,FALSE,unmapped_pt,0,0
+Papilloedema,PAPILLOEDEMA,22,TRUE,disease_marker,0,1
+Renal failure,RENAL FAILURE,22,FALSE,unmapped_pt,0,0
+Drug resistance,DRUG RESISTANCE,21,FALSE,unmapped_pt,0,0
+Eye pain,EYE PAIN,21,FALSE,unmapped_pt,0,0
+Myopia,MYOPIA,21,FALSE,unmapped_pt,0,0
+Neuropathy peripheral,NEUROPATHY PERIPHERAL,21,FALSE,unmapped_pt,0,0
+Sleep disorder,SLEEP DISORDER,21,FALSE,unmapped_pt,0,0
+Tachypnoea,TACHYPNOEA,21,FALSE,unmapped_pt,0,0
+Bradycardia,BRADYCARDIA,20,FALSE,unmapped_pt,0,0
+Palpitations,PALPITATIONS,20,FALSE,unmapped_pt,0,0
+Aggression,AGGRESSION,19,FALSE,unmapped_pt,0,0
+Chest pain,CHEST PAIN,19,FALSE,unmapped_pt,0,0
+Depression,DEPRESSION,19,FALSE,unmapped_pt,0,0
+Disease recurrence,DISEASE RECURRENCE,19,FALSE,unmapped_pt,0,0
+Encephalopathy,ENCEPHALOPATHY,19,FALSE,unmapped_pt,0,0
+Idiopathic intracranial hypertension,IDIOPATHIC INTRACRANIAL HYPERTENSION,19,FALSE,unmapped_pt,0,0
+Ocular hyperaemia,OCULAR HYPERAEMIA,19,FALSE,unmapped_pt,0,0
+Psychotic disorder,PSYCHOTIC DISORDER,19,FALSE,unmapped_pt,0,0
+Purpura,PURPURA,19,FALSE,unmapped_pt,0,0
+Blindness,BLINDNESS,18,FALSE,unmapped_pt,0,0
+Blood pressure increased,BLOOD PRESSURE INCREASED,18,FALSE,unmapped_pt,0,0
+Cardio-respiratory arrest,CARDIO-RESPIRATORY ARREST,18,FALSE,unmapped_pt,0,0
+Hyperglycaemia,HYPERGLYCAEMIA,18,FALSE,unmapped_pt,0,0
+Adverse drug reaction,ADVERSE DRUG REACTION,17,FALSE,unmapped_pt,0,0
+Behcet's syndrome,BEHCET'S SYNDROME,17,FALSE,unmapped_pt,0,0
+Capillaritis,CAPILLARITIS,17,FALSE,unmapped_pt,0,0
+Cataract,CATARACT,17,FALSE,unmapped_pt,0,0
+Dysgeusia,DYSGEUSIA,17,TRUE,common_tolerability,1,0
+Feeling abnormal,FEELING ABNORMAL,17,FALSE,unmapped_pt,0,0
+Hypersensitivity,HYPERSENSITIVITY,17,FALSE,unmapped_pt,0,0
+Multiple-drug resistance,MULTIPLE-DRUG RESISTANCE,17,FALSE,unmapped_pt,0,0
+Nasal congestion,NASAL CONGESTION,17,FALSE,unmapped_pt,0,0
+Pulmonary oedema,PULMONARY OEDEMA,17,FALSE,unmapped_pt,0,0
+Skin exfoliation,SKIN EXFOLIATION,17,FALSE,unmapped_pt,0,0
+Adverse event,ADVERSE EVENT,16,FALSE,unmapped_pt,0,0
+Alopecia,ALOPECIA,16,FALSE,unmapped_pt,0,0
+Balance disorder,BALANCE DISORDER,16,FALSE,unmapped_pt,0,0
+Chronic obstructive pulmonary disease,CHRONIC OBSTRUCTIVE PULMONARY DISEASE,16,FALSE,unmapped_pt,0,0
+Coma,COMA,16,FALSE,unmapped_pt,0,0
+Drug-induced liver injury,DRUG-INDUCED LIVER INJURY,16,FALSE,unmapped_pt,0,0
+Lethargy,LETHARGY,16,FALSE,unmapped_pt,0,0
+Multiple organ dysfunction syndrome,MULTIPLE ORGAN DYSFUNCTION SYNDROME,16,FALSE,unmapped_pt,0,0
+Pleural effusion,PLEURAL EFFUSION,16,FALSE,unmapped_pt,0,0
+Rash maculo-papular,RASH MACULO-PAPULAR,16,FALSE,unmapped_pt,0,0
+Secondary adrenocortical insufficiency,SECONDARY ADRENOCORTICAL INSUFFICIENCY,16,FALSE,unmapped_pt,0,0
+Therapeutic response decreased,THERAPEUTIC RESPONSE DECREASED,16,FALSE,unmapped_pt,0,0
+Tinnitus,TINNITUS,16,TRUE,common_tolerability,1,0
+Cutaneous vasculitis,CUTANEOUS VASCULITIS,15,FALSE,unmapped_pt,0,0
+Dyslipidaemia,DYSLIPIDAEMIA,15,FALSE,unmapped_pt,0,0
+Hypersensitivity vasculitis,HYPERSENSITIVITY VASCULITIS,15,FALSE,unmapped_pt,0,0
+Hypophosphataemia,HYPOPHOSPHATAEMIA,15,FALSE,unmapped_pt,0,0
+Intellectual disability,INTELLECTUAL DISABILITY,15,FALSE,unmapped_pt,0,0
+Irritability,IRRITABILITY,15,FALSE,unmapped_pt,0,0
+Ischaemic stroke,ISCHAEMIC STROKE,15,FALSE,unmapped_pt,0,0
+Medication error,MEDICATION ERROR,15,TRUE,product_use_issue,0,0
+Memory impairment,MEMORY IMPAIRMENT,15,TRUE,neurologic_cognitive,1,0
+Palpable purpura,PALPABLE PURPURA,15,FALSE,unmapped_pt,0,0
+Pharyngitis,PHARYNGITIS,15,FALSE,unmapped_pt,0,0
+Respiratory acidosis,RESPIRATORY ACIDOSIS,15,FALSE,unmapped_pt,0,0
+Sinusitis,SINUSITIS,15,FALSE,unmapped_pt,0,0
+Tachycardia,TACHYCARDIA,15,FALSE,unmapped_pt,0,0
+Vitamin D decreased,VITAMIN D DECREASED,15,FALSE,unmapped_pt,0,0
+Acidosis hyperchloraemic,ACIDOSIS HYPERCHLORAEMIC,14,FALSE,unmapped_pt,0,0
+Cystoid macular oedema,CYSTOID MACULAR OEDEMA,14,FALSE,unmapped_pt,0,0
+Death neonatal,DEATH NEONATAL,14,FALSE,unmapped_pt,0,0
+Diplopia,DIPLOPIA,14,FALSE,unmapped_pt,0,0
+Hypotony maculopathy,HYPOTONY MACULOPATHY,14,FALSE,unmapped_pt,0,0
+Muscle spasms,MUSCLE SPASMS,14,FALSE,unmapped_pt,0,0
+Open angle glaucoma,OPEN ANGLE GLAUCOMA,14,FALSE,unmapped_pt,0,0
+Paralysis,PARALYSIS,14,FALSE,unmapped_pt,0,0
+Retinal detachment,RETINAL DETACHMENT,14,FALSE,unmapped_pt,0,0
+Rhabdomyolysis,RHABDOMYOLYSIS,14,FALSE,unmapped_pt,0,0
+Urinary tract infection,URINARY TRACT INFECTION,14,FALSE,unmapped_pt,0,0
+Urticaria,URTICARIA,14,FALSE,unmapped_pt,0,0
+Acute generalised exanthematous pustulosis,ACUTE GENERALISED EXANTHEMATOUS PUSTULOSIS,13,FALSE,unmapped_pt,0,0
+Congenital intestinal malformation,CONGENITAL INTESTINAL MALFORMATION,13,FALSE,unmapped_pt,0,0
+Contraindicated product administered,CONTRAINDICATED PRODUCT ADMINISTERED,13,FALSE,unmapped_pt,0,0
+Gastrointestinal disorder,GASTROINTESTINAL DISORDER,13,FALSE,unmapped_pt,0,0
+Hepatocellular injury,HEPATOCELLULAR INJURY,13,FALSE,unmapped_pt,0,0
+Intentional overdose,INTENTIONAL OVERDOSE,13,FALSE,unmapped_pt,0,0
+Pneumonia,PNEUMONIA,13,FALSE,unmapped_pt,0,0
+Respiratory alkalosis,RESPIRATORY ALKALOSIS,13,FALSE,unmapped_pt,0,0
+Retinopathy,RETINOPATHY,13,FALSE,unmapped_pt,0,0
+Suicidal ideation,SUICIDAL IDEATION,13,FALSE,unmapped_pt,0,0
+Symptom masked,SYMPTOM MASKED,13,FALSE,unmapped_pt,0,0
+Blood pressure fluctuation,BLOOD PRESSURE FLUCTUATION,12,FALSE,unmapped_pt,0,0
+Corneal oedema,CORNEAL OEDEMA,12,FALSE,unmapped_pt,0,0
+Crystalluria,CRYSTALLURIA,12,FALSE,unmapped_pt,0,0
+Depressed level of consciousness,DEPRESSED LEVEL OF CONSCIOUSNESS,12,FALSE,unmapped_pt,0,0
+Heart rate irregular,HEART RATE IRREGULAR,12,FALSE,unmapped_pt,0,0
+Hyperventilation,HYPERVENTILATION,12,FALSE,unmapped_pt,0,0
+Hypovolaemia,HYPOVOLAEMIA,12,FALSE,unmapped_pt,0,0
+Lactic acidosis,LACTIC ACIDOSIS,12,FALSE,unmapped_pt,0,0
+Ocular surface disease,OCULAR SURFACE DISEASE,12,FALSE,unmapped_pt,0,0
+Pollakiuria,POLLAKIURIA,12,TRUE,common_tolerability,1,0
+Product prescribing issue,PRODUCT PRESCRIBING ISSUE,12,FALSE,unmapped_pt,0,0
+Abdominal pain upper,ABDOMINAL PAIN UPPER,11,FALSE,unmapped_pt,0,0
+Acute myopia,ACUTE MYOPIA,11,FALSE,unmapped_pt,0,0
+Anuria,ANURIA,11,FALSE,unmapped_pt,0,0
+Diabetes mellitus,DIABETES MELLITUS,11,FALSE,unmapped_pt,0,0
+Exertional rhabdomyolysis,EXERTIONAL RHABDOMYOLYSIS,11,FALSE,unmapped_pt,0,0
+General physical health deterioration,GENERAL PHYSICAL HEALTH DETERIORATION,11,FALSE,unmapped_pt,0,0
+Hyperammonaemia,HYPERAMMONAEMIA,11,FALSE,unmapped_pt,0,0
+Meningitis aseptic,MENINGITIS ASEPTIC,11,FALSE,unmapped_pt,0,0
+Metabolic alkalosis,METABOLIC ALKALOSIS,11,FALSE,unmapped_pt,0,0
+Migraine,MIGRAINE,11,FALSE,unmapped_pt,0,0
+Product substitution issue,PRODUCT SUBSTITUTION ISSUE,11,FALSE,unmapped_pt,0,0
+Stress,STRESS,11,FALSE,unmapped_pt,0,0
+Tremor,TREMOR,11,FALSE,unmapped_pt,0,0
+Uveitis,UVEITIS,11,FALSE,unmapped_pt,0,0
+Acute myocardial infarction,ACUTE MYOCARDIAL INFARCTION,10,FALSE,unmapped_pt,0,0
+Arrhythmia,ARRHYTHMIA,10,FALSE,unmapped_pt,0,0
+Clear cell renal cell carcinoma,CLEAR CELL RENAL CELL CARCINOMA,10,FALSE,unmapped_pt,0,0
+Clostridium difficile colitis,CLOSTRIDIUM DIFFICILE COLITIS,10,FALSE,unmapped_pt,0,0
+Cushing's syndrome,CUSHING'S SYNDROME,10,FALSE,unmapped_pt,0,0
+Cyanosis,CYANOSIS,10,FALSE,unmapped_pt,0,0
+Diabetic ketoacidosis,DIABETIC KETOACIDOSIS,10,FALSE,unmapped_pt,0,0
+Dyspnoea exertional,DYSPNOEA EXERTIONAL,10,FALSE,unmapped_pt,0,0
+Erysipelas,ERYSIPELAS,10,FALSE,unmapped_pt,0,0
+Flank pain,FLANK PAIN,10,FALSE,unmapped_pt,0,0
+Intentional product use issue,INTENTIONAL PRODUCT USE ISSUE,10,FALSE,unmapped_pt,0,0
+Lymphoproliferative disorder,LYMPHOPROLIFERATIVE DISORDER,10,FALSE,unmapped_pt,0,0
+Muscle atrophy,MUSCLE ATROPHY,10,FALSE,unmapped_pt,0,0
+Septic shock,SEPTIC SHOCK,10,FALSE,unmapped_pt,0,0
+Stillbirth,STILLBIRTH,10,FALSE,unmapped_pt,0,0
+Abdominal distension,ABDOMINAL DISTENSION,9,FALSE,unmapped_pt,0,0
+Blood pressure decreased,BLOOD PRESSURE DECREASED,9,FALSE,unmapped_pt,0,0
+Disturbance in attention,DISTURBANCE IN ATTENTION,9,TRUE,neurologic_cognitive,1,0
+Dry eye,DRY EYE,9,FALSE,unmapped_pt,0,0
+Eosinophilia,EOSINOPHILIA,9,FALSE,unmapped_pt,0,0
+Hyphaema,HYPHAEMA,9,FALSE,unmapped_pt,0,0
+Hypochloraemia,HYPOCHLORAEMIA,9,FALSE,unmapped_pt,0,0
+Hypokinesia,HYPOKINESIA,9,FALSE,unmapped_pt,0,0
+Oedema peripheral,OEDEMA PERIPHERAL,9,FALSE,unmapped_pt,0,0
+Pancytopenia,PANCYTOPENIA,9,FALSE,unmapped_pt,0,0
+Pneumothorax,PNEUMOTHORAX,9,FALSE,unmapped_pt,0,0
+Poisoning,POISONING,9,FALSE,unmapped_pt,0,0
+Potter's syndrome,POTTER'S SYNDROME,9,FALSE,unmapped_pt,0,0
+Premature baby,PREMATURE BABY,9,FALSE,unmapped_pt,0,0
+Renal failure acute,RENAL FAILURE ACUTE,9,FALSE,unmapped_pt,0,0
+Renal tubular acidosis,RENAL TUBULAR ACIDOSIS,9,FALSE,unmapped_pt,0,0
+Shock,SHOCK,9,FALSE,unmapped_pt,0,0
+Thrombocytopenia,THROMBOCYTOPENIA,9,TRUE,hematologic_hypersensitivity,0,0
+Type 2 diabetes mellitus,TYPE 2 DIABETES MELLITUS,9,FALSE,unmapped_pt,0,0
+Visual field defect,VISUAL FIELD DEFECT,9,FALSE,unmapped_pt,0,0
+White blood cell count decreased,WHITE BLOOD CELL COUNT DECREASED,9,FALSE,unmapped_pt,0,0
+Atelectasis,ATELECTASIS,8,FALSE,unmapped_pt,0,0
+Blepharitis,BLEPHARITIS,8,FALSE,unmapped_pt,0,0
+Blood creatinine increased,BLOOD CREATININE INCREASED,8,FALSE,unmapped_pt,0,0
+Cerebral infarction,CEREBRAL INFARCTION,8,FALSE,unmapped_pt,0,0
+Congenital emphysema,CONGENITAL EMPHYSEMA,8,FALSE,unmapped_pt,0,0
+Drug clearance decreased,DRUG CLEARANCE DECREASED,8,FALSE,unmapped_pt,0,0
+Drug effective for unapproved indication,DRUG EFFECTIVE FOR UNAPPROVED INDICATION,8,FALSE,unmapped_pt,0,0
+Euglycaemic diabetic ketoacidosis,EUGLYCAEMIC DIABETIC KETOACIDOSIS,8,FALSE,unmapped_pt,0,0
+Eye disorder,EYE DISORDER,8,FALSE,unmapped_pt,0,0
+Foetal death,FOETAL DEATH,8,FALSE,unmapped_pt,0,0
+Generalised tonic-clonic seizure,GENERALISED TONIC-CLONIC SEIZURE,8,FALSE,unmapped_pt,0,0
+Haematoma,HAEMATOMA,8,FALSE,unmapped_pt,0,0
+Head discomfort,HEAD DISCOMFORT,8,FALSE,unmapped_pt,0,0
+Hepatic cytolysis,HEPATIC CYTOLYSIS,8,FALSE,unmapped_pt,0,0
+Hyperhidrosis,HYPERHIDROSIS,8,FALSE,unmapped_pt,0,0
+Hypocapnia,HYPOCAPNIA,8,FALSE,unmapped_pt,0,0
+Intentional product misuse,INTENTIONAL PRODUCT MISUSE,8,FALSE,unmapped_pt,0,0
+Iridocyclitis,IRIDOCYCLITIS,8,FALSE,unmapped_pt,0,0
+Mesothelioma,MESOTHELIOMA,8,FALSE,unmapped_pt,0,0
+Prescribed underdose,PRESCRIBED UNDERDOSE,8,FALSE,unmapped_pt,0,0
+Rebound effect,REBOUND EFFECT,8,FALSE,unmapped_pt,0,0
+Seborrhoeic keratosis,SEBORRHOEIC KERATOSIS,8,FALSE,unmapped_pt,0,0
+Short stature,SHORT STATURE,8,FALSE,unmapped_pt,0,0
+Unresponsive to stimuli,UNRESPONSIVE TO STIMULI,8,FALSE,unmapped_pt,0,0
+Abnormal behaviour,ABNORMAL BEHAVIOUR,7,FALSE,unmapped_pt,0,0
+Acute chest syndrome,ACUTE CHEST SYNDROME,7,FALSE,unmapped_pt,0,0
+Ageusia,AGEUSIA,7,FALSE,unmapped_pt,0,0
+Altered state of consciousness,ALTERED STATE OF CONSCIOUSNESS,7,FALSE,unmapped_pt,0,0
+Ataxia,ATAXIA,7,FALSE,unmapped_pt,0,0
+Blepharospasm,BLEPHAROSPASM,7,FALSE,unmapped_pt,0,0
+Blood bicarbonate decreased,BLOOD BICARBONATE DECREASED,7,TRUE,metabolic_electrolyte,0,0
+Blood potassium decreased,BLOOD POTASSIUM DECREASED,7,FALSE,unmapped_pt,0,0
+Cardiac arrest,CARDIAC ARREST,7,FALSE,unmapped_pt,0,0
+Cataract subcapsular,CATARACT SUBCAPSULAR,7,FALSE,unmapped_pt,0,0
+Cross sensitivity reaction,CROSS SENSITIVITY REACTION,7,FALSE,unmapped_pt,0,0
+Delusion,DELUSION,7,FALSE,unmapped_pt,0,0
+Hydrocephalus,HYDROCEPHALUS,7,FALSE,unmapped_pt,0,0
+Idiosyncratic drug reaction,IDIOSYNCRATIC DRUG REACTION,7,FALSE,unmapped_pt,0,0
+Infection,INFECTION,7,FALSE,unmapped_pt,0,0
+Intraocular pressure decreased,INTRAOCULAR PRESSURE DECREASED,7,FALSE,unmapped_pt,0,0
+Lens dislocation,LENS DISLOCATION,7,FALSE,unmapped_pt,0,0
+Leukocytosis,LEUKOCYTOSIS,7,FALSE,unmapped_pt,0,0
+Muscular weakness,MUSCULAR WEAKNESS,7,FALSE,unmapped_pt,0,0
+Nephrocalcinosis,NEPHROCALCINOSIS,7,FALSE,unmapped_pt,0,0
+Ocular hypertension,OCULAR HYPERTENSION,7,FALSE,unmapped_pt,0,0
+Ophthalmic vein thrombosis,OPHTHALMIC VEIN THROMBOSIS,7,FALSE,unmapped_pt,0,0
+Posterior reversible encephalopathy syndrome,POSTERIOR REVERSIBLE ENCEPHALOPATHY SYNDROME,7,FALSE,unmapped_pt,0,0
+Product quality issue,PRODUCT QUALITY ISSUE,7,FALSE,unmapped_pt,0,0
+Pupillary reflex impaired,PUPILLARY REFLEX IMPAIRED,7,FALSE,unmapped_pt,0,0
+Rash erythematous,RASH ERYTHEMATOUS,7,FALSE,unmapped_pt,0,0
+Renal colic,RENAL COLIC,7,FALSE,unmapped_pt,0,0
+Sedation,SEDATION,7,FALSE,unmapped_pt,0,0
+Skin discolouration,SKIN DISCOLOURATION,7,FALSE,unmapped_pt,0,0
+Social avoidant behaviour,SOCIAL AVOIDANT BEHAVIOUR,7,FALSE,unmapped_pt,0,0
+Status epilepticus,STATUS EPILEPTICUS,7,FALSE,unmapped_pt,0,0
+Stevens-Johnson syndrome,STEVENS-JOHNSON SYNDROME,7,TRUE,hematologic_hypersensitivity,0,0
+Syncope,SYNCOPE,7,FALSE,unmapped_pt,0,0
+Taste disorder,TASTE DISORDER,7,FALSE,unmapped_pt,0,0
+Toxic leukoencephalopathy,TOXIC LEUKOENCEPHALOPATHY,7,FALSE,unmapped_pt,0,0
+Unevaluable event,UNEVALUABLE EVENT,7,FALSE,unmapped_pt,0,0
+Vitreous haemorrhage,VITREOUS HAEMORRHAGE,7,FALSE,unmapped_pt,0,0
+Acne,ACNE,6,FALSE,unmapped_pt,0,0
+Agitation,AGITATION,6,FALSE,unmapped_pt,0,0
+Amnesia,AMNESIA,6,FALSE,unmapped_pt,0,0
+Anaemia,ANAEMIA,6,FALSE,unmapped_pt,0,0
+Atrial septal defect,ATRIAL SEPTAL DEFECT,6,FALSE,unmapped_pt,0,0
+Blindness unilateral,BLINDNESS UNILATERAL,6,FALSE,unmapped_pt,0,0
+Blood pressure systolic increased,BLOOD PRESSURE SYSTOLIC INCREASED,6,FALSE,unmapped_pt,0,0
+C-reactive protein increased,C-REACTIVE PROTEIN INCREASED,6,FALSE,unmapped_pt,0,0
+Cerebrovascular accident,CEREBROVASCULAR ACCIDENT,6,FALSE,unmapped_pt,0,0
+Deafness,DEAFNESS,6,FALSE,unmapped_pt,0,0
+Disorientation,DISORIENTATION,6,FALSE,unmapped_pt,0,0
+Dropped head syndrome,DROPPED HEAD SYNDROME,6,FALSE,unmapped_pt,0,0
+Dysarthria,DYSARTHRIA,6,FALSE,unmapped_pt,0,0
+Dyspepsia,DYSPEPSIA,6,FALSE,unmapped_pt,0,0
+Electrolyte imbalance,ELECTROLYTE IMBALANCE,6,FALSE,unmapped_pt,0,0
+Exposure via breast milk,EXPOSURE VIA BREAST MILK,6,FALSE,unmapped_pt,0,0
+Eye irritation,EYE IRRITATION,6,FALSE,unmapped_pt,0,0
+Facial paralysis,FACIAL PARALYSIS,6,FALSE,unmapped_pt,0,0
+Gastritis,GASTRITIS,6,FALSE,unmapped_pt,0,0
+Gastroenteritis,GASTROENTERITIS,6,FALSE,unmapped_pt,0,0
+Gastrointestinal haemorrhage,GASTROINTESTINAL HAEMORRHAGE,6,FALSE,unmapped_pt,0,0
+Grunting,GRUNTING,6,FALSE,unmapped_pt,0,0
+Haematuria,HAEMATURIA,6,FALSE,unmapped_pt,0,0
+Haemorrhage,HAEMORRHAGE,6,FALSE,unmapped_pt,0,0
+"Hallucination, visual","HALLUCINATION, VISUAL",6,FALSE,unmapped_pt,0,0
+Hepatic failure,HEPATIC FAILURE,6,TRUE,hepatic,0,0
+Hyperammonaemic encephalopathy,HYPERAMMONAEMIC ENCEPHALOPATHY,6,FALSE,unmapped_pt,0,0
+Incorrect dose administered,INCORRECT DOSE ADMINISTERED,6,FALSE,unmapped_pt,0,0
+Lacrimation increased,LACRIMATION INCREASED,6,FALSE,unmapped_pt,0,0
+Menometrorrhagia,MENOMETRORRHAGIA,6,FALSE,unmapped_pt,0,0
+Mental status changes,MENTAL STATUS CHANGES,6,FALSE,unmapped_pt,0,0
+Metabolic encephalopathy,METABOLIC ENCEPHALOPATHY,6,FALSE,unmapped_pt,0,0
+Mood altered,MOOD ALTERED,6,FALSE,unmapped_pt,0,0
+Neurological decompensation,NEUROLOGICAL DECOMPENSATION,6,FALSE,unmapped_pt,0,0
+Oligohydramnios,OLIGOHYDRAMNIOS,6,FALSE,unmapped_pt,0,0
+Optic nerve injury,OPTIC NERVE INJURY,6,FALSE,unmapped_pt,0,0
+Orthostatic hypotension,ORTHOSTATIC HYPOTENSION,6,FALSE,unmapped_pt,0,0
+Peripheral swelling,PERIPHERAL SWELLING,6,FALSE,unmapped_pt,0,0
+Rash papular,RASH PAPULAR,6,FALSE,unmapped_pt,0,0
+Renal tubular necrosis,RENAL TUBULAR NECROSIS,6,FALSE,unmapped_pt,0,0
+Retinal vascular occlusion,RETINAL VASCULAR OCCLUSION,6,FALSE,unmapped_pt,0,0
+Sepsis,SEPSIS,6,FALSE,unmapped_pt,0,0
+Speech disorder,SPEECH DISORDER,6,FALSE,unmapped_pt,0,0
+Swelling face,SWELLING FACE,6,FALSE,unmapped_pt,0,0
+Therapeutic response unexpected,THERAPEUTIC RESPONSE UNEXPECTED,6,FALSE,unmapped_pt,0,0
+Therapy cessation,THERAPY CESSATION,6,FALSE,unmapped_pt,0,0
+Toxic encephalopathy,TOXIC ENCEPHALOPATHY,6,FALSE,unmapped_pt,0,0
+Toxic skin eruption,TOXIC SKIN ERUPTION,6,FALSE,unmapped_pt,0,0
+Abortion induced,ABORTION INDUCED,5,FALSE,unmapped_pt,0,0
+Anterior chamber disorder,ANTERIOR CHAMBER DISORDER,5,FALSE,unmapped_pt,0,0
+Aphasia,APHASIA,5,FALSE,unmapped_pt,0,0
+Aspiration pleural cavity,ASPIRATION PLEURAL CAVITY,5,FALSE,unmapped_pt,0,0
+Autism spectrum disorder,AUTISM SPECTRUM DISORDER,5,FALSE,unmapped_pt,0,0
+Blood calcium decreased,BLOOD CALCIUM DECREASED,5,FALSE,unmapped_pt,0,0
+Blood pressure systolic abnormal,BLOOD PRESSURE SYSTOLIC ABNORMAL,5,FALSE,unmapped_pt,0,0
+Body temperature decreased,BODY TEMPERATURE DECREASED,5,FALSE,unmapped_pt,0,0
+Bone pain,BONE PAIN,5,FALSE,unmapped_pt,0,0
+Brain fog,BRAIN FOG,5,FALSE,unmapped_pt,0,0
+Brain oedema,BRAIN OEDEMA,5,FALSE,unmapped_pt,0,0
+Calcinosis,CALCINOSIS,5,FALSE,unmapped_pt,0,0
+Cardiogenic shock,CARDIOGENIC SHOCK,5,FALSE,unmapped_pt,0,0
+Cerebral atrophy,CEREBRAL ATROPHY,5,FALSE,unmapped_pt,0,0
+Cholelithiasis,CHOLELITHIASIS,5,FALSE,unmapped_pt,0,0
+Crying,CRYING,5,FALSE,unmapped_pt,0,0
+Disseminated intravascular coagulation,DISSEMINATED INTRAVASCULAR COAGULATION,5,FALSE,unmapped_pt,0,0
+Dysmetria,DYSMETRIA,5,FALSE,unmapped_pt,0,0
+Dysuria,DYSURIA,5,FALSE,unmapped_pt,0,0
+Eczema,ECZEMA,5,FALSE,unmapped_pt,0,0
+Eye inflammation,EYE INFLAMMATION,5,FALSE,unmapped_pt,0,0
+Eye swelling,EYE SWELLING,5,FALSE,unmapped_pt,0,0
+Flat anterior chamber of eye,FLAT ANTERIOR CHAMBER OF EYE,5,FALSE,unmapped_pt,0,0
+Gastrointestinal necrosis,GASTROINTESTINAL NECROSIS,5,FALSE,unmapped_pt,0,0
+Granuloma annulare,GRANULOMA ANNULARE,5,FALSE,unmapped_pt,0,0
+Hypoglycaemia,HYPOGLYCAEMIA,5,FALSE,unmapped_pt,0,0
+Ileus paralytic,ILEUS PARALYTIC,5,FALSE,unmapped_pt,0,0
+Inappropriate schedule of product administration,INAPPROPRIATE SCHEDULE OF PRODUCT ADMINISTRATION,5,FALSE,unmapped_pt,0,0
+Infusion related reaction,INFUSION RELATED REACTION,5,FALSE,unmapped_pt,0,0
+Iritis,IRITIS,5,FALSE,unmapped_pt,0,0
+Lichenoid keratosis,LICHENOID KERATOSIS,5,FALSE,unmapped_pt,0,0
+Low birth weight baby,LOW BIRTH WEIGHT BABY,5,FALSE,unmapped_pt,0,0
+Lymphoedema,LYMPHOEDEMA,5,FALSE,unmapped_pt,0,0
+Macular detachment,MACULAR DETACHMENT,5,FALSE,unmapped_pt,0,0
+Macular oedema,MACULAR OEDEMA,5,FALSE,unmapped_pt,0,0
+Myelodysplastic syndrome,MYELODYSPLASTIC SYNDROME,5,FALSE,unmapped_pt,0,0
+Myoclonus,MYOCLONUS,5,FALSE,unmapped_pt,0,0
+Neonatal tachypnoea,NEONATAL TACHYPNOEA,5,FALSE,unmapped_pt,0,0
+Nervous system disorder,NERVOUS SYSTEM DISORDER,5,FALSE,unmapped_pt,0,0
+Neutropenia,NEUTROPENIA,5,FALSE,unmapped_pt,0,0
+Ocular vascular disorder,OCULAR VASCULAR DISORDER,5,FALSE,unmapped_pt,0,0
+Optic atrophy,OPTIC ATROPHY,5,FALSE,unmapped_pt,0,0
+Paradoxical drug reaction,PARADOXICAL DRUG REACTION,5,FALSE,unmapped_pt,0,0
+Pemphigoid,PEMPHIGOID,5,FALSE,unmapped_pt,0,0
+Pneumonia aspiration,PNEUMONIA ASPIRATION,5,FALSE,unmapped_pt,0,0
+Polyuria,POLYURIA,5,TRUE,common_tolerability,1,0
+Pupil fixed,PUPIL FIXED,5,FALSE,unmapped_pt,0,0
+Retinal artery occlusion,RETINAL ARTERY OCCLUSION,5,FALSE,unmapped_pt,0,0
+Retinal disorder,RETINAL DISORDER,5,FALSE,unmapped_pt,0,0
+Retinopathy sickle cell,RETINOPATHY SICKLE CELL,5,FALSE,unmapped_pt,0,0
+Seasonal allergy,SEASONAL ALLERGY,5,FALSE,unmapped_pt,0,0
+Suicide attempt,SUICIDE ATTEMPT,5,FALSE,unmapped_pt,0,0
+Thirst,THIRST,5,FALSE,unmapped_pt,0,0
+Urinary retention,URINARY RETENTION,5,FALSE,unmapped_pt,0,0
+Use of accessory respiratory muscles,USE OF ACCESSORY RESPIRATORY MUSCLES,5,FALSE,unmapped_pt,0,0
+Ventricular septal defect,VENTRICULAR SEPTAL DEFECT,5,FALSE,unmapped_pt,0,0
+Vertigo,VERTIGO,5,FALSE,unmapped_pt,0,0
+Abnormal loss of weight,ABNORMAL LOSS OF WEIGHT,4,FALSE,unmapped_pt,0,0
+Abortion spontaneous,ABORTION SPONTANEOUS,4,FALSE,unmapped_pt,0,0
+Accidental overdose,ACCIDENTAL OVERDOSE,4,FALSE,unmapped_pt,0,0
+Acid-base balance disorder mixed,ACID-BASE BALANCE DISORDER MIXED,4,FALSE,unmapped_pt,0,0
+Adjustment disorder,ADJUSTMENT DISORDER,4,FALSE,unmapped_pt,0,0
+Adrenal insufficiency,ADRENAL INSUFFICIENCY,4,FALSE,unmapped_pt,0,0
+Adverse reaction,ADVERSE REACTION,4,FALSE,unmapped_pt,0,0
+Agranulocytosis,AGRANULOCYTOSIS,4,FALSE,unmapped_pt,0,0
+Antisocial behaviour,ANTISOCIAL BEHAVIOUR,4,FALSE,unmapped_pt,0,0
+Arterial occlusive disease,ARTERIAL OCCLUSIVE DISEASE,4,FALSE,unmapped_pt,0,0
+Blood glucose increased,BLOOD GLUCOSE INCREASED,4,FALSE,unmapped_pt,0,0
+Blood pressure diastolic abnormal,BLOOD PRESSURE DIASTOLIC ABNORMAL,4,FALSE,unmapped_pt,0,0
+Blood pressure diastolic decreased,BLOOD PRESSURE DIASTOLIC DECREASED,4,FALSE,unmapped_pt,0,0
+Blood urea increased,BLOOD UREA INCREASED,4,FALSE,unmapped_pt,0,0
+Burning sensation,BURNING SENSATION,4,FALSE,unmapped_pt,0,0
+Cerebellar atrophy,CEREBELLAR ATROPHY,4,FALSE,unmapped_pt,0,0
+Cerebral venous sinus thrombosis,CEREBRAL VENOUS SINUS THROMBOSIS,4,FALSE,unmapped_pt,0,0
+Chest discomfort,CHEST DISCOMFORT,4,FALSE,unmapped_pt,0,0
+Colitis ischaemic,COLITIS ISCHAEMIC,4,FALSE,unmapped_pt,0,0
+Conjunctival hyperaemia,CONJUNCTIVAL HYPERAEMIA,4,FALSE,unmapped_pt,0,0
+COVID-19,COVID-19,4,FALSE,unmapped_pt,0,0
+Deep vein thrombosis,DEEP VEIN THROMBOSIS,4,FALSE,unmapped_pt,0,0
+Dementia,DEMENTIA,4,FALSE,unmapped_pt,0,0
+Drug effect incomplete,DRUG EFFECT INCOMPLETE,4,FALSE,unmapped_pt,0,0
+Dyspnoea at rest,DYSPNOEA AT REST,4,FALSE,unmapped_pt,0,0
+Epistaxis,EPISTAXIS,4,FALSE,unmapped_pt,0,0
+Eye haemorrhage,EYE HAEMORRHAGE,4,FALSE,unmapped_pt,0,0
+Eyelid ptosis,EYELID PTOSIS,4,FALSE,unmapped_pt,0,0
+Familial periodic paralysis,FAMILIAL PERIODIC PARALYSIS,4,FALSE,unmapped_pt,0,0
+Feeling cold,FEELING COLD,4,FALSE,unmapped_pt,0,0
+Fluid retention,FLUID RETENTION,4,FALSE,unmapped_pt,0,0
+Gingival bleeding,GINGIVAL BLEEDING,4,FALSE,unmapped_pt,0,0
+Heart rate increased,HEART RATE INCREASED,4,FALSE,unmapped_pt,0,0
+Hepatic enzyme increased,HEPATIC ENZYME INCREASED,4,FALSE,unmapped_pt,0,0
+Hospitalisation,HOSPITALISATION,4,FALSE,unmapped_pt,0,0
+Hypoacusis,HYPOACUSIS,4,FALSE,unmapped_pt,0,0
+Hypophagia,HYPOPHAGIA,4,FALSE,unmapped_pt,0,0
+Hypotony of eye,HYPOTONY OF EYE,4,FALSE,unmapped_pt,0,0
+Hypovolaemic shock,HYPOVOLAEMIC SHOCK,4,FALSE,unmapped_pt,0,0
+Intracranial hypotension,INTRACRANIAL HYPOTENSION,4,FALSE,unmapped_pt,0,0
+Intraventricular haemorrhage,INTRAVENTRICULAR HAEMORRHAGE,4,FALSE,unmapped_pt,0,0
+Joint stiffness,JOINT STIFFNESS,4,FALSE,unmapped_pt,0,0
+Lip swelling,LIP SWELLING,4,FALSE,unmapped_pt,0,0
+Live birth,LIVE BIRTH,4,FALSE,unmapped_pt,0,0
+Liver injury,LIVER INJURY,4,FALSE,unmapped_pt,0,0
+Mental impairment,MENTAL IMPAIRMENT,4,FALSE,unmapped_pt,0,0
+Mitral valve incompetence,MITRAL VALVE INCOMPETENCE,4,FALSE,unmapped_pt,0,0
+Nasal flaring,NASAL FLARING,4,FALSE,unmapped_pt,0,0
+Neonatal respiratory distress,NEONATAL RESPIRATORY DISTRESS,4,FALSE,unmapped_pt,0,0
+Neoplasm progression,NEOPLASM PROGRESSION,4,FALSE,unmapped_pt,0,0
+Neurotoxicity,NEUROTOXICITY,4,FALSE,unmapped_pt,0,0
+Oral candidiasis,ORAL CANDIDIASIS,4,FALSE,unmapped_pt,0,0
+Paranoia,PARANOIA,4,FALSE,unmapped_pt,0,0
+Photocoagulation,PHOTOCOAGULATION,4,FALSE,unmapped_pt,0,0
+Photopsia,PHOTOPSIA,4,FALSE,unmapped_pt,0,0
+Premature delivery,PREMATURE DELIVERY,4,FALSE,unmapped_pt,0,0
+Product ineffective for unapproved use,PRODUCT INEFFECTIVE FOR UNAPPROVED USE,4,FALSE,unmapped_pt,0,0
+Product prescribing error,PRODUCT PRESCRIBING ERROR,4,FALSE,unmapped_pt,0,0
+Rash pruritic,RASH PRURITIC,4,FALSE,unmapped_pt,0,0
+Red blood cell sedimentation rate increased,RED BLOOD CELL SEDIMENTATION RATE INCREASED,4,FALSE,unmapped_pt,0,0
+Retching,RETCHING,4,FALSE,unmapped_pt,0,0
+Retinopathy haemorrhagic,RETINOPATHY HAEMORRHAGIC,4,FALSE,unmapped_pt,0,0
+Scratch,SCRATCH,4,FALSE,unmapped_pt,0,0
+Screaming,SCREAMING,4,FALSE,unmapped_pt,0,0
+Status asthmaticus,STATUS ASTHMATICUS,4,FALSE,unmapped_pt,0,0
+Subarachnoid haemorrhage,SUBARACHNOID HAEMORRHAGE,4,FALSE,unmapped_pt,0,0
+Suspected suicide,SUSPECTED SUICIDE,4,FALSE,unmapped_pt,0,0
+Thrombocytosis,THROMBOCYTOSIS,4,FALSE,unmapped_pt,0,0
+Torticollis,TORTICOLLIS,4,FALSE,unmapped_pt,0,0
+Tubulointerstitial nephritis,TUBULOINTERSTITIAL NEPHRITIS,4,FALSE,unmapped_pt,0,0
+Vascular occlusion,VASCULAR OCCLUSION,4,FALSE,unmapped_pt,0,0
+Viral uveitis,VIRAL UVEITIS,4,FALSE,unmapped_pt,0,0
+Volvulus of small bowel,VOLVULUS OF SMALL BOWEL,4,FALSE,unmapped_pt,0,0
+Abnormal faeces,ABNORMAL FAECES,3,FALSE,unmapped_pt,0,0
+Acute pulmonary oedema,ACUTE PULMONARY OEDEMA,3,FALSE,unmapped_pt,0,0
+Ammonia increased,AMMONIA INCREASED,3,FALSE,unmapped_pt,0,0
+Anger,ANGER,3,FALSE,unmapped_pt,0,0
+Anosmia,ANOSMIA,3,FALSE,unmapped_pt,0,0
+Arteriovenous fistula,ARTERIOVENOUS FISTULA,3,FALSE,unmapped_pt,0,0
+Bedridden,BEDRIDDEN,3,FALSE,unmapped_pt,0,0
+Benign intracranial hypertension,BENIGN INTRACRANIAL HYPERTENSION,3,FALSE,unmapped_pt,0,0
+Blindness transient,BLINDNESS TRANSIENT,3,FALSE,unmapped_pt,0,0
+Blood urine present,BLOOD URINE PRESENT,3,FALSE,unmapped_pt,0,0
+Body height below normal,BODY HEIGHT BELOW NORMAL,3,FALSE,unmapped_pt,0,0
+Bronchial hyperreactivity,BRONCHIAL HYPERREACTIVITY,3,FALSE,unmapped_pt,0,0
+Cardiotoxicity,CARDIOTOXICITY,3,FALSE,unmapped_pt,0,0
+Chromaturia,CHROMATURIA,3,FALSE,unmapped_pt,0,0
+Coagulopathy,COAGULOPATHY,3,FALSE,unmapped_pt,0,0
+Colour blindness,COLOUR BLINDNESS,3,FALSE,unmapped_pt,0,0
+Corneal opacity,CORNEAL OPACITY,3,FALSE,unmapped_pt,0,0
+Decreased activity,DECREASED ACTIVITY,3,FALSE,unmapped_pt,0,0
+Depressed mood,DEPRESSED MOOD,3,FALSE,unmapped_pt,0,0
+Diabetic retinopathy,DIABETIC RETINOPATHY,3,FALSE,unmapped_pt,0,0
+Diplegia,DIPLEGIA,3,FALSE,unmapped_pt,0,0
+Disability assessment scale score increased,DISABILITY ASSESSMENT SCALE SCORE INCREASED,3,FALSE,unmapped_pt,0,0
+Drug eruption,DRUG ERUPTION,3,FALSE,unmapped_pt,0,0
+Drug level increased,DRUG LEVEL INCREASED,3,FALSE,unmapped_pt,0,0
+Drug prescribing error,DRUG PRESCRIBING ERROR,3,FALSE,unmapped_pt,0,0
+Drug tolerance,DRUG TOLERANCE,3,FALSE,unmapped_pt,0,0
+Drug tolerance decreased,DRUG TOLERANCE DECREASED,3,FALSE,unmapped_pt,0,0
+Dry mouth,DRY MOUTH,3,FALSE,unmapped_pt,0,0
+Dysphonia,DYSPHONIA,3,FALSE,unmapped_pt,0,0
+Eating disorder,EATING DISORDER,3,FALSE,unmapped_pt,0,0
+Economic problem,ECONOMIC PROBLEM,3,FALSE,unmapped_pt,0,0
+Erosive duodenitis,EROSIVE DUODENITIS,3,FALSE,unmapped_pt,0,0
+Expired product administered,EXPIRED PRODUCT ADMINISTERED,3,FALSE,unmapped_pt,0,0
+Eye operation,EYE OPERATION,3,FALSE,unmapped_pt,0,0
+Flushing,FLUSHING,3,FALSE,unmapped_pt,0,0
+Frustration tolerance decreased,FRUSTRATION TOLERANCE DECREASED,3,FALSE,unmapped_pt,0,0
+Gastrointestinal mucosal exfoliation,GASTROINTESTINAL MUCOSAL EXFOLIATION,3,FALSE,unmapped_pt,0,0
+Gingival oedema,GINGIVAL OEDEMA,3,FALSE,unmapped_pt,0,0
+Haemodynamic instability,HAEMODYNAMIC INSTABILITY,3,FALSE,unmapped_pt,0,0
+Haemophagocytic lymphohistiocytosis,HAEMOPHAGOCYTIC LYMPHOHISTIOCYTOSIS,3,FALSE,unmapped_pt,0,0
+Heart rate decreased,HEART RATE DECREASED,3,FALSE,unmapped_pt,0,0
+Hepatic cirrhosis,HEPATIC CIRRHOSIS,3,FALSE,unmapped_pt,0,0
+Hepatic function abnormal,HEPATIC FUNCTION ABNORMAL,3,TRUE,hepatic,0,0
+Hepatic necrosis,HEPATIC NECROSIS,3,FALSE,unmapped_pt,0,0
+Hydronephrosis,HYDRONEPHROSIS,3,FALSE,unmapped_pt,0,0
+Hyperglycaemic hyperosmolar nonketotic syndrome,HYPERGLYCAEMIC HYPEROSMOLAR NONKETOTIC SYNDROME,3,FALSE,unmapped_pt,0,0
+Hypocalcaemia,HYPOCALCAEMIA,3,FALSE,unmapped_pt,0,0
+Illness,ILLNESS,3,FALSE,unmapped_pt,0,0
+Iris neovascularisation,IRIS NEOVASCULARISATION,3,FALSE,unmapped_pt,0,0
+Jaundice,JAUNDICE,3,FALSE,unmapped_pt,0,0
+Joint contracture,JOINT CONTRACTURE,3,FALSE,unmapped_pt,0,0
+Joint injury,JOINT INJURY,3,FALSE,unmapped_pt,0,0
+Keratopathy,KERATOPATHY,3,FALSE,unmapped_pt,0,0
+Klebsiella infection,KLEBSIELLA INFECTION,3,FALSE,unmapped_pt,0,0
+Liver function test abnormal,LIVER FUNCTION TEST ABNORMAL,3,FALSE,unmapped_pt,0,0
+Lymphadenopathy,LYMPHADENOPATHY,3,FALSE,unmapped_pt,0,0
+Macular ischaemia,MACULAR ISCHAEMIA,3,FALSE,unmapped_pt,0,0
+Maculopathy,MACULOPATHY,3,FALSE,unmapped_pt,0,0
+Muscle twitching,MUSCLE TWITCHING,3,FALSE,unmapped_pt,0,0
+Myasthenic syndrome,MYASTHENIC SYNDROME,3,FALSE,unmapped_pt,0,0
+Myocardial infarction,MYOCARDIAL INFARCTION,3,FALSE,unmapped_pt,0,0
+Nasopharyngitis,NASOPHARYNGITIS,3,FALSE,unmapped_pt,0,0
+Neuralgia,NEURALGIA,3,FALSE,unmapped_pt,0,0
+Optic neuritis,OPTIC NEURITIS,3,FALSE,unmapped_pt,0,0
+Optic neuropathy,OPTIC NEUROPATHY,3,FALSE,unmapped_pt,0,0
+Oropharyngeal pain,OROPHARYNGEAL PAIN,3,FALSE,unmapped_pt,0,0
+Osteoporosis,OSTEOPOROSIS,3,FALSE,unmapped_pt,0,0
+Paraesthesia oral,PARAESTHESIA ORAL,3,FALSE,unmapped_pt,0,0
+Parosmia,PAROSMIA,3,FALSE,unmapped_pt,0,0
+Peripheral coldness,PERIPHERAL COLDNESS,3,FALSE,unmapped_pt,0,0
+Peritoneal haemorrhage,PERITONEAL HAEMORRHAGE,3,FALSE,unmapped_pt,0,0
+Petit mal epilepsy,PETIT MAL EPILEPSY,3,FALSE,unmapped_pt,0,0
+Post procedural complication,POST PROCEDURAL COMPLICATION,3,FALSE,unmapped_pt,0,0
+Pre-existing condition improved,PRE-EXISTING CONDITION IMPROVED,3,FALSE,unmapped_pt,0,0
+Premature labour,PREMATURE LABOUR,3,FALSE,unmapped_pt,0,0
+Prescribed overdose,PRESCRIBED OVERDOSE,3,FALSE,unmapped_pt,0,0
+Product dispensing error,PRODUCT DISPENSING ERROR,3,FALSE,unmapped_pt,0,0
+Pulmonary arterial hypertension,PULMONARY ARTERIAL HYPERTENSION,3,FALSE,unmapped_pt,0,0
+Pulmonary haemorrhage,PULMONARY HAEMORRHAGE,3,FALSE,unmapped_pt,0,0
+Pulmonary hypertension,PULMONARY HYPERTENSION,3,FALSE,unmapped_pt,0,0
+Pulse absent,PULSE ABSENT,3,FALSE,unmapped_pt,0,0
+Punctate keratitis,PUNCTATE KERATITIS,3,FALSE,unmapped_pt,0,0
+Rash pustular,RASH PUSTULAR,3,FALSE,unmapped_pt,0,0
+Respiratory arrest,RESPIRATORY ARREST,3,FALSE,unmapped_pt,0,0
+Restlessness,RESTLESSNESS,3,FALSE,unmapped_pt,0,0
+Retinal haemorrhage,RETINAL HAEMORRHAGE,3,FALSE,unmapped_pt,0,0
+Retinal pigmentation,RETINAL PIGMENTATION,3,FALSE,unmapped_pt,0,0
+Retinal toxicity,RETINAL TOXICITY,3,FALSE,unmapped_pt,0,0
+Retinal vascular disorder,RETINAL VASCULAR DISORDER,3,FALSE,unmapped_pt,0,0
+Retroperitoneal haemorrhage,RETROPERITONEAL HAEMORRHAGE,3,FALSE,unmapped_pt,0,0
+Sepsis neonatal,SEPSIS NEONATAL,3,FALSE,unmapped_pt,0,0
+Sinus headache,SINUS HEADACHE,3,FALSE,unmapped_pt,0,0
+Skin burning sensation,SKIN BURNING SENSATION,3,FALSE,unmapped_pt,0,0
+Staphylococcal bacteraemia,STAPHYLOCOCCAL BACTERAEMIA,3,FALSE,unmapped_pt,0,0
+Stridor,STRIDOR,3,FALSE,unmapped_pt,0,0
+Surgery,SURGERY,3,FALSE,unmapped_pt,0,0
+Tachycardia foetal,TACHYCARDIA FOETAL,3,FALSE,unmapped_pt,0,0
+Therapeutic product ineffective,THERAPEUTIC PRODUCT INEFFECTIVE,3,FALSE,unmapped_pt,0,0
+Therapy interrupted,THERAPY INTERRUPTED,3,FALSE,unmapped_pt,0,0
+Tooth disorder,TOOTH DISORDER,3,FALSE,unmapped_pt,0,0
+Type I hypersensitivity,TYPE I HYPERSENSITIVITY,3,FALSE,unmapped_pt,0,0
+Ulcerative keratitis,ULCERATIVE KERATITIS,3,FALSE,unmapped_pt,0,0
+Unmasking of previously unidentified disease,UNMASKING OF PREVIOUSLY UNIDENTIFIED DISEASE,3,FALSE,unmapped_pt,0,0
+Urine odour abnormal,URINE ODOUR ABNORMAL,3,FALSE,unmapped_pt,0,0
+Urine output decreased,URINE OUTPUT DECREASED,3,FALSE,unmapped_pt,0,0
+Ventricular fibrillation,VENTRICULAR FIBRILLATION,3,FALSE,unmapped_pt,0,0
+Ventricular tachycardia,VENTRICULAR TACHYCARDIA,3,FALSE,unmapped_pt,0,0
+Wrong technique in product usage process,WRONG TECHNIQUE IN PRODUCT USAGE PROCESS,3,FALSE,unmapped_pt,0,0
+Abdominal pain lower,ABDOMINAL PAIN LOWER,2,FALSE,unmapped_pt,0,0
+Accidental exposure to product,ACCIDENTAL EXPOSURE TO PRODUCT,2,FALSE,unmapped_pt,0,0
+Acute hepatic failure,ACUTE HEPATIC FAILURE,2,FALSE,unmapped_pt,0,0
+Akinesia,AKINESIA,2,FALSE,unmapped_pt,0,0
+Alkalosis,ALKALOSIS,2,FALSE,unmapped_pt,0,0
+Anaphylactic shock,ANAPHYLACTIC SHOCK,2,FALSE,unmapped_pt,0,0
+Angioedema,ANGIOEDEMA,2,FALSE,unmapped_pt,0,0
+Anterior chamber cell,ANTERIOR CHAMBER CELL,2,FALSE,unmapped_pt,0,0
+Anterior chamber fibrin,ANTERIOR CHAMBER FIBRIN,2,FALSE,unmapped_pt,0,0
+Ascites,ASCITES,2,FALSE,unmapped_pt,0,0
+Aspartate aminotransferase increased,ASPARTATE AMINOTRANSFERASE INCREASED,2,FALSE,unmapped_pt,0,0
+Atrial fibrillation,ATRIAL FIBRILLATION,2,FALSE,unmapped_pt,0,0
+Aura,AURA,2,FALSE,unmapped_pt,0,0
+Azotaemia,AZOTAEMIA,2,FALSE,unmapped_pt,0,0
+B-lymphocyte count decreased,B-LYMPHOCYTE COUNT DECREASED,2,FALSE,unmapped_pt,0,0
+Benign breast neoplasm,BENIGN BREAST NEOPLASM,2,FALSE,unmapped_pt,0,0
+Bladder irritation,BLADDER IRRITATION,2,FALSE,unmapped_pt,0,0
+Bleeding time prolonged,BLEEDING TIME PROLONGED,2,FALSE,unmapped_pt,0,0
+Blood creatine phosphokinase increased,BLOOD CREATINE PHOSPHOKINASE INCREASED,2,FALSE,unmapped_pt,0,0
+Blood gases abnormal,BLOOD GASES ABNORMAL,2,FALSE,unmapped_pt,0,0
+Blood glucose decreased,BLOOD GLUCOSE DECREASED,2,FALSE,unmapped_pt,0,0
+Blood immunoglobulin E increased,BLOOD IMMUNOGLOBULIN E INCREASED,2,FALSE,unmapped_pt,0,0
+Bone decalcification,BONE DECALCIFICATION,2,FALSE,unmapped_pt,0,0
+Bone disorder,BONE DISORDER,2,FALSE,unmapped_pt,0,0
+Bone marrow disorder,BONE MARROW DISORDER,2,FALSE,unmapped_pt,0,0
+Bradycardia neonatal,BRADYCARDIA NEONATAL,2,FALSE,unmapped_pt,0,0
+Bradykinesia,BRADYKINESIA,2,FALSE,unmapped_pt,0,0
+Brain death,BRAIN DEATH,2,FALSE,unmapped_pt,0,0
+Brain injury,BRAIN INJURY,2,FALSE,unmapped_pt,0,0
+Brain stem microhaemorrhage,BRAIN STEM MICROHAEMORRHAGE,2,FALSE,unmapped_pt,0,0
+Breast cancer,BREAST CANCER,2,FALSE,unmapped_pt,0,0
+Breath sounds abnormal,BREATH SOUNDS ABNORMAL,2,FALSE,unmapped_pt,0,0
+Bundle branch block,BUNDLE BRANCH BLOCK,2,FALSE,unmapped_pt,0,0
+Campylobacter infection,CAMPYLOBACTER INFECTION,2,FALSE,unmapped_pt,0,0
+Cardiovascular disorder,CARDIOVASCULAR DISORDER,2,FALSE,unmapped_pt,0,0
+CD4 lymphocytes decreased,CD4 LYMPHOCYTES DECREASED,2,FALSE,unmapped_pt,0,0
+Cerebellar microhaemorrhage,CEREBELLAR MICROHAEMORRHAGE,2,FALSE,unmapped_pt,0,0
+Cerebral microhaemorrhage,CEREBRAL MICROHAEMORRHAGE,2,FALSE,unmapped_pt,0,0
+Cerebral vasoconstriction,CEREBRAL VASOCONSTRICTION,2,FALSE,unmapped_pt,0,0
+Cerebral ventricle dilatation,CEREBRAL VENTRICLE DILATATION,2,FALSE,unmapped_pt,0,0
+Charles Bonnet syndrome,CHARLES BONNET SYNDROME,2,FALSE,unmapped_pt,0,0
+Choking,CHOKING,2,FALSE,unmapped_pt,0,0
+Chorioretinal disorder,CHORIORETINAL DISORDER,2,FALSE,unmapped_pt,0,0
+Chorioretinopathy,CHORIORETINOPATHY,2,FALSE,unmapped_pt,0,0
+Choroidal haemorrhage,CHOROIDAL HAEMORRHAGE,2,FALSE,unmapped_pt,0,0
+Ciliary body disorder,CILIARY BODY DISORDER,2,FALSE,unmapped_pt,0,0
+Coeliac disease,COELIAC DISEASE,2,FALSE,unmapped_pt,0,0
+Coma scale abnormal,COMA SCALE ABNORMAL,2,FALSE,unmapped_pt,0,0
+Congenital hepatobiliary anomaly,CONGENITAL HEPATOBILIARY ANOMALY,2,FALSE,unmapped_pt,0,0
+Conjunctival disorder,CONJUNCTIVAL DISORDER,2,FALSE,unmapped_pt,0,0
+Conjunctival filtering bleb leak,CONJUNCTIVAL FILTERING BLEB LEAK,2,FALSE,unmapped_pt,0,0
+Conjunctival oedema,CONJUNCTIVAL OEDEMA,2,FALSE,unmapped_pt,0,0
+Conjunctival scar,CONJUNCTIVAL SCAR,2,FALSE,unmapped_pt,0,0
+Conjunctivitis,CONJUNCTIVITIS,2,FALSE,unmapped_pt,0,0
+Convulsion,CONVULSION,2,FALSE,unmapped_pt,0,0
+Corneal dystrophy,CORNEAL DYSTROPHY,2,FALSE,unmapped_pt,0,0
+Corneal endothelial cell loss,CORNEAL ENDOTHELIAL CELL LOSS,2,FALSE,unmapped_pt,0,0
+Cranial nerve paralysis,CRANIAL NERVE PARALYSIS,2,FALSE,unmapped_pt,0,0
+CSF pressure increased,CSF PRESSURE INCREASED,2,TRUE,disease_marker,0,1
+Decubitus ulcer,DECUBITUS ULCER,2,FALSE,unmapped_pt,0,0
+Deep anterior chamber of the eye,DEEP ANTERIOR CHAMBER OF THE EYE,2,FALSE,unmapped_pt,0,0
+Depressive symptom,DEPRESSIVE SYMPTOM,2,FALSE,unmapped_pt,0,0
+Device deposit issue,DEVICE DEPOSIT ISSUE,2,FALSE,unmapped_pt,0,0
+Device malfunction,DEVICE MALFUNCTION,2,FALSE,unmapped_pt,0,0
+Disseminated cryptococcosis,DISSEMINATED CRYPTOCOCCOSIS,2,FALSE,unmapped_pt,0,0
+Drug abuse,DRUG ABUSE,2,FALSE,unmapped_pt,0,0
+Drug administered to patient of inappropriate age,DRUG ADMINISTERED TO PATIENT OF INAPPROPRIATE AGE,2,FALSE,unmapped_pt,0,0
+Drug administration error,DRUG ADMINISTRATION ERROR,2,FALSE,unmapped_pt,0,0
+Drug effect less than expected,DRUG EFFECT LESS THAN EXPECTED,2,FALSE,unmapped_pt,0,0
+Duodenal ulcer haemorrhage,DUODENAL ULCER HAEMORRHAGE,2,FALSE,unmapped_pt,0,0
+Dysstasia,DYSSTASIA,2,FALSE,unmapped_pt,0,0
+Ear congestion,EAR CONGESTION,2,FALSE,unmapped_pt,0,0
+Ecchymosis,ECCHYMOSIS,2,FALSE,unmapped_pt,0,0
+Electrocardiogram T wave amplitude decreased,ELECTROCARDIOGRAM T WAVE AMPLITUDE DECREASED,2,FALSE,unmapped_pt,0,0
+Electrolyte depletion,ELECTROLYTE DEPLETION,2,FALSE,unmapped_pt,0,0
+Endophthalmitis,ENDOPHTHALMITIS,2,FALSE,unmapped_pt,0,0
+Eye infection viral,EYE INFECTION VIRAL,2,FALSE,unmapped_pt,0,0
+Eye luxation,EYE LUXATION,2,FALSE,unmapped_pt,0,0
+Eye movement disorder,EYE MOVEMENT DISORDER,2,FALSE,unmapped_pt,0,0
+Eyelid cyst,EYELID CYST,2,FALSE,unmapped_pt,0,0
+Fat embolism syndrome,FAT EMBOLISM SYNDROME,2,FALSE,unmapped_pt,0,0
+Fear of open spaces,FEAR OF OPEN SPACES,2,FALSE,unmapped_pt,0,0
+Feeling jittery,FEELING JITTERY,2,FALSE,unmapped_pt,0,0
+Feeling of despair,FEELING OF DESPAIR,2,FALSE,unmapped_pt,0,0
+Flatulence,FLATULENCE,2,FALSE,unmapped_pt,0,0
+Foetal hypokinesia,FOETAL HYPOKINESIA,2,FALSE,unmapped_pt,0,0
+Foetal monitoring abnormal,FOETAL MONITORING ABNORMAL,2,FALSE,unmapped_pt,0,0
+Food allergy,FOOD ALLERGY,2,FALSE,unmapped_pt,0,0
+Formication,FORMICATION,2,FALSE,unmapped_pt,0,0
+Fundoscopy abnormal,FUNDOSCOPY ABNORMAL,2,FALSE,unmapped_pt,0,0
+Gallbladder disorder,GALLBLADDER DISORDER,2,FALSE,unmapped_pt,0,0
+Gastrointestinal tract irritation,GASTROINTESTINAL TRACT IRRITATION,2,FALSE,unmapped_pt,0,0
+Gastrooesophageal reflux disease,GASTROOESOPHAGEAL REFLUX DISEASE,2,FALSE,unmapped_pt,0,0
+Glossodynia,GLOSSODYNIA,2,FALSE,unmapped_pt,0,0
+Graft complication,GRAFT COMPLICATION,2,FALSE,unmapped_pt,0,0
+Haematemesis,HAEMATEMESIS,2,FALSE,unmapped_pt,0,0
+Haemoglobin decreased,HAEMOGLOBIN DECREASED,2,FALSE,unmapped_pt,0,0
+Haemolysis,HAEMOLYSIS,2,FALSE,unmapped_pt,0,0
+Haemolytic anaemia,HAEMOLYTIC ANAEMIA,2,FALSE,unmapped_pt,0,0
+Haemorrhagic stroke,HAEMORRHAGIC STROKE,2,FALSE,unmapped_pt,0,0
+"Hallucination, auditory","HALLUCINATION, AUDITORY",2,FALSE,unmapped_pt,0,0
+Head injury,HEAD INJURY,2,FALSE,unmapped_pt,0,0
+Health assessment questionnaire score increased,HEALTH ASSESSMENT QUESTIONNAIRE SCORE INCREASED,2,FALSE,unmapped_pt,0,0
+Hepatic encephalopathy,HEPATIC ENCEPHALOPATHY,2,FALSE,unmapped_pt,0,0
+Hepatosplenomegaly,HEPATOSPLENOMEGALY,2,FALSE,unmapped_pt,0,0
+Hereditary ataxia,HEREDITARY ATAXIA,2,FALSE,unmapped_pt,0,0
+Hot flush,HOT FLUSH,2,FALSE,unmapped_pt,0,0
+Hyperaemia,HYPERAEMIA,2,FALSE,unmapped_pt,0,0
+Hyperaesthesia,HYPERAESTHESIA,2,FALSE,unmapped_pt,0,0
+Hyperchloraemia,HYPERCHLORAEMIA,2,FALSE,unmapped_pt,0,0
+Hyperkeratosis,HYPERKERATOSIS,2,FALSE,unmapped_pt,0,0
+Hyperphosphataemia,HYPERPHOSPHATAEMIA,2,FALSE,unmapped_pt,0,0
+Hypersomnia,HYPERSOMNIA,2,FALSE,unmapped_pt,0,0
+Hypoaesthesia oral,HYPOAESTHESIA ORAL,2,FALSE,unmapped_pt,0,0
+Hypoalbuminaemia,HYPOALBUMINAEMIA,2,FALSE,unmapped_pt,0,0
+Hypomagnesaemia,HYPOMAGNESAEMIA,2,FALSE,unmapped_pt,0,0
+Hypopyon,HYPOPYON,2,FALSE,unmapped_pt,0,0
+Hypothermia,HYPOTHERMIA,2,FALSE,unmapped_pt,0,0
+Hypotonia,HYPOTONIA,2,FALSE,unmapped_pt,0,0
+Hypoventilation,HYPOVENTILATION,2,FALSE,unmapped_pt,0,0
+Ill-defined disorder,ILL-DEFINED DISORDER,2,FALSE,unmapped_pt,0,0
+Immune system disorder,IMMUNE SYSTEM DISORDER,2,FALSE,unmapped_pt,0,0
+Impaired work ability,IMPAIRED WORK ABILITY,2,FALSE,unmapped_pt,0,0
+Inappropriate schedule of drug administration,INAPPROPRIATE SCHEDULE OF DRUG ADMINISTRATION,2,FALSE,unmapped_pt,0,0
+Incision site haemorrhage,INCISION SITE HAEMORRHAGE,2,FALSE,unmapped_pt,0,0
+Incorrect product administration duration,INCORRECT PRODUCT ADMINISTRATION DURATION,2,FALSE,unmapped_pt,0,0
+Increased appetite,INCREASED APPETITE,2,FALSE,unmapped_pt,0,0
+Infantile apnoea,INFANTILE APNOEA,2,FALSE,unmapped_pt,0,0
+Influenza like illness,INFLUENZA LIKE ILLNESS,2,FALSE,unmapped_pt,0,0
+Injection site bruising,INJECTION SITE BRUISING,2,FALSE,unmapped_pt,0,0
+Injection site pain,INJECTION SITE PAIN,2,FALSE,unmapped_pt,0,0
+Injection site rash,INJECTION SITE RASH,2,FALSE,unmapped_pt,0,0
+Intentional dose omission,INTENTIONAL DOSE OMISSION,2,FALSE,unmapped_pt,0,0
+Intracranial aneurysm,INTRACRANIAL ANEURYSM,2,FALSE,unmapped_pt,0,0
+Iris adhesions,IRIS ADHESIONS,2,FALSE,unmapped_pt,0,0
+Iris atrophy,IRIS ATROPHY,2,FALSE,unmapped_pt,0,0
+Joint instability,JOINT INSTABILITY,2,FALSE,unmapped_pt,0,0
+Keratoplasty,KERATOPLASTY,2,FALSE,unmapped_pt,0,0
+Kyphosis,KYPHOSIS,2,FALSE,unmapped_pt,0,0
+Lacunar infarction,LACUNAR INFARCTION,2,FALSE,unmapped_pt,0,0
+Laryngitis,LARYNGITIS,2,FALSE,unmapped_pt,0,0
+Leukoencephalopathy,LEUKOENCEPHALOPATHY,2,FALSE,unmapped_pt,0,0
+Libido decreased,LIBIDO DECREASED,2,FALSE,unmapped_pt,0,0
+Limb injury,LIMB INJURY,2,FALSE,unmapped_pt,0,0
+Limb malformation,LIMB MALFORMATION,2,FALSE,unmapped_pt,0,0
+Liver disorder,LIVER DISORDER,2,FALSE,unmapped_pt,0,0
+Lymphangioma,LYMPHANGIOMA,2,FALSE,unmapped_pt,0,0
+Malignant glaucoma,MALIGNANT GLAUCOMA,2,FALSE,unmapped_pt,0,0
+Malignant neoplasm progression,MALIGNANT NEOPLASM PROGRESSION,2,FALSE,unmapped_pt,0,0
+Mast cell activation syndrome,MAST CELL ACTIVATION SYNDROME,2,FALSE,unmapped_pt,0,0
+Medication overuse headache,MEDICATION OVERUSE HEADACHE,2,FALSE,unmapped_pt,0,0
+Meningioma,MENINGIOMA,2,FALSE,unmapped_pt,0,0
+Monoplegia,MONOPLEGIA,2,FALSE,unmapped_pt,0,0
+Mood swings,MOOD SWINGS,2,FALSE,unmapped_pt,0,0
+Mouth ulceration,MOUTH ULCERATION,2,FALSE,unmapped_pt,0,0
+Muscle contractions involuntary,MUSCLE CONTRACTIONS INVOLUNTARY,2,FALSE,unmapped_pt,0,0
+Muscle hypertrophy,MUSCLE HYPERTROPHY,2,FALSE,unmapped_pt,0,0
+Muscle injury,MUSCLE INJURY,2,FALSE,unmapped_pt,0,0
+Mydriasis,MYDRIASIS,2,FALSE,unmapped_pt,0,0
+Myotonia,MYOTONIA,2,FALSE,unmapped_pt,0,0
+Necrotising retinitis,NECROTISING RETINITIS,2,FALSE,unmapped_pt,0,0
+Neonatal disorder,NEONATAL DISORDER,2,FALSE,unmapped_pt,0,0
+Neonatal hypoxia,NEONATAL HYPOXIA,2,FALSE,unmapped_pt,0,0
+Neonatal respiratory distress syndrome,NEONATAL RESPIRATORY DISTRESS SYNDROME,2,FALSE,unmapped_pt,0,0
+Nephropathy toxic,NEPHROPATHY TOXIC,2,FALSE,unmapped_pt,0,0
+Neutrophil count decreased,NEUTROPHIL COUNT DECREASED,2,FALSE,unmapped_pt,0,0
+Nonreassuring foetal heart rate pattern,NONREASSURING FOETAL HEART RATE PATTERN,2,FALSE,unmapped_pt,0,0
+Numb chin syndrome,NUMB CHIN SYNDROME,2,FALSE,unmapped_pt,0,0
+Obsessive thoughts,OBSESSIVE THOUGHTS,2,FALSE,unmapped_pt,0,0
+Ocular discomfort,OCULAR DISCOMFORT,2,FALSE,unmapped_pt,0,0
+Optic disc haemorrhage,OPTIC DISC HAEMORRHAGE,2,FALSE,unmapped_pt,0,0
+Optic nerve cupping,OPTIC NERVE CUPPING,2,FALSE,unmapped_pt,0,0
+Pain of skin,PAIN OF SKIN,2,FALSE,unmapped_pt,0,0
+Panic attack,PANIC ATTACK,2,FALSE,unmapped_pt,0,0
+Parkinson's disease,PARKINSON'S DISEASE,2,FALSE,unmapped_pt,0,0
+Parvovirus B19 infection,PARVOVIRUS B19 INFECTION,2,FALSE,unmapped_pt,0,0
+Pelvic fracture,PELVIC FRACTURE,2,FALSE,unmapped_pt,0,0
+Pelvic pain,PELVIC PAIN,2,FALSE,unmapped_pt,0,0
+Periarthritis,PERIARTHRITIS,2,FALSE,unmapped_pt,0,0
+Peritonitis,PERITONITIS,2,FALSE,unmapped_pt,0,0
+Personality change,PERSONALITY CHANGE,2,FALSE,unmapped_pt,0,0
+Petechiae,PETECHIAE,2,FALSE,unmapped_pt,0,0
+Pigmentary glaucoma,PIGMENTARY GLAUCOMA,2,FALSE,unmapped_pt,0,0
+Pigmentation disorder,PIGMENTATION DISORDER,2,FALSE,unmapped_pt,0,0
+Platelet count decreased,PLATELET COUNT DECREASED,2,FALSE,unmapped_pt,0,0
+Pneumonia staphylococcal,PNEUMONIA STAPHYLOCOCCAL,2,FALSE,unmapped_pt,0,0
+Polyneuropathy,POLYNEUROPATHY,2,FALSE,unmapped_pt,0,0
+Pregnancy with implant contraceptive,PREGNANCY WITH IMPLANT CONTRACEPTIVE,2,FALSE,unmapped_pt,0,0
+Premature rupture of membranes,PREMATURE RUPTURE OF MEMBRANES,2,FALSE,unmapped_pt,0,0
+Presbyopia,PRESBYOPIA,2,FALSE,unmapped_pt,0,0
+Procalcitonin increased,PROCALCITONIN INCREASED,2,FALSE,unmapped_pt,0,0
+Product administration error,PRODUCT ADMINISTRATION ERROR,2,FALSE,unmapped_pt,0,0
+Product administration interrupted,PRODUCT ADMINISTRATION INTERRUPTED,2,FALSE,unmapped_pt,0,0
+Product dose omission,PRODUCT DOSE OMISSION,2,FALSE,unmapped_pt,0,0
+Product dose omission issue,PRODUCT DOSE OMISSION ISSUE,2,FALSE,unmapped_pt,0,0
+Product physical issue,PRODUCT PHYSICAL ISSUE,2,FALSE,unmapped_pt,0,0
+Product preparation error,PRODUCT PREPARATION ERROR,2,FALSE,unmapped_pt,0,0
+Product residue present,PRODUCT RESIDUE PRESENT,2,FALSE,unmapped_pt,0,0
+Psychomotor hyperactivity,PSYCHOMOTOR HYPERACTIVITY,2,FALSE,unmapped_pt,0,0
+Psychomotor skills impaired,PSYCHOMOTOR SKILLS IMPAIRED,2,FALSE,unmapped_pt,0,0
+Pulmonary lymphangiectasia,PULMONARY LYMPHANGIECTASIA,2,FALSE,unmapped_pt,0,0
+Pulseless electrical activity,PULSELESS ELECTRICAL ACTIVITY,2,FALSE,unmapped_pt,0,0
+Pupillary block,PUPILLARY BLOCK,2,FALSE,unmapped_pt,0,0
+Pupillary deformity,PUPILLARY DEFORMITY,2,FALSE,unmapped_pt,0,0
+Rales,RALES,2,FALSE,unmapped_pt,0,0
+Refraction disorder,REFRACTION DISORDER,2,FALSE,unmapped_pt,0,0
+Renal cell carcinoma,RENAL CELL CARCINOMA,2,FALSE,unmapped_pt,0,0
+Renal injury,RENAL INJURY,2,FALSE,unmapped_pt,0,0
+Renal pain,RENAL PAIN,2,FALSE,unmapped_pt,0,0
+Respiratory depression,RESPIRATORY DEPRESSION,2,FALSE,unmapped_pt,0,0
+Retinal degeneration,RETINAL DEGENERATION,2,FALSE,unmapped_pt,0,0
+Retinal ischaemia,RETINAL ISCHAEMIA,2,FALSE,unmapped_pt,0,0
+Retinal vein occlusion,RETINAL VEIN OCCLUSION,2,FALSE,unmapped_pt,0,0
+Ruptured cerebral aneurysm,RUPTURED CEREBRAL ANEURYSM,2,FALSE,unmapped_pt,0,0
+Scab,SCAB,2,FALSE,unmapped_pt,0,0
+Scleral buckling surgery,SCLERAL BUCKLING SURGERY,2,FALSE,unmapped_pt,0,0
+Scleritis,SCLERITIS,2,FALSE,unmapped_pt,0,0
+Self-medication,SELF-MEDICATION,2,FALSE,unmapped_pt,0,0
+Sickle cell trait,SICKLE CELL TRAIT,2,FALSE,unmapped_pt,0,0
+Skin abrasion,SKIN ABRASION,2,FALSE,unmapped_pt,0,0
+Skin erosion,SKIN EROSION,2,FALSE,unmapped_pt,0,0
+Sleep apnoea syndrome,SLEEP APNOEA SYNDROME,2,FALSE,unmapped_pt,0,0
+Sluggishness,SLUGGISHNESS,2,FALSE,unmapped_pt,0,0
+Small size placenta,SMALL SIZE PLACENTA,2,FALSE,unmapped_pt,0,0
+Squamous cell carcinoma of skin,SQUAMOUS CELL CARCINOMA OF SKIN,2,FALSE,unmapped_pt,0,0
+Staphylococcal infection,STAPHYLOCOCCAL INFECTION,2,FALSE,unmapped_pt,0,0
+Staring,STARING,2,FALSE,unmapped_pt,0,0
+Stomatitis,STOMATITIS,2,FALSE,unmapped_pt,0,0
+Strabismus,STRABISMUS,2,FALSE,unmapped_pt,0,0
+Streptococcal infection,STREPTOCOCCAL INFECTION,2,FALSE,unmapped_pt,0,0
+Subdural hygroma,SUBDURAL HYGROMA,2,FALSE,unmapped_pt,0,0
+Suicidal behaviour,SUICIDAL BEHAVIOUR,2,FALSE,unmapped_pt,0,0
+Swelling,SWELLING,2,FALSE,unmapped_pt,0,0
+Swollen tongue,SWOLLEN TONGUE,2,FALSE,unmapped_pt,0,0
+Symmetrical drug-related intertriginous and flexural exanthema,SYMMETRICAL DRUG-RELATED INTERTRIGINOUS AND FLEXURAL EXANTHEMA,2,FALSE,unmapped_pt,0,0
+Syndactyly,SYNDACTYLY,2,FALSE,unmapped_pt,0,0
+Systemic inflammatory response syndrome,SYSTEMIC INFLAMMATORY RESPONSE SYNDROME,2,FALSE,unmapped_pt,0,0
+Tendon injury,TENDON INJURY,2,FALSE,unmapped_pt,0,0
+Tension headache,TENSION HEADACHE,2,FALSE,unmapped_pt,0,0
+Therapeutic product cross-reactivity,THERAPEUTIC PRODUCT CROSS-REACTIVITY,2,FALSE,unmapped_pt,0,0
+Thrombotic microangiopathy,THROMBOTIC MICROANGIOPATHY,2,FALSE,unmapped_pt,0,0
+Thyroid function test abnormal,THYROID FUNCTION TEST ABNORMAL,2,FALSE,unmapped_pt,0,0
+Thyroxine decreased,THYROXINE DECREASED,2,FALSE,unmapped_pt,0,0
+Torsade de pointes,TORSADE DE POINTES,2,FALSE,unmapped_pt,0,0
+Toxic anterior segment syndrome,TOXIC ANTERIOR SEGMENT SYNDROME,2,FALSE,unmapped_pt,0,0
+Trabeculectomy,TRABECULECTOMY,2,FALSE,unmapped_pt,0,0
+Transaminases increased,TRANSAMINASES INCREASED,2,FALSE,unmapped_pt,0,0
+Transient ischaemic attack,TRANSIENT ISCHAEMIC ATTACK,2,FALSE,unmapped_pt,0,0
+Tricuspid valve incompetence,TRICUSPID VALVE INCOMPETENCE,2,FALSE,unmapped_pt,0,0
+Ultrasound Doppler abnormal,ULTRASOUND DOPPLER ABNORMAL,2,FALSE,unmapped_pt,0,0
+Unintended pregnancy,UNINTENDED PREGNANCY,2,FALSE,unmapped_pt,0,0
+Upper gastrointestinal haemorrhage,UPPER GASTROINTESTINAL HAEMORRHAGE,2,FALSE,unmapped_pt,0,0
+Upper respiratory tract infection,UPPER RESPIRATORY TRACT INFECTION,2,FALSE,unmapped_pt,0,0
+Ureteric obstruction,URETERIC OBSTRUCTION,2,FALSE,unmapped_pt,0,0
+Urinary incontinence,URINARY INCONTINENCE,2,FALSE,unmapped_pt,0,0
+Vaginal haemorrhage,VAGINAL HAEMORRHAGE,2,FALSE,unmapped_pt,0,0
+Venoocclusive disease,VENOOCCLUSIVE DISEASE,2,FALSE,unmapped_pt,0,0
+Venous thrombosis,VENOUS THROMBOSIS,2,FALSE,unmapped_pt,0,0
+Verbal abuse,VERBAL ABUSE,2,FALSE,unmapped_pt,0,0
+Visceral congestion,VISCERAL CONGESTION,2,FALSE,unmapped_pt,0,0
+Visual acuity tests abnormal,VISUAL ACUITY TESTS ABNORMAL,2,FALSE,unmapped_pt,0,0
+Visual perseveration,VISUAL PERSEVERATION,2,FALSE,unmapped_pt,0,0
+Vitamin D deficiency,VITAMIN D DEFICIENCY,2,FALSE,unmapped_pt,0,0
+Vitreous floaters,VITREOUS FLOATERS,2,FALSE,unmapped_pt,0,0
+Vogt-Koyanagi-Harada disease,VOGT-KOYANAGI-HARADA DISEASE,2,FALSE,unmapped_pt,0,0
+ABASIA,ABASIA,1,FALSE,unmapped_pt,0,0
+Abasia,ABASIA,1,FALSE,unmapped_pt,0,0
+ABDOMINAL DISCOMFORT,ABDOMINAL DISCOMFORT,1,FALSE,unmapped_pt,0,0
+Abdominal sepsis,ABDOMINAL SEPSIS,1,FALSE,unmapped_pt,0,0
+Abdominal tenderness,ABDOMINAL TENDERNESS,1,FALSE,unmapped_pt,0,0
+Abdominal wall operation,ABDOMINAL WALL OPERATION,1,FALSE,unmapped_pt,0,0
+Abortion early,ABORTION EARLY,1,FALSE,unmapped_pt,0,0
+Abulia,ABULIA,1,FALSE,unmapped_pt,0,0
+Achromobacter infection,ACHROMOBACTER INFECTION,1,FALSE,unmapped_pt,0,0
+Acquired immunodeficiency syndrome,ACQUIRED IMMUNODEFICIENCY SYNDROME,1,FALSE,unmapped_pt,0,0
+Acrochordon,ACROCHORDON,1,FALSE,unmapped_pt,0,0
+Acute lung injury,ACUTE LUNG INJURY,1,FALSE,unmapped_pt,0,0
+Acute lymphocytic leukaemia,ACUTE LYMPHOCYTIC LEUKAEMIA,1,FALSE,unmapped_pt,0,0
+Acute myeloid leukaemia,ACUTE MYELOID LEUKAEMIA,1,FALSE,unmapped_pt,0,0
+Acute respiratory distress syndrome,ACUTE RESPIRATORY DISTRESS SYNDROME,1,FALSE,unmapped_pt,0,0
+Adenocarcinoma,ADENOCARCINOMA,1,FALSE,unmapped_pt,0,0
+Adrenal suppression,ADRENAL SUPPRESSION,1,FALSE,unmapped_pt,0,0
+Aerophagia,AEROPHAGIA,1,FALSE,unmapped_pt,0,0
+Affect lability,AFFECT LABILITY,1,FALSE,unmapped_pt,0,0
+Affective disorder,AFFECTIVE DISORDER,1,FALSE,unmapped_pt,0,0
+Alanine aminotransferase increased,ALANINE AMINOTRANSFERASE INCREASED,1,FALSE,unmapped_pt,0,0
+Allergy to animal,ALLERGY TO ANIMAL,1,FALSE,unmapped_pt,0,0
+Altered visual depth perception,ALTERED VISUAL DEPTH PERCEPTION,1,FALSE,unmapped_pt,0,0
+Amenorrhoea,AMENORRHOEA,1,FALSE,unmapped_pt,0,0
+Anaemia folate deficiency,ANAEMIA FOLATE DEFICIENCY,1,FALSE,unmapped_pt,0,0
+Aneurysm,ANEURYSM,1,FALSE,unmapped_pt,0,0
+Anhidrosis,ANHIDROSIS,1,FALSE,unmapped_pt,0,0
+Anion gap,ANION GAP,1,FALSE,unmapped_pt,0,0
+Anion gap increased,ANION GAP INCREASED,1,FALSE,unmapped_pt,0,0
+Anterior chamber angle neovascularisation,ANTERIOR CHAMBER ANGLE NEOVASCULARISATION,1,FALSE,unmapped_pt,0,0
+Apgar score abnormal,APGAR SCORE ABNORMAL,1,FALSE,unmapped_pt,0,0
+Aphagia,APHAGIA,1,FALSE,unmapped_pt,0,0
+Aplastic anaemia,APLASTIC ANAEMIA,1,TRUE,hematologic_hypersensitivity,0,0
+Apnoea neonatal,APNOEA NEONATAL,1,FALSE,unmapped_pt,0,0
+Apparent death,APPARENT DEATH,1,FALSE,unmapped_pt,0,0
+Appendix disorder,APPENDIX DISORDER,1,FALSE,unmapped_pt,0,0
+Arachnoiditis,ARACHNOIDITIS,1,FALSE,unmapped_pt,0,0
+Arnold-Chiari malformation,ARNOLD-CHIARI MALFORMATION,1,FALSE,unmapped_pt,0,0
+Arthritis,ARTHRITIS,1,FALSE,unmapped_pt,0,0
+Artificial rupture of membranes,ARTIFICIAL RUPTURE OF MEMBRANES,1,FALSE,unmapped_pt,0,0
+Aspiration,ASPIRATION,1,FALSE,unmapped_pt,0,0
+ASTHENIA,ASTHENIA,1,TRUE,common_tolerability,1,0
+Asthenopia,ASTHENOPIA,1,FALSE,unmapped_pt,0,0
+Atrial flutter,ATRIAL FLUTTER,1,FALSE,unmapped_pt,0,0
+Atrioventricular block,ATRIOVENTRICULAR BLOCK,1,FALSE,unmapped_pt,0,0
+Atrioventricular block complete,ATRIOVENTRICULAR BLOCK COMPLETE,1,FALSE,unmapped_pt,0,0
+Attention deficit hyperactivity disorder,ATTENTION DEFICIT HYPERACTIVITY DISORDER,1,FALSE,unmapped_pt,0,0
+Autism,AUTISM,1,FALSE,unmapped_pt,0,0
+Autophobia,AUTOPHOBIA,1,FALSE,unmapped_pt,0,0
+Bacteraemia,BACTERAEMIA,1,FALSE,unmapped_pt,0,0
+Basal cell carcinoma,BASAL CELL CARCINOMA,1,FALSE,unmapped_pt,0,0
+Basilar migraine,BASILAR MIGRAINE,1,FALSE,unmapped_pt,0,0
+Bladder cancer,BLADDER CANCER,1,FALSE,unmapped_pt,0,0
+Blepharal pigmentation,BLEPHARAL PIGMENTATION,1,FALSE,unmapped_pt,0,0
+"Blood 1,25-dihydroxycholecalciferol increased","BLOOD 1,25-DIHYDROXYCHOLECALCIFEROL INCREASED",1,FALSE,unmapped_pt,0,0
+Blood albumin decreased,BLOOD ALBUMIN DECREASED,1,FALSE,unmapped_pt,0,0
+Blood bilirubin increased,BLOOD BILIRUBIN INCREASED,1,FALSE,unmapped_pt,0,0
+Blood creatinine abnormal,BLOOD CREATININE ABNORMAL,1,FALSE,unmapped_pt,0,0
+Blood disorder,BLOOD DISORDER,1,FALSE,unmapped_pt,0,0
+Blood iron increased,BLOOD IRON INCREASED,1,FALSE,unmapped_pt,0,0
+Blood ketone body increased,BLOOD KETONE BODY INCREASED,1,FALSE,unmapped_pt,0,0
+Blood lactate dehydrogenase increased,BLOOD LACTATE DEHYDROGENASE INCREASED,1,FALSE,unmapped_pt,0,0
+Blood magnesium decreased,BLOOD MAGNESIUM DECREASED,1,FALSE,unmapped_pt,0,0
+Blood magnesium increased,BLOOD MAGNESIUM INCREASED,1,FALSE,unmapped_pt,0,0
+Blood pH decreased,BLOOD PH DECREASED,1,FALSE,unmapped_pt,0,0
+Blood phosphorus decreased,BLOOD PHOSPHORUS DECREASED,1,FALSE,unmapped_pt,0,0
+Blood pressure immeasurable,BLOOD PRESSURE IMMEASURABLE,1,FALSE,unmapped_pt,0,0
+Blood prolactin decreased,BLOOD PROLACTIN DECREASED,1,FALSE,unmapped_pt,0,0
+Blood prolactin increased,BLOOD PROLACTIN INCREASED,1,FALSE,unmapped_pt,0,0
+Blood sodium decreased,BLOOD SODIUM DECREASED,1,FALSE,unmapped_pt,0,0
+Blood testosterone abnormal,BLOOD TESTOSTERONE ABNORMAL,1,FALSE,unmapped_pt,0,0
+Blood urea abnormal,BLOOD UREA ABNORMAL,1,FALSE,unmapped_pt,0,0
+Body height decreased,BODY HEIGHT DECREASED,1,FALSE,unmapped_pt,0,0
+Body temperature fluctuation,BODY TEMPERATURE FLUCTUATION,1,FALSE,unmapped_pt,0,0
+Body temperature increased,BODY TEMPERATURE INCREASED,1,FALSE,unmapped_pt,0,0
+Bone development abnormal,BONE DEVELOPMENT ABNORMAL,1,FALSE,unmapped_pt,0,0
+Bone lesion,BONE LESION,1,FALSE,unmapped_pt,0,0
+Bone marrow failure,BONE MARROW FAILURE,1,FALSE,unmapped_pt,0,0
+Bradyarrhythmia,BRADYARRHYTHMIA,1,FALSE,unmapped_pt,0,0
+Bradyphrenia,BRADYPHRENIA,1,FALSE,unmapped_pt,0,0
+Brain neoplasm,BRAIN NEOPLASM,1,FALSE,unmapped_pt,0,0
+Breakthrough pain,BREAKTHROUGH PAIN,1,FALSE,unmapped_pt,0,0
+Breast inflammation,BREAST INFLAMMATION,1,FALSE,unmapped_pt,0,0
+Breast pain,BREAST PAIN,1,FALSE,unmapped_pt,0,0
+Bronchitis chronic,BRONCHITIS CHRONIC,1,FALSE,unmapped_pt,0,0
+Bronchospasm,BRONCHOSPASM,1,FALSE,unmapped_pt,0,0
+Brudzinski's sign,BRUDZINSKI'S SIGN,1,FALSE,unmapped_pt,0,0
+Bullous oedema of the bladder,BULLOUS OEDEMA OF THE BLADDER,1,FALSE,unmapped_pt,0,0
+Bundle branch block right,BUNDLE BRANCH BLOCK RIGHT,1,FALSE,unmapped_pt,0,0
+Calcium deficiency,CALCIUM DEFICIENCY,1,FALSE,unmapped_pt,0,0
+Calculus urinary,CALCULUS URINARY,1,FALSE,unmapped_pt,0,0
+Candida infection,CANDIDA INFECTION,1,FALSE,unmapped_pt,0,0
+Capillary leak syndrome,CAPILLARY LEAK SYNDROME,1,FALSE,unmapped_pt,0,0
+Cardiac disorder,CARDIAC DISORDER,1,FALSE,unmapped_pt,0,0
+Cardiac hypertrophy,CARDIAC HYPERTROPHY,1,FALSE,unmapped_pt,0,0
+Cardiac murmur,CARDIAC MURMUR,1,FALSE,unmapped_pt,0,0
+Cardiac ventricular thrombosis,CARDIAC VENTRICULAR THROMBOSIS,1,FALSE,unmapped_pt,0,0
+Cardiomegaly,CARDIOMEGALY,1,FALSE,unmapped_pt,0,0
+Cardiomyopathy,CARDIOMYOPATHY,1,FALSE,unmapped_pt,0,0
+Carotid artery stenosis,CAROTID ARTERY STENOSIS,1,FALSE,unmapped_pt,0,0
+Catheter site haemorrhage,CATHETER SITE HAEMORRHAGE,1,FALSE,unmapped_pt,0,0
+Catheterisation cardiac,CATHETERISATION CARDIAC,1,FALSE,unmapped_pt,0,0
+Catheterisation cardiac abnormal,CATHETERISATION CARDIAC ABNORMAL,1,FALSE,unmapped_pt,0,0
+Cellulitis,CELLULITIS,1,FALSE,unmapped_pt,0,0
+Central sleep apnoea syndrome,CENTRAL SLEEP APNOEA SYNDROME,1,FALSE,unmapped_pt,0,0
+Cerebral haemorrhage,CEREBRAL HAEMORRHAGE,1,FALSE,unmapped_pt,0,0
+Cerebral hyperperfusion syndrome,CEREBRAL HYPERPERFUSION SYNDROME,1,FALSE,unmapped_pt,0,0
+Cerebrospinal fluid leakage,CEREBROSPINAL FLUID LEAKAGE,1,FALSE,unmapped_pt,0,0
+Chalazion,CHALAZION,1,FALSE,unmapped_pt,0,0
+Change of bowel habit,CHANGE OF BOWEL HABIT,1,FALSE,unmapped_pt,0,0
+Cheilitis,CHEILITIS,1,FALSE,unmapped_pt,0,0
+Chest X-ray abnormal,CHEST X-RAY ABNORMAL,1,FALSE,unmapped_pt,0,0
+Cholecystitis acute,CHOLECYSTITIS ACUTE,1,FALSE,unmapped_pt,0,0
+Cholestasis,CHOLESTASIS,1,FALSE,unmapped_pt,0,0
+Choreoathetosis,CHOREOATHETOSIS,1,FALSE,unmapped_pt,0,0
+Choroidal infarction,CHOROIDAL INFARCTION,1,FALSE,unmapped_pt,0,0
+Chromatopsia,CHROMATOPSIA,1,FALSE,unmapped_pt,0,0
+Chronic kidney disease,CHRONIC KIDNEY DISEASE,1,FALSE,unmapped_pt,0,0
+Chronic sinusitis,CHRONIC SINUSITIS,1,FALSE,unmapped_pt,0,0
+Ciliary muscle spasm,CILIARY MUSCLE SPASM,1,FALSE,unmapped_pt,0,0
+Circadian rhythm sleep disorder,CIRCADIAN RHYTHM SLEEP DISORDER,1,FALSE,unmapped_pt,0,0
+Circulatory collapse,CIRCULATORY COLLAPSE,1,FALSE,unmapped_pt,0,0
+Circumstance or information capable of leading to medication error,CIRCUMSTANCE OR INFORMATION CAPABLE OF LEADING TO MEDICATION ERROR,1,FALSE,unmapped_pt,0,0
+Cleft palate,CLEFT PALATE,1,FALSE,unmapped_pt,0,0
+Clumsiness,CLUMSINESS,1,FALSE,unmapped_pt,0,0
+Colon gangrene,COLON GANGRENE,1,FALSE,unmapped_pt,0,0
+Colour blindness acquired,COLOUR BLINDNESS ACQUIRED,1,FALSE,unmapped_pt,0,0
+Complications of bone marrow transplant,COMPLICATIONS OF BONE MARROW TRANSPLANT,1,FALSE,unmapped_pt,0,0
+Congenital cleft hand,CONGENITAL CLEFT HAND,1,FALSE,unmapped_pt,0,0
+Congenital ectodermal dysplasia,CONGENITAL ECTODERMAL DYSPLASIA,1,FALSE,unmapped_pt,0,0
+Congenital hand malformation,CONGENITAL HAND MALFORMATION,1,FALSE,unmapped_pt,0,0
+Congenital neurological disorder,CONGENITAL NEUROLOGICAL DISORDER,1,FALSE,unmapped_pt,0,0
+Congenital urethral anomaly,CONGENITAL URETHRAL ANOMALY,1,FALSE,unmapped_pt,0,0
+Conjunctival granuloma,CONJUNCTIVAL GRANULOMA,1,FALSE,unmapped_pt,0,0
+Conjunctival haemorrhage,CONJUNCTIVAL HAEMORRHAGE,1,FALSE,unmapped_pt,0,0
+Consciousness fluctuating,CONSCIOUSNESS FLUCTUATING,1,FALSE,unmapped_pt,0,0
+Continuous haemodiafiltration,CONTINUOUS HAEMODIAFILTRATION,1,FALSE,unmapped_pt,0,0
+Coombs negative haemolytic anaemia,COOMBS NEGATIVE HAEMOLYTIC ANAEMIA,1,FALSE,unmapped_pt,0,0
+Coordination abnormal,COORDINATION ABNORMAL,1,FALSE,unmapped_pt,0,0
+Corneal defect,CORNEAL DEFECT,1,FALSE,unmapped_pt,0,0
+Corneal disorder,CORNEAL DISORDER,1,FALSE,unmapped_pt,0,0
+Corneal pigmentation,CORNEAL PIGMENTATION,1,FALSE,unmapped_pt,0,0
+Corneal scar,CORNEAL SCAR,1,FALSE,unmapped_pt,0,0
+Corneal thickening,CORNEAL THICKENING,1,FALSE,unmapped_pt,0,0
+Corneal transplant,CORNEAL TRANSPLANT,1,FALSE,unmapped_pt,0,0
+Coronavirus infection,CORONAVIRUS INFECTION,1,FALSE,unmapped_pt,0,0
+Cortisol decreased,CORTISOL DECREASED,1,FALSE,unmapped_pt,0,0
+Craniocerebral injury,CRANIOCEREBRAL INJURY,1,FALSE,unmapped_pt,0,0
+Cryptococcal meningoencephalitis,CRYPTOCOCCAL MENINGOENCEPHALITIS,1,FALSE,unmapped_pt,0,0
+Crystal urine present,CRYSTAL URINE PRESENT,1,FALSE,unmapped_pt,0,0
+CSF pressure decreased,CSF PRESSURE DECREASED,1,FALSE,unmapped_pt,0,0
+CSF shunt operation,CSF SHUNT OPERATION,1,FALSE,unmapped_pt,0,0
+CSF test abnormal,CSF TEST ABNORMAL,1,FALSE,unmapped_pt,0,0
+CSF volume increased,CSF VOLUME INCREASED,1,FALSE,unmapped_pt,0,0
+Cyanosis neonatal,CYANOSIS NEONATAL,1,FALSE,unmapped_pt,0,0
+Cystitis,CYSTITIS,1,FALSE,unmapped_pt,0,0
+Cystitis haemorrhagic,CYSTITIS HAEMORRHAGIC,1,FALSE,unmapped_pt,0,0
+Cytogenetic abnormality,CYTOGENETIC ABNORMALITY,1,FALSE,unmapped_pt,0,0
+Cytokine release syndrome,CYTOKINE RELEASE SYNDROME,1,FALSE,unmapped_pt,0,0
+Cytomegalovirus chorioretinitis,CYTOMEGALOVIRUS CHORIORETINITIS,1,FALSE,unmapped_pt,0,0
+Cytomegalovirus infection reactivation,CYTOMEGALOVIRUS INFECTION REACTIVATION,1,FALSE,unmapped_pt,0,0
+Deafness unilateral,DEAFNESS UNILATERAL,1,FALSE,unmapped_pt,0,0
+Decreased eye contact,DECREASED EYE CONTACT,1,FALSE,unmapped_pt,0,0
+Dermatitis,DERMATITIS,1,FALSE,unmapped_pt,0,0
+Dermatitis bullous,DERMATITIS BULLOUS,1,FALSE,unmapped_pt,0,0
+Dermatitis contact,DERMATITIS CONTACT,1,FALSE,unmapped_pt,0,0
+Dermatitis exfoliative,DERMATITIS EXFOLIATIVE,1,FALSE,unmapped_pt,0,0
+Developmental delay,DEVELOPMENTAL DELAY,1,FALSE,unmapped_pt,0,0
+Device use issue,DEVICE USE ISSUE,1,FALSE,unmapped_pt,0,0
+Diabetes mellitus inadequate control,DIABETES MELLITUS INADEQUATE CONTROL,1,FALSE,unmapped_pt,0,0
+Dialysis,DIALYSIS,1,FALSE,unmapped_pt,0,0
+Diphtheria,DIPHTHERIA,1,FALSE,unmapped_pt,0,0
+Disorder of sex development,DISORDER OF SEX DEVELOPMENT,1,FALSE,unmapped_pt,0,0
+Dissociation,DISSOCIATION,1,FALSE,unmapped_pt,0,0
+Dissociative disorder,DISSOCIATIVE DISORDER,1,FALSE,unmapped_pt,0,0
+DIZZINESS,DIZZINESS,1,TRUE,common_tolerability,1,0
+Dizziness postural,DIZZINESS POSTURAL,1,FALSE,unmapped_pt,0,0
+Documented hypersensitivity to administered product,DOCUMENTED HYPERSENSITIVITY TO ADMINISTERED PRODUCT,1,FALSE,unmapped_pt,0,0
+Drug dispensing error,DRUG DISPENSING ERROR,1,FALSE,unmapped_pt,0,0
+Drug dose omission,DRUG DOSE OMISSION,1,FALSE,unmapped_pt,0,0
+Drug half-life increased,DRUG HALF-LIFE INCREASED,1,FALSE,unmapped_pt,0,0
+DRUG INTERACTION,DRUG INTERACTION,1,FALSE,unmapped_pt,0,0
+Drug level above therapeutic,DRUG LEVEL ABOVE THERAPEUTIC,1,FALSE,unmapped_pt,0,0
+Drug withdrawal convulsions,DRUG WITHDRAWAL CONVULSIONS,1,FALSE,unmapped_pt,0,0
+Drug-disease interaction,DRUG-DISEASE INTERACTION,1,FALSE,unmapped_pt,0,0
+DRY MOUTH,DRY MOUTH,1,FALSE,unmapped_pt,0,0
+Duodenal perforation,DUODENAL PERFORATION,1,FALSE,unmapped_pt,0,0
+Duodenal ulcer,DUODENAL ULCER,1,FALSE,unmapped_pt,0,0
+Dysaesthesia,DYSAESTHESIA,1,FALSE,unmapped_pt,0,0
+Dyskinesia,DYSKINESIA,1,FALSE,unmapped_pt,0,0
+Dysmorphism,DYSMORPHISM,1,FALSE,unmapped_pt,0,0
+Dysphemia,DYSPHEMIA,1,FALSE,unmapped_pt,0,0
+DYSPNOEA,DYSPNOEA,1,FALSE,unmapped_pt,0,0
+Dyspraxia,DYSPRAXIA,1,FALSE,unmapped_pt,0,0
+Dysprosody,DYSPROSODY,1,FALSE,unmapped_pt,0,0
+Dystonia,DYSTONIA,1,FALSE,unmapped_pt,0,0
+Dystonic tremor,DYSTONIC TREMOR,1,FALSE,unmapped_pt,0,0
+Ear discomfort,EAR DISCOMFORT,1,FALSE,unmapped_pt,0,0
+Ear haemorrhage,EAR HAEMORRHAGE,1,FALSE,unmapped_pt,0,0
+Ejection fraction decreased,EJECTION FRACTION DECREASED,1,FALSE,unmapped_pt,0,0
+Electrocardiogram abnormal,ELECTROCARDIOGRAM ABNORMAL,1,FALSE,unmapped_pt,0,0
+Electrocardiogram change,ELECTROCARDIOGRAM CHANGE,1,FALSE,unmapped_pt,0,0
+Electrocardiogram QRS complex prolonged,ELECTROCARDIOGRAM QRS COMPLEX PROLONGED,1,FALSE,unmapped_pt,0,0
+Elevated mood,ELEVATED MOOD,1,FALSE,unmapped_pt,0,0
+Embolism,EMBOLISM,1,FALSE,unmapped_pt,0,0
+Emotional disorder,EMOTIONAL DISORDER,1,FALSE,unmapped_pt,0,0
+Emphysema,EMPHYSEMA,1,FALSE,unmapped_pt,0,0
+Empty sella syndrome,EMPTY SELLA SYNDROME,1,FALSE,unmapped_pt,0,0
+Encopresis,ENCOPRESIS,1,FALSE,unmapped_pt,0,0
+Enuresis,ENURESIS,1,FALSE,unmapped_pt,0,0
+Erectile dysfunction,ERECTILE DYSFUNCTION,1,FALSE,unmapped_pt,0,0
+Erythema multiforme,ERYTHEMA MULTIFORME,1,FALSE,unmapped_pt,0,0
+Erythema of eyelid,ERYTHEMA OF EYELID,1,FALSE,unmapped_pt,0,0
+Erythromelalgia,ERYTHROMELALGIA,1,FALSE,unmapped_pt,0,0
+Escherichia infection,ESCHERICHIA INFECTION,1,FALSE,unmapped_pt,0,0
+Escherichia urinary tract infection,ESCHERICHIA URINARY TRACT INFECTION,1,FALSE,unmapped_pt,0,0
+Eustachian tube disorder,EUSTACHIAN TUBE DISORDER,1,FALSE,unmapped_pt,0,0
+Excessive eye blinking,EXCESSIVE EYE BLINKING,1,FALSE,unmapped_pt,0,0
+Exophthalmos,EXOPHTHALMOS,1,FALSE,unmapped_pt,0,0
+Exposure to toxic agent,EXPOSURE TO TOXIC AGENT,1,FALSE,unmapped_pt,0,0
+Exposure via ingestion,EXPOSURE VIA INGESTION,1,FALSE,unmapped_pt,0,0
+Extradural abscess,EXTRADURAL ABSCESS,1,FALSE,unmapped_pt,0,0
+Extravasation,EXTRAVASATION,1,FALSE,unmapped_pt,0,0
+Eye allergy,EYE ALLERGY,1,FALSE,unmapped_pt,0,0
+Eye colour change,EYE COLOUR CHANGE,1,FALSE,unmapped_pt,0,0
+Eye infection,EYE INFECTION,1,FALSE,unmapped_pt,0,0
+Eye infection fungal,EYE INFECTION FUNGAL,1,FALSE,unmapped_pt,0,0
+Eye injury,EYE INJURY,1,FALSE,unmapped_pt,0,0
+Eye oedema,EYE OEDEMA,1,FALSE,unmapped_pt,0,0
+Eye operation complication,EYE OPERATION COMPLICATION,1,FALSE,unmapped_pt,0,0
+Eye pruritus,EYE PRURITUS,1,FALSE,unmapped_pt,0,0
+Eyelid margin crusting,EYELID MARGIN CRUSTING,1,FALSE,unmapped_pt,0,0
+Eyelid myokymia,EYELID MYOKYMIA,1,FALSE,unmapped_pt,0,0
+Eyelid oedema,EYELID OEDEMA,1,FALSE,unmapped_pt,0,0
+Facial bones fracture,FACIAL BONES FRACTURE,1,FALSE,unmapped_pt,0,0
+Facial pain,FACIAL PAIN,1,FALSE,unmapped_pt,0,0
+Faeces pale,FAECES PALE,1,FALSE,unmapped_pt,0,0
+Familial mediterranean fever,FAMILIAL MEDITERRANEAN FEVER,1,FALSE,unmapped_pt,0,0
+FATIGUE,FATIGUE,1,TRUE,common_tolerability,1,0
+Febrile infection-related epilepsy syndrome,FEBRILE INFECTION-RELATED EPILEPSY SYNDROME,1,FALSE,unmapped_pt,0,0
+Febrile neutropenia,FEBRILE NEUTROPENIA,1,FALSE,unmapped_pt,0,0
+Feeding disorder,FEEDING DISORDER,1,FALSE,unmapped_pt,0,0
+Feeling hot,FEELING HOT,1,FALSE,unmapped_pt,0,0
+Feeling of body temperature change,FEELING OF BODY TEMPERATURE CHANGE,1,FALSE,unmapped_pt,0,0
+Feminisation acquired,FEMINISATION ACQUIRED,1,FALSE,unmapped_pt,0,0
+Femur fracture,FEMUR FRACTURE,1,FALSE,unmapped_pt,0,0
+Fibromyalgia,FIBROMYALGIA,1,FALSE,unmapped_pt,0,0
+Fistula,FISTULA,1,FALSE,unmapped_pt,0,0
+Floppy iris syndrome,FLOPPY IRIS SYNDROME,1,FALSE,unmapped_pt,0,0
+Foaming at mouth,FOAMING AT MOUTH,1,FALSE,unmapped_pt,0,0
+Focal dyscognitive seizures,FOCAL DYSCOGNITIVE SEIZURES,1,FALSE,unmapped_pt,0,0
+Folliculitis,FOLLICULITIS,1,FALSE,unmapped_pt,0,0
+Food aversion,FOOD AVERSION,1,FALSE,unmapped_pt,0,0
+Food interaction,FOOD INTERACTION,1,FALSE,unmapped_pt,0,0
+Foreign body in eye,FOREIGN BODY IN EYE,1,FALSE,unmapped_pt,0,0
+Fracture,FRACTURE,1,FALSE,unmapped_pt,0,0
+Frequent bowel movements,FREQUENT BOWEL MOVEMENTS,1,FALSE,unmapped_pt,0,0
+Fungal infection,FUNGAL INFECTION,1,FALSE,unmapped_pt,0,0
+Furuncle,FURUNCLE,1,FALSE,unmapped_pt,0,0
+Fusobacterium infection,FUSOBACTERIUM INFECTION,1,FALSE,unmapped_pt,0,0
+GAIT DISTURBANCE,GAIT DISTURBANCE,1,FALSE,unmapped_pt,0,0
+Gait inability,GAIT INABILITY,1,FALSE,unmapped_pt,0,0
+Gamma-glutamyltransferase increased,GAMMA-GLUTAMYLTRANSFERASE INCREASED,1,FALSE,unmapped_pt,0,0
+Gastrectomy,GASTRECTOMY,1,FALSE,unmapped_pt,0,0
+Gastric disorder,GASTRIC DISORDER,1,FALSE,unmapped_pt,0,0
+Gastric lavage abnormal,GASTRIC LAVAGE ABNORMAL,1,FALSE,unmapped_pt,0,0
+Gastritis erosive,GASTRITIS EROSIVE,1,FALSE,unmapped_pt,0,0
+Gastroenteritis viral,GASTROENTERITIS VIRAL,1,FALSE,unmapped_pt,0,0
+Gastrointestinal motility disorder,GASTROINTESTINAL MOTILITY DISORDER,1,FALSE,unmapped_pt,0,0
+Gene mutation,GENE MUTATION,1,FALSE,unmapped_pt,0,0
+General physical condition abnormal,GENERAL PHYSICAL CONDITION ABNORMAL,1,FALSE,unmapped_pt,0,0
+Generalised erythema,GENERALISED ERYTHEMA,1,FALSE,unmapped_pt,0,0
+Generalised oedema,GENERALISED OEDEMA,1,FALSE,unmapped_pt,0,0
+Genital abscess,GENITAL ABSCESS,1,FALSE,unmapped_pt,0,0
+Genital pain,GENITAL PAIN,1,FALSE,unmapped_pt,0,0
+Gestational diabetes,GESTATIONAL DIABETES,1,FALSE,unmapped_pt,0,0
+Gingival disorder,GINGIVAL DISORDER,1,FALSE,unmapped_pt,0,0
+Glomerular filtration rate decreased,GLOMERULAR FILTRATION RATE DECREASED,1,FALSE,unmapped_pt,0,0
+Glomerulonephritis,GLOMERULONEPHRITIS,1,FALSE,unmapped_pt,0,0
+Glycogen storage disease type IV,GLYCOGEN STORAGE DISEASE TYPE IV,1,FALSE,unmapped_pt,0,0
+Glycosylated haemoglobin increased,GLYCOSYLATED HAEMOGLOBIN INCREASED,1,FALSE,unmapped_pt,0,0
+Grip strength decreased,GRIP STRENGTH DECREASED,1,FALSE,unmapped_pt,0,0
+Guillain-Barre syndrome,GUILLAIN-BARRE SYNDROME,1,FALSE,unmapped_pt,0,0
+Haematochezia,HAEMATOCHEZIA,1,FALSE,unmapped_pt,0,0
+Haematological infection,HAEMATOLOGICAL INFECTION,1,FALSE,unmapped_pt,0,0
+Haematoma infection,HAEMATOMA INFECTION,1,FALSE,unmapped_pt,0,0
+Haematoma muscle,HAEMATOMA MUSCLE,1,FALSE,unmapped_pt,0,0
+Haemochromatosis,HAEMOCHROMATOSIS,1,FALSE,unmapped_pt,0,0
+Haemoconcentration,HAEMOCONCENTRATION,1,FALSE,unmapped_pt,0,0
+Haemoglobinopathy,HAEMOGLOBINOPATHY,1,FALSE,unmapped_pt,0,0
+Hair texture abnormal,HAIR TEXTURE ABNORMAL,1,FALSE,unmapped_pt,0,0
+"Hallucinations, mixed","HALLUCINATIONS, MIXED",1,FALSE,unmapped_pt,0,0
+Hand deformity,HAND DEFORMITY,1,FALSE,unmapped_pt,0,0
+Hangover,HANGOVER,1,FALSE,unmapped_pt,0,0
+Head titubation,HEAD TITUBATION,1,FALSE,unmapped_pt,0,0
+Heat stroke,HEAT STROKE,1,FALSE,unmapped_pt,0,0
+Hepatic pain,HEPATIC PAIN,1,FALSE,unmapped_pt,0,0
+Hepatic steatosis,HEPATIC STEATOSIS,1,FALSE,unmapped_pt,0,0
+Hepatitis,HEPATITIS,1,FALSE,unmapped_pt,0,0
+Hepatitis acute,HEPATITIS ACUTE,1,FALSE,unmapped_pt,0,0
+Hepatitis cholestatic,HEPATITIS CHOLESTATIC,1,FALSE,unmapped_pt,0,0
+Hepatosplenic T-cell lymphoma,HEPATOSPLENIC T-CELL LYMPHOMA,1,FALSE,unmapped_pt,0,0
+Hepatotoxicity,HEPATOTOXICITY,1,FALSE,unmapped_pt,0,0
+Hereditary optic atrophy,HEREDITARY OPTIC ATROPHY,1,FALSE,unmapped_pt,0,0
+Herpes ophthalmic,HERPES OPHTHALMIC,1,FALSE,unmapped_pt,0,0
+Herpes simplex,HERPES SIMPLEX,1,FALSE,unmapped_pt,0,0
+Herpes virus infection,HERPES VIRUS INFECTION,1,FALSE,unmapped_pt,0,0
+Herpes zoster,HERPES ZOSTER,1,FALSE,unmapped_pt,0,0
+High-altitude pulmonary oedema,HIGH-ALTITUDE PULMONARY OEDEMA,1,FALSE,unmapped_pt,0,0
+Hip surgery,HIP SURGERY,1,FALSE,unmapped_pt,0,0
+Histology abnormal,HISTOLOGY ABNORMAL,1,FALSE,unmapped_pt,0,0
+Hordeolum,HORDEOLUM,1,FALSE,unmapped_pt,0,0
+Human herpes virus 6 serology positive,HUMAN HERPES VIRUS 6 SEROLOGY POSITIVE,1,FALSE,unmapped_pt,0,0
+Hyperacusis,HYPERACUSIS,1,FALSE,unmapped_pt,0,0
+Hypercalcaemia,HYPERCALCAEMIA,1,FALSE,unmapped_pt,0,0
+Hypercalciuria,HYPERCALCIURIA,1,FALSE,unmapped_pt,0,0
+Hypercoagulation,HYPERCOAGULATION,1,FALSE,unmapped_pt,0,0
+Hyperhomocysteinaemia,HYPERHOMOCYSTEINAEMIA,1,FALSE,unmapped_pt,0,0
+Hyperlactacidaemia,HYPERLACTACIDAEMIA,1,FALSE,unmapped_pt,0,0
+Hypermetabolism,HYPERMETABOLISM,1,FALSE,unmapped_pt,0,0
+Hypernatraemia,HYPERNATRAEMIA,1,FALSE,unmapped_pt,0,0
+Hyperosmolar hyperglycaemic state,HYPEROSMOLAR HYPERGLYCAEMIC STATE,1,FALSE,unmapped_pt,0,0
+Hyperphagia,HYPERPHAGIA,1,FALSE,unmapped_pt,0,0
+Hyperthermia,HYPERTHERMIA,1,FALSE,unmapped_pt,0,0
+Hypertonia,HYPERTONIA,1,FALSE,unmapped_pt,0,0
+Hyperuricaemia,HYPERURICAEMIA,1,FALSE,unmapped_pt,0,0
+Hypervolaemia,HYPERVOLAEMIA,1,FALSE,unmapped_pt,0,0
+Hypoaesthesia eye,HYPOAESTHESIA EYE,1,FALSE,unmapped_pt,0,0
+Hypodontia,HYPODONTIA,1,FALSE,unmapped_pt,0,0
+Hypohidrosis,HYPOHIDROSIS,1,FALSE,unmapped_pt,0,0
+Hypopnoea,HYPOPNOEA,1,FALSE,unmapped_pt,0,0
+Hypospadias,HYPOSPADIAS,1,FALSE,unmapped_pt,0,0
+Hypotonia neonatal,HYPOTONIA NEONATAL,1,FALSE,unmapped_pt,0,0
+Hypoxic-ischaemic encephalopathy,HYPOXIC-ISCHAEMIC ENCEPHALOPATHY,1,FALSE,unmapped_pt,0,0
+Hypozincaemia,HYPOZINCAEMIA,1,FALSE,unmapped_pt,0,0
+IgA nephropathy,IGA NEPHROPATHY,1,FALSE,unmapped_pt,0,0
+IIIrd nerve paralysis,IIIRD NERVE PARALYSIS,1,FALSE,unmapped_pt,0,0
+Ileus,ILEUS,1,FALSE,unmapped_pt,0,0
+Illogical thinking,ILLOGICAL THINKING,1,FALSE,unmapped_pt,0,0
+Illusion,ILLUSION,1,FALSE,unmapped_pt,0,0
+Immune thrombocytopenic purpura,IMMUNE THROMBOCYTOPENIC PURPURA,1,FALSE,unmapped_pt,0,0
+Immunosuppressant drug level increased,IMMUNOSUPPRESSANT DRUG LEVEL INCREASED,1,FALSE,unmapped_pt,0,0
+Immunosuppression,IMMUNOSUPPRESSION,1,FALSE,unmapped_pt,0,0
+Impaired gastric emptying,IMPAIRED GASTRIC EMPTYING,1,FALSE,unmapped_pt,0,0
+Impaired healing,IMPAIRED HEALING,1,FALSE,unmapped_pt,0,0
+Impetigo,IMPETIGO,1,FALSE,unmapped_pt,0,0
+Incarcerated hernia,INCARCERATED HERNIA,1,FALSE,unmapped_pt,0,0
+Incoherent,INCOHERENT,1,FALSE,unmapped_pt,0,0
+Incontinence,INCONTINENCE,1,FALSE,unmapped_pt,0,0
+Incorrect route of product administration,INCORRECT ROUTE OF PRODUCT ADMINISTRATION,1,FALSE,unmapped_pt,0,0
+Increased insulin requirement,INCREASED INSULIN REQUIREMENT,1,FALSE,unmapped_pt,0,0
+Infectious pleural effusion,INFECTIOUS PLEURAL EFFUSION,1,FALSE,unmapped_pt,0,0
+Influenza,INFLUENZA,1,FALSE,unmapped_pt,0,0
+Inhibitory drug interaction,INHIBITORY DRUG INTERACTION,1,FALSE,unmapped_pt,0,0
+Initial insomnia,INITIAL INSOMNIA,1,FALSE,unmapped_pt,0,0
+Injection site mass,INJECTION SITE MASS,1,FALSE,unmapped_pt,0,0
+Injection site reaction,INJECTION SITE REACTION,1,FALSE,unmapped_pt,0,0
+Injection site vesicles,INJECTION SITE VESICLES,1,FALSE,unmapped_pt,0,0
+INSOMNIA,INSOMNIA,1,FALSE,unmapped_pt,0,0
+Intentional self-injury,INTENTIONAL SELF-INJURY,1,FALSE,unmapped_pt,0,0
+Internal haemorrhage,INTERNAL HAEMORRHAGE,1,FALSE,unmapped_pt,0,0
+International normalised ratio decreased,INTERNATIONAL NORMALISED RATIO DECREASED,1,FALSE,unmapped_pt,0,0
+Intervertebral disc protrusion,INTERVERTEBRAL DISC PROTRUSION,1,FALSE,unmapped_pt,0,0
+Intestinal gangrene,INTESTINAL GANGRENE,1,FALSE,unmapped_pt,0,0
+Intestinal perforation,INTESTINAL PERFORATION,1,FALSE,unmapped_pt,0,0
+Intracranial venous sinus thrombosis,INTRACRANIAL VENOUS SINUS THROMBOSIS,1,FALSE,unmapped_pt,0,0
+Intraocular pressure fluctuation,INTRAOCULAR PRESSURE FLUCTUATION,1,FALSE,unmapped_pt,0,0
+Intraocular pressure test abnormal,INTRAOCULAR PRESSURE TEST ABNORMAL,1,FALSE,unmapped_pt,0,0
+Iridotomy,IRIDOTOMY,1,FALSE,unmapped_pt,0,0
+Iris hypopigmentation,IRIS HYPOPIGMENTATION,1,FALSE,unmapped_pt,0,0
+Iris transillumination defect,IRIS TRANSILLUMINATION DEFECT,1,FALSE,unmapped_pt,0,0
+Ischaemic hepatitis,ISCHAEMIC HEPATITIS,1,FALSE,unmapped_pt,0,0
+Joint surgery,JOINT SURGERY,1,FALSE,unmapped_pt,0,0
+Keratic precipitates,KERATIC PRECIPITATES,1,FALSE,unmapped_pt,0,0
+Keratitis,KERATITIS,1,FALSE,unmapped_pt,0,0
+Knee arthroplasty,KNEE ARTHROPLASTY,1,FALSE,unmapped_pt,0,0
+Knee deformity,KNEE DEFORMITY,1,FALSE,unmapped_pt,0,0
+Kussmaul respiration,KUSSMAUL RESPIRATION,1,FALSE,unmapped_pt,0,0
+Labile blood pressure,LABILE BLOOD PRESSURE,1,FALSE,unmapped_pt,0,0
+Labyrinthine fistula,LABYRINTHINE FISTULA,1,FALSE,unmapped_pt,0,0
+Labyrinthitis,LABYRINTHITIS,1,FALSE,unmapped_pt,0,0
+Large for dates baby,LARGE FOR DATES BABY,1,FALSE,unmapped_pt,0,0
+Laryngeal disorder,LARYNGEAL DISORDER,1,FALSE,unmapped_pt,0,0
+Learning disability,LEARNING DISABILITY,1,FALSE,unmapped_pt,0,0
+Left ventricle outflow tract obstruction,LEFT VENTRICLE OUTFLOW TRACT OBSTRUCTION,1,FALSE,unmapped_pt,0,0
+Lens extraction,LENS EXTRACTION,1,FALSE,unmapped_pt,0,0
+Leukaemia recurrent,LEUKAEMIA RECURRENT,1,FALSE,unmapped_pt,0,0
+Leukocyturia,LEUKOCYTURIA,1,FALSE,unmapped_pt,0,0
+Leukopenia,LEUKOPENIA,1,FALSE,unmapped_pt,0,0
+Lid sulcus deepened,LID SULCUS DEEPENED,1,FALSE,unmapped_pt,0,0
+Ligament sprain,LIGAMENT SPRAIN,1,FALSE,unmapped_pt,0,0
+Lip dry,LIP DRY,1,FALSE,unmapped_pt,0,0
+Lip erosion,LIP EROSION,1,FALSE,unmapped_pt,0,0
+Listless,LISTLESS,1,FALSE,unmapped_pt,0,0
+Lithiasis,LITHIASIS,1,FALSE,unmapped_pt,0,0
+Livedo reticularis,LIVEDO RETICULARIS,1,FALSE,unmapped_pt,0,0
+Local swelling,LOCAL SWELLING,1,FALSE,unmapped_pt,0,0
+Loss of libido,LOSS OF LIBIDO,1,FALSE,unmapped_pt,0,0
+Lower respiratory tract infection,LOWER RESPIRATORY TRACT INFECTION,1,FALSE,unmapped_pt,0,0
+Macular thickening,MACULAR THICKENING,1,FALSE,unmapped_pt,0,0
+Madarosis,MADAROSIS,1,FALSE,unmapped_pt,0,0
+Major depression,MAJOR DEPRESSION,1,FALSE,unmapped_pt,0,0
+Malabsorption from administration site,MALABSORPTION FROM ADMINISTRATION SITE,1,FALSE,unmapped_pt,0,0
+MALAISE,MALAISE,1,FALSE,unmapped_pt,0,0
+Mallory-Weiss syndrome,MALLORY-WEISS SYNDROME,1,FALSE,unmapped_pt,0,0
+Mammogram abnormal,MAMMOGRAM ABNORMAL,1,FALSE,unmapped_pt,0,0
+Maternal drugs affecting foetus,MATERNAL DRUGS AFFECTING FOETUS,1,FALSE,unmapped_pt,0,0
+Maternal exposure during delivery,MATERNAL EXPOSURE DURING DELIVERY,1,FALSE,unmapped_pt,0,0
+Mean arterial pressure increased,MEAN ARTERIAL PRESSURE INCREASED,1,FALSE,unmapped_pt,0,0
+Mechanical ileus,MECHANICAL ILEUS,1,FALSE,unmapped_pt,0,0
+Meconium aspiration syndrome,MECONIUM ASPIRATION SYNDROME,1,FALSE,unmapped_pt,0,0
+Meconium in amniotic fluid,MECONIUM IN AMNIOTIC FLUID,1,FALSE,unmapped_pt,0,0
+Meconium increased,MECONIUM INCREASED,1,FALSE,unmapped_pt,0,0
+Meconium stain,MECONIUM STAIN,1,FALSE,unmapped_pt,0,0
+Medical procedure,MEDICAL PROCEDURE,1,FALSE,unmapped_pt,0,0
+Melaena,MELAENA,1,FALSE,unmapped_pt,0,0
+Meningism,MENINGISM,1,FALSE,unmapped_pt,0,0
+Meningitis,MENINGITIS,1,FALSE,unmapped_pt,0,0
+Mental disorder,MENTAL DISORDER,1,FALSE,unmapped_pt,0,0
+Metabolic function test abnormal,METABOLIC FUNCTION TEST ABNORMAL,1,FALSE,unmapped_pt,0,0
+Metrorrhagia,METRORRHAGIA,1,FALSE,unmapped_pt,0,0
+Micturition disorder,MICTURITION DISORDER,1,FALSE,unmapped_pt,0,0
+Micturition urgency,MICTURITION URGENCY,1,FALSE,unmapped_pt,0,0
+Middle insomnia,MIDDLE INSOMNIA,1,FALSE,unmapped_pt,0,0
+Milk-alkali syndrome,MILK-ALKALI SYNDROME,1,FALSE,unmapped_pt,0,0
+Mouth swelling,MOUTH SWELLING,1,FALSE,unmapped_pt,0,0
+Movement disorder,MOVEMENT DISORDER,1,FALSE,unmapped_pt,0,0
+Mucormycosis,MUCORMYCOSIS,1,FALSE,unmapped_pt,0,0
+Mucosal inflammation,MUCOSAL INFLAMMATION,1,FALSE,unmapped_pt,0,0
+Multi-organ disorder,MULTI-ORGAN DISORDER,1,FALSE,unmapped_pt,0,0
+Multiple fractures,MULTIPLE FRACTURES,1,FALSE,unmapped_pt,0,0
+Multiple sclerosis,MULTIPLE SCLEROSIS,1,FALSE,unmapped_pt,0,0
+Multiple sclerosis relapse,MULTIPLE SCLEROSIS RELAPSE,1,FALSE,unmapped_pt,0,0
+Muscle disorder,MUSCLE DISORDER,1,FALSE,unmapped_pt,0,0
+Muscle tightness,MUSCLE TIGHTNESS,1,FALSE,unmapped_pt,0,0
+MUSCULAR WEAKNESS,MUSCULAR WEAKNESS,1,FALSE,unmapped_pt,0,0
+Musculoskeletal disorder,MUSCULOSKELETAL DISORDER,1,FALSE,unmapped_pt,0,0
+Musculoskeletal injury,MUSCULOSKELETAL INJURY,1,FALSE,unmapped_pt,0,0
+Mycobacterium haemophilum infection,MYCOBACTERIUM HAEMOPHILUM INFECTION,1,FALSE,unmapped_pt,0,0
+Myofascial pain syndrome,MYOFASCIAL PAIN SYNDROME,1,FALSE,unmapped_pt,0,0
+Myopic chorioretinal degeneration,MYOPIC CHORIORETINAL DEGENERATION,1,FALSE,unmapped_pt,0,0
+Nail infection,NAIL INFECTION,1,FALSE,unmapped_pt,0,0
+Nail injury,NAIL INJURY,1,FALSE,unmapped_pt,0,0
+Narrow anterior chamber angle,NARROW ANTERIOR CHAMBER ANGLE,1,FALSE,unmapped_pt,0,0
+Nasal obstruction,NASAL OBSTRUCTION,1,FALSE,unmapped_pt,0,0
+NAUSEA,NAUSEA,1,TRUE,common_tolerability,1,0
+Negative thoughts,NEGATIVE THOUGHTS,1,FALSE,unmapped_pt,0,0
+Neonatal hypocalcaemia,NEONATAL HYPOCALCAEMIA,1,FALSE,unmapped_pt,0,0
+Neoplasm malignant,NEOPLASM MALIGNANT,1,FALSE,unmapped_pt,0,0
+Nephrotic syndrome,NEPHROTIC SYNDROME,1,FALSE,unmapped_pt,0,0
+Neurological eyelid disorder,NEUROLOGICAL EYELID DISORDER,1,FALSE,unmapped_pt,0,0
+Neurotrophic keratopathy,NEUROTROPHIC KERATOPATHY,1,FALSE,unmapped_pt,0,0
+Neutrophil count increased,NEUTROPHIL COUNT INCREASED,1,FALSE,unmapped_pt,0,0
+Nightmare,NIGHTMARE,1,FALSE,unmapped_pt,0,0
+No adverse event,NO ADVERSE EVENT,1,FALSE,unmapped_pt,0,0
+Nodal arrhythmia,NODAL ARRHYTHMIA,1,FALSE,unmapped_pt,0,0
+Non-24-hour sleep-wake disorder,NON-24-HOUR SLEEP-WAKE DISORDER,1,FALSE,unmapped_pt,0,0
+Noninfective encephalitis,NONINFECTIVE ENCEPHALITIS,1,FALSE,unmapped_pt,0,0
+Normal newborn,NORMAL NEWBORN,1,FALSE,unmapped_pt,0,0
+NSAID exacerbated respiratory disease,NSAID EXACERBATED RESPIRATORY DISEASE,1,FALSE,unmapped_pt,0,0
+Obstructive sleep apnoea syndrome,OBSTRUCTIVE SLEEP APNOEA SYNDROME,1,FALSE,unmapped_pt,0,0
+Occipital neuralgia,OCCIPITAL NEURALGIA,1,FALSE,unmapped_pt,0,0
+Ocular albinism,OCULAR ALBINISM,1,FALSE,unmapped_pt,0,0
+Ocular icterus,OCULAR ICTERUS,1,FALSE,unmapped_pt,0,0
+Ocular ischaemic syndrome,OCULAR ISCHAEMIC SYNDROME,1,FALSE,unmapped_pt,0,0
+Ocular pemphigoid,OCULAR PEMPHIGOID,1,FALSE,unmapped_pt,0,0
+Odynophagia,ODYNOPHAGIA,1,FALSE,unmapped_pt,0,0
+Oesophagitis,OESOPHAGITIS,1,FALSE,unmapped_pt,0,0
+Off label use of device,OFF LABEL USE OF DEVICE,1,FALSE,unmapped_pt,0,0
+Oliguria,OLIGURIA,1,FALSE,unmapped_pt,0,0
+Onychoclasis,ONYCHOCLASIS,1,FALSE,unmapped_pt,0,0
+Oophorectomy,OOPHORECTOMY,1,FALSE,unmapped_pt,0,0
+Ophthalmic herpes simplex,OPHTHALMIC HERPES SIMPLEX,1,FALSE,unmapped_pt,0,0
+Ophthalmic herpes zoster,OPHTHALMIC HERPES ZOSTER,1,FALSE,unmapped_pt,0,0
+Optic nerve compression,OPTIC NERVE COMPRESSION,1,FALSE,unmapped_pt,0,0
+Oral herpes,ORAL HERPES,1,FALSE,unmapped_pt,0,0
+Oral mucosa erosion,ORAL MUCOSA EROSION,1,FALSE,unmapped_pt,0,0
+Orbital pseudotumour,ORBITAL PSEUDOTUMOUR,1,FALSE,unmapped_pt,0,0
+Osteogenesis imperfecta,OSTEOGENESIS IMPERFECTA,1,FALSE,unmapped_pt,0,0
+Osteomyelitis,OSTEOMYELITIS,1,FALSE,unmapped_pt,0,0
+Osteonecrosis,OSTEONECROSIS,1,FALSE,unmapped_pt,0,0
+Otitis externa,OTITIS EXTERNA,1,FALSE,unmapped_pt,0,0
+Pallor,PALLOR,1,FALSE,unmapped_pt,0,0
+Pancreatic enlargement,PANCREATIC ENLARGEMENT,1,FALSE,unmapped_pt,0,0
+Pancreatitis,PANCREATITIS,1,FALSE,unmapped_pt,0,0
+Pancreatitis acute,PANCREATITIS ACUTE,1,FALSE,unmapped_pt,0,0
+Pancreatitis chronic,PANCREATITIS CHRONIC,1,FALSE,unmapped_pt,0,0
+Panic reaction,PANIC REACTION,1,FALSE,unmapped_pt,0,0
+Papilloma,PAPILLOMA,1,FALSE,unmapped_pt,0,0
+Paradoxical pain,PARADOXICAL PAIN,1,FALSE,unmapped_pt,0,0
+Paraesthesia ear,PARAESTHESIA EAR,1,FALSE,unmapped_pt,0,0
+Parakeratosis,PARAKERATOSIS,1,FALSE,unmapped_pt,0,0
+Parkinsonism,PARKINSONISM,1,FALSE,unmapped_pt,0,0
+Paronychia,PARONYCHIA,1,FALSE,unmapped_pt,0,0
+Partial seizures,PARTIAL SEIZURES,1,FALSE,unmapped_pt,0,0
+Pathogen resistance,PATHOGEN RESISTANCE,1,FALSE,unmapped_pt,0,0
+Pelvic inflammatory disease,PELVIC INFLAMMATORY DISEASE,1,FALSE,unmapped_pt,0,0
+Perfume sensitivity,PERFUME SENSITIVITY,1,FALSE,unmapped_pt,0,0
+Periorbital oedema,PERIORBITAL OEDEMA,1,FALSE,unmapped_pt,0,0
+Peripheral vascular disorder,PERIPHERAL VASCULAR DISORDER,1,FALSE,unmapped_pt,0,0
+Persecutory delusion,PERSECUTORY DELUSION,1,FALSE,unmapped_pt,0,0
+Perseveration,PERSEVERATION,1,FALSE,unmapped_pt,0,0
+Pharyngeal oedema,PHARYNGEAL OEDEMA,1,FALSE,unmapped_pt,0,0
+Pharyngeal swelling,PHARYNGEAL SWELLING,1,FALSE,unmapped_pt,0,0
+Pharyngo-oesophageal diverticulum,PHARYNGO-OESOPHAGEAL DIVERTICULUM,1,FALSE,unmapped_pt,0,0
+Photosensitivity reaction,PHOTOSENSITIVITY REACTION,1,FALSE,unmapped_pt,0,0
+Piloerection,PILOERECTION,1,FALSE,unmapped_pt,0,0
+Pinguecula,PINGUECULA,1,FALSE,unmapped_pt,0,0
+Pleural disorder,PLEURAL DISORDER,1,FALSE,unmapped_pt,0,0
+PNEUMONIA BACTERIAL,PNEUMONIA BACTERIAL,1,FALSE,unmapped_pt,0,0
+Pneumonia bacterial,PNEUMONIA BACTERIAL,1,FALSE,unmapped_pt,0,0
+Pneumonia cryptococcal,PNEUMONIA CRYPTOCOCCAL,1,FALSE,unmapped_pt,0,0
+Pneumonia influenzal,PNEUMONIA INFLUENZAL,1,FALSE,unmapped_pt,0,0
+Pneumonitis,PNEUMONITIS,1,FALSE,unmapped_pt,0,0
+Pneumothorax spontaneous,PNEUMOTHORAX SPONTANEOUS,1,FALSE,unmapped_pt,0,0
+Poisoning deliberate,POISONING DELIBERATE,1,FALSE,unmapped_pt,0,0
+Polycystic ovaries,POLYCYSTIC OVARIES,1,FALSE,unmapped_pt,0,0
+Polydipsia,POLYDIPSIA,1,FALSE,unmapped_pt,0,0
+Poor peripheral circulation,POOR PERIPHERAL CIRCULATION,1,FALSE,unmapped_pt,0,0
+Poor quality product administered,POOR QUALITY PRODUCT ADMINISTERED,1,FALSE,unmapped_pt,0,0
+Positive airway pressure therapy,POSITIVE AIRWAY PRESSURE THERAPY,1,FALSE,unmapped_pt,0,0
+Post concussion syndrome,POST CONCUSSION SYNDROME,1,FALSE,unmapped_pt,0,0
+Post lumbar puncture syndrome,POST LUMBAR PUNCTURE SYNDROME,1,FALSE,unmapped_pt,0,0
+Post procedural haemorrhage,POST PROCEDURAL HAEMORRHAGE,1,FALSE,unmapped_pt,0,0
+Post-traumatic stress disorder,POST-TRAUMATIC STRESS DISORDER,1,FALSE,unmapped_pt,0,0
+Postural orthostatic tachycardia syndrome,POSTURAL ORTHOSTATIC TACHYCARDIA SYNDROME,1,FALSE,unmapped_pt,0,0
+Posture abnormal,POSTURE ABNORMAL,1,FALSE,unmapped_pt,0,0
+Pregnancy,PREGNANCY,1,FALSE,unmapped_pt,0,0
+Prerenal failure,PRERENAL FAILURE,1,FALSE,unmapped_pt,0,0
+Preterm premature rupture of membranes,PRETERM PREMATURE RUPTURE OF MEMBRANES,1,FALSE,unmapped_pt,0,0
+Product administered to patient of inappropriate age,PRODUCT ADMINISTERED TO PATIENT OF INAPPROPRIATE AGE,1,FALSE,unmapped_pt,0,0
+Product availability issue,PRODUCT AVAILABILITY ISSUE,1,FALSE,unmapped_pt,0,0
+Product contamination with body fluid,PRODUCT CONTAMINATION WITH BODY FLUID,1,FALSE,unmapped_pt,0,0
+Product dispensing issue,PRODUCT DISPENSING ISSUE,1,FALSE,unmapped_pt,0,0
+Product ineffective,PRODUCT INEFFECTIVE,1,FALSE,unmapped_pt,0,0
+Product label confusion,PRODUCT LABEL CONFUSION,1,FALSE,unmapped_pt,0,0
+Product odour abnormal,PRODUCT ODOUR ABNORMAL,1,FALSE,unmapped_pt,0,0
+Product packaging issue,PRODUCT PACKAGING ISSUE,1,FALSE,unmapped_pt,0,0
+Product packaging quantity issue,PRODUCT PACKAGING QUANTITY ISSUE,1,FALSE,unmapped_pt,0,0
+Product storage error,PRODUCT STORAGE ERROR,1,FALSE,unmapped_pt,0,0
+Product use complaint,PRODUCT USE COMPLAINT,1,FALSE,unmapped_pt,0,0
+Prolonged rupture of membranes,PROLONGED RUPTURE OF MEMBRANES,1,FALSE,unmapped_pt,0,0
+Protein urine present,PROTEIN URINE PRESENT,1,FALSE,unmapped_pt,0,0
+Prothrombin time prolonged,PROTHROMBIN TIME PROLONGED,1,FALSE,unmapped_pt,0,0
+Pseudomonas aeruginosa meningitis,PSEUDOMONAS AERUGINOSA MENINGITIS,1,FALSE,unmapped_pt,0,0
+Pseudomyopia,PSEUDOMYOPIA,1,FALSE,unmapped_pt,0,0
+Psoriasis,PSORIASIS,1,FALSE,unmapped_pt,0,0
+Psychiatric symptom,PSYCHIATRIC SYMPTOM,1,FALSE,unmapped_pt,0,0
+Psychosexual disorder,PSYCHOSEXUAL DISORDER,1,FALSE,unmapped_pt,0,0
+Pulmonary pain,PULMONARY PAIN,1,FALSE,unmapped_pt,0,0
+Pulmonary thrombosis,PULMONARY THROMBOSIS,1,FALSE,unmapped_pt,0,0
+Pupillary light reflex tests abnormal,PUPILLARY LIGHT REFLEX TESTS ABNORMAL,1,FALSE,unmapped_pt,0,0
+Pyelonephritis,PYELONEPHRITIS,1,FALSE,unmapped_pt,0,0
+Rash vesicular,RASH VESICULAR,1,FALSE,unmapped_pt,0,0
+Raynaud's phenomenon,RAYNAUD'S PHENOMENON,1,FALSE,unmapped_pt,0,0
+Reaction to drug excipients,REACTION TO DRUG EXCIPIENTS,1,FALSE,unmapped_pt,0,0
+Reading disorder,READING DISORDER,1,FALSE,unmapped_pt,0,0
+READING DISORDER,READING DISORDER,1,FALSE,unmapped_pt,0,0
+Red blood cell count decreased,RED BLOOD CELL COUNT DECREASED,1,FALSE,unmapped_pt,0,0
+Refeeding syndrome,REFEEDING SYNDROME,1,FALSE,unmapped_pt,0,0
+Renal disorder,RENAL DISORDER,1,FALSE,unmapped_pt,0,0
+Renal function test abnormal,RENAL FUNCTION TEST ABNORMAL,1,FALSE,unmapped_pt,0,0
+Renal necrosis,RENAL NECROSIS,1,FALSE,unmapped_pt,0,0
+Respiratory disorder,RESPIRATORY DISORDER,1,FALSE,unmapped_pt,0,0
+Respiratory rate decreased,RESPIRATORY RATE DECREASED,1,FALSE,unmapped_pt,0,0
+Respiratory rate increased,RESPIRATORY RATE INCREASED,1,FALSE,unmapped_pt,0,0
+Respiratory syncytial virus infection,RESPIRATORY SYNCYTIAL VIRUS INFECTION,1,FALSE,unmapped_pt,0,0
+Restrictive pulmonary disease,RESTRICTIVE PULMONARY DISEASE,1,FALSE,unmapped_pt,0,0
+Retinal dystrophy,RETINAL DYSTROPHY,1,FALSE,unmapped_pt,0,0
+Retinal tear,RETINAL TEAR,1,FALSE,unmapped_pt,0,0
+Rhabdomyoma,RHABDOMYOMA,1,FALSE,unmapped_pt,0,0
+RHINORRHOEA,RHINORRHOEA,1,FALSE,unmapped_pt,0,0
+Rhonchi,RHONCHI,1,FALSE,unmapped_pt,0,0
+Rosacea,ROSACEA,1,FALSE,unmapped_pt,0,0
+Self esteem inflated,SELF ESTEEM INFLATED,1,FALSE,unmapped_pt,0,0
+Self injurious behaviour,SELF INJURIOUS BEHAVIOUR,1,FALSE,unmapped_pt,0,0
+Sensory disturbance,SENSORY DISTURBANCE,1,FALSE,unmapped_pt,0,0
+Serous retinal detachment,SEROUS RETINAL DETACHMENT,1,FALSE,unmapped_pt,0,0
+Severe myoclonic epilepsy of infancy,SEVERE MYOCLONIC EPILEPSY OF INFANCY,1,FALSE,unmapped_pt,0,0
+Sexual abuse,SEXUAL ABUSE,1,FALSE,unmapped_pt,0,0
+Sickle cell anaemia,SICKLE CELL ANAEMIA,1,FALSE,unmapped_pt,0,0
+Sinus arrest,SINUS ARREST,1,FALSE,unmapped_pt,0,0
+Sinus disorder,SINUS DISORDER,1,FALSE,unmapped_pt,0,0
+Sinus tachycardia,SINUS TACHYCARDIA,1,FALSE,unmapped_pt,0,0
+Skin cancer,SKIN CANCER,1,FALSE,unmapped_pt,0,0
+Skin haemorrhage,SKIN HAEMORRHAGE,1,FALSE,unmapped_pt,0,0
+Skin infection,SKIN INFECTION,1,FALSE,unmapped_pt,0,0
+Skin irritation,SKIN IRRITATION,1,FALSE,unmapped_pt,0,0
+Skin laceration,SKIN LACERATION,1,FALSE,unmapped_pt,0,0
+Skin lesion,SKIN LESION,1,FALSE,unmapped_pt,0,0
+Skin reaction,SKIN REACTION,1,FALSE,unmapped_pt,0,0
+Skin turgor decreased,SKIN TURGOR DECREASED,1,FALSE,unmapped_pt,0,0
+Sleep deficit,SLEEP DEFICIT,1,FALSE,unmapped_pt,0,0
+Slit-lamp tests abnormal,SLIT-LAMP TESTS ABNORMAL,1,FALSE,unmapped_pt,0,0
+Snoring,SNORING,1,FALSE,unmapped_pt,0,0
+Soft tissue swelling,SOFT TISSUE SWELLING,1,FALSE,unmapped_pt,0,0
+SOMNOLENCE,SOMNOLENCE,1,FALSE,unmapped_pt,0,0
+Spider naevus,SPIDER NAEVUS,1,FALSE,unmapped_pt,0,0
+Spina bifida,SPINA BIFIDA,1,FALSE,unmapped_pt,0,0
+Splenomegaly,SPLENOMEGALY,1,FALSE,unmapped_pt,0,0
+Sterile pyuria,STERILE PYURIA,1,FALSE,unmapped_pt,0,0
+Subdural haematoma,SUBDURAL HAEMATOMA,1,FALSE,unmapped_pt,0,0
+Subretinal fluid,SUBRETINAL FLUID,1,FALSE,unmapped_pt,0,0
+Sudden visual loss,SUDDEN VISUAL LOSS,1,FALSE,unmapped_pt,0,0
+Surgical procedure repeated,SURGICAL PROCEDURE REPEATED,1,FALSE,unmapped_pt,0,0
+Suspected off label use,SUSPECTED OFF LABEL USE,1,FALSE,unmapped_pt,0,0
+Sweat gland tumour,SWEAT GLAND TUMOUR,1,FALSE,unmapped_pt,0,0
+Symblepharon,SYMBLEPHARON,1,FALSE,unmapped_pt,0,0
+Symptom recurrence,SYMPTOM RECURRENCE,1,FALSE,unmapped_pt,0,0
+Systemic lupus erythematosus,SYSTEMIC LUPUS ERYTHEMATOSUS,1,FALSE,unmapped_pt,0,0
+T-cell lymphoma,T-CELL LYMPHOMA,1,FALSE,unmapped_pt,0,0
+T-cell type acute leukaemia,T-CELL TYPE ACUTE LEUKAEMIA,1,FALSE,unmapped_pt,0,0
+Tear break up time decreased,TEAR BREAK UP TIME DECREASED,1,FALSE,unmapped_pt,0,0
+Tendon disorder,TENDON DISORDER,1,FALSE,unmapped_pt,0,0
+Tetany,TETANY,1,FALSE,unmapped_pt,0,0
+Therapeutic product effect decreased,THERAPEUTIC PRODUCT EFFECT DECREASED,1,FALSE,unmapped_pt,0,0
+Therapeutic response changed,THERAPEUTIC RESPONSE CHANGED,1,FALSE,unmapped_pt,0,0
+Thrombocytopenic purpura,THROMBOCYTOPENIC PURPURA,1,FALSE,unmapped_pt,0,0
+Thrombosis mesenteric vessel,THROMBOSIS MESENTERIC VESSEL,1,FALSE,unmapped_pt,0,0
+Thrombotic stroke,THROMBOTIC STROKE,1,FALSE,unmapped_pt,0,0
+Thunderclap headache,THUNDERCLAP HEADACHE,1,FALSE,unmapped_pt,0,0
+Tic,TIC,1,FALSE,unmapped_pt,0,0
+Tongue pruritus,TONGUE PRURITUS,1,FALSE,unmapped_pt,0,0
+Tonic convulsion,TONIC CONVULSION,1,FALSE,unmapped_pt,0,0
+Tooth abscess,TOOTH ABSCESS,1,FALSE,unmapped_pt,0,0
+Tooth fracture,TOOTH FRACTURE,1,FALSE,unmapped_pt,0,0
+Tooth injury,TOOTH INJURY,1,FALSE,unmapped_pt,0,0
+Tooth loss,TOOTH LOSS,1,FALSE,unmapped_pt,0,0
+Tractional retinal detachment,TRACTIONAL RETINAL DETACHMENT,1,FALSE,unmapped_pt,0,0
+Transcription medication error,TRANSCRIPTION MEDICATION ERROR,1,FALSE,unmapped_pt,0,0
+Transplant failure,TRANSPLANT FAILURE,1,FALSE,unmapped_pt,0,0
+Transplant rejection,TRANSPLANT REJECTION,1,FALSE,unmapped_pt,0,0
+Tuberous sclerosis,TUBEROUS SCLEROSIS,1,FALSE,unmapped_pt,0,0
+Type IV hypersensitivity reaction,TYPE IV HYPERSENSITIVITY REACTION,1,FALSE,unmapped_pt,0,0
+Underdose,UNDERDOSE,1,FALSE,unmapped_pt,0,0
+Upper respiratory fungal infection,UPPER RESPIRATORY FUNGAL INFECTION,1,FALSE,unmapped_pt,0,0
+Uraemic encephalopathy,URAEMIC ENCEPHALOPATHY,1,FALSE,unmapped_pt,0,0
+Ureteric stenosis,URETERIC STENOSIS,1,FALSE,unmapped_pt,0,0
+Ureterolithiasis,URETEROLITHIASIS,1,FALSE,unmapped_pt,0,0
+Urinary tract disorder,URINARY TRACT DISORDER,1,FALSE,unmapped_pt,0,0
+Urine abnormality,URINE ABNORMALITY,1,FALSE,unmapped_pt,0,0
+Urine analysis abnormal,URINE ANALYSIS ABNORMAL,1,FALSE,unmapped_pt,0,0
+Urine electrolytes decreased,URINE ELECTROLYTES DECREASED,1,FALSE,unmapped_pt,0,0
+Urine phosphorus increased,URINE PHOSPHORUS INCREASED,1,FALSE,unmapped_pt,0,0
+Uveitic glaucoma,UVEITIC GLAUCOMA,1,FALSE,unmapped_pt,0,0
+Vaginal infection,VAGINAL INFECTION,1,FALSE,unmapped_pt,0,0
+Vascular access site extravasation,VASCULAR ACCESS SITE EXTRAVASATION,1,FALSE,unmapped_pt,0,0
+Vascular headache,VASCULAR HEADACHE,1,FALSE,unmapped_pt,0,0
+Vein disorder,VEIN DISORDER,1,FALSE,unmapped_pt,0,0
+Venous occlusion,VENOUS OCCLUSION,1,FALSE,unmapped_pt,0,0
+Venous stasis retinopathy,VENOUS STASIS RETINOPATHY,1,FALSE,unmapped_pt,0,0
+Ventilation perfusion mismatch,VENTILATION PERFUSION MISMATCH,1,FALSE,unmapped_pt,0,0
+Ventricular arrhythmia,VENTRICULAR ARRHYTHMIA,1,FALSE,unmapped_pt,0,0
+Ventricular enlargement,VENTRICULAR ENLARGEMENT,1,FALSE,unmapped_pt,0,0
+Victim of sexual abuse,VICTIM OF SEXUAL ABUSE,1,FALSE,unmapped_pt,0,0
+Visual brightness,VISUAL BRIGHTNESS,1,FALSE,unmapped_pt,0,0
+Visual field tests abnormal,VISUAL FIELD TESTS ABNORMAL,1,FALSE,unmapped_pt,0,0
+Vitamin B1 increased,VITAMIN B1 INCREASED,1,FALSE,unmapped_pt,0,0
+Vitamin D increased,VITAMIN D INCREASED,1,FALSE,unmapped_pt,0,0
+Vitreoretinal traction syndrome,VITREORETINAL TRACTION SYNDROME,1,FALSE,unmapped_pt,0,0
+Vitreous detachment,VITREOUS DETACHMENT,1,FALSE,unmapped_pt,0,0
+Vitreous opacities,VITREOUS OPACITIES,1,FALSE,unmapped_pt,0,0
+Vitritis,VITRITIS,1,FALSE,unmapped_pt,0,0
+Weight loss poor,WEIGHT LOSS POOR,1,FALSE,unmapped_pt,0,0
+White blood cell count abnormal,WHITE BLOOD CELL COUNT ABNORMAL,1,FALSE,unmapped_pt,0,0
+Wrist fracture,WRIST FRACTURE,1,FALSE,unmapped_pt,0,0
+Wrong product administered,WRONG PRODUCT ADMINISTERED,1,FALSE,unmapped_pt,0,0
+X-ray abnormal,X-RAY ABNORMAL,1,FALSE,unmapped_pt,0,0
+Yellow skin,YELLOW SKIN,1,FALSE,unmapped_pt,0,0

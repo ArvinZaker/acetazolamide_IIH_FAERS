@@ -1,0 +1,4 @@
+group,reports,composite,age_recorded,age_median,age_q1,age_q3,female,sex_recorded,US,literature,products_median,pregnancy_neonatal
+acetazolamide_IIH,278,31,204,28.5,16.75,39,190,233,218,180,1,35
+acetazolamide_glaucoma,263,51,222,64.5,52,73,108,235,138,150,4,2
+topiramate_IIH,88,5,68,31.5,20,36,65,75,22,29,2,0

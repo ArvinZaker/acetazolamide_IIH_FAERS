@@ -1,0 +1,13 @@
+group,report_content,reports
+acetazolamide_IIH,composite_term_present,31
+acetazolamide_IIH,no_reaction_record,0
+acetazolamide_IIH,off_label_use_only,17
+acetazolamide_IIH,other_terms_without_composite,230
+acetazolamide_glaucoma,composite_term_present,51
+acetazolamide_glaucoma,no_reaction_record,0
+acetazolamide_glaucoma,off_label_use_only,0
+acetazolamide_glaucoma,other_terms_without_composite,212
+topiramate_IIH,composite_term_present,5
+topiramate_IIH,no_reaction_record,0
+topiramate_IIH,off_label_use_only,1
+topiramate_IIH,other_terms_without_composite,82

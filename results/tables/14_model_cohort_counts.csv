@@ -1,0 +1,9 @@
+analysis,cohort,reports,composite_reports
+all_reports,iih,278,31
+all_reports,glaucoma,263,51
+complete_case,glaucoma,211,38
+complete_case,iih,191,16
+age_30_60,iih,85,13
+age_30_60,glaucoma,63,11
+age_30_60_complete_case,iih,77,10
+age_30_60_complete_case,glaucoma,61,9

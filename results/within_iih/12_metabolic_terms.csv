@@ -1,0 +1,12 @@
+group,pregnancy_neonatal,pt,reports
+acetazolamide_glaucoma,FALSE,Blood bicarbonate decreased,1
+acetazolamide_glaucoma,FALSE,Metabolic acidosis,27
+acetazolamide_IIH,FALSE,Blood bicarbonate decreased,1
+acetazolamide_IIH,FALSE,Metabolic acidosis,19
+acetazolamide_IIH,FALSE,Acidosis,1
+acetazolamide_IIH,TRUE,Metabolic acidosis,19
+topiramate_IIH,FALSE,Metabolic acidosis,4
+acetazolamide_glaucoma,FALSE,Hyponatraemia,4
+acetazolamide_glaucoma,FALSE,Hypokalaemia,1
+acetazolamide_glaucoma,FALSE,Acidosis,1
+acetazolamide_IIH,FALSE,Hypokalaemia,8

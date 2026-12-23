@@ -1,0 +1,4 @@
+group,reports,composite,age_recorded,age_median,age_q1,age_q3,female,sex_recorded,min_initial_date,max_initial_date
+acetazolamide_glaucoma,25,17,25,73,64,80,12,25,2008-07-17,2026-03-10
+acetazolamide_IIH,6,1,5,34,32,52,6,6,2016-11-29,2025-02-21
+topiramate_IIH,3,0,3,23,19,28.5,3,3,2018-05-01,2024-02-29

@@ -1,0 +1,729 @@
+drug,role,indication,classification,reports
+acetazolamide,C,Hypobarism,altitude,11
+acetazolamide,C,Glaucoma,glaucoma,133
+acetazolamide,C,Intraocular pressure increased,glaucoma,65
+acetazolamide,C,Ocular hypertension,glaucoma,31
+acetazolamide,C,Angle closure glaucoma,glaucoma,18
+acetazolamide,C,Open angle glaucoma,glaucoma,9
+acetazolamide,C,Developmental glaucoma,glaucoma,2
+acetazolamide,C,Exfoliation glaucoma,glaucoma,1
+acetazolamide,C,Uveitic glaucoma,glaucoma,1
+acetazolamide,C,Glaucoma surgery,glaucoma,1
+acetazolamide,C,Idiopathic intracranial hypertension,iih,99
+acetazolamide,C,Benign intracranial hypertension,iih,13
+acetazolamide,C,Intracranial pressure increased,other_known,69
+acetazolamide,C,Prophylaxis,other_known,52
+acetazolamide,C,Epilepsy,other_known,46
+acetazolamide,C,Seizure,other_known,40
+acetazolamide,C,Diuretic therapy,other_known,35
+acetazolamide,C,Oedema,other_known,28
+acetazolamide,C,Hypertension,other_known,27
+acetazolamide,C,Migraine,other_known,26
+acetazolamide,C,Headache,other_known,25
+acetazolamide,C,Cardiac failure,other_known,25
+acetazolamide,C,Metabolic alkalosis,other_known,16
+acetazolamide,C,Papilloedema,other_known,15
+acetazolamide,C,Hydrocephalus,other_known,14
+acetazolamide,C,Fluid retention,other_known,14
+acetazolamide,C,Ill-defined disorder,other_known,14
+acetazolamide,C,Cataract,other_known,13
+acetazolamide,C,Urine alkalinisation therapy,other_known,12
+acetazolamide,C,Meniere's disease,other_known,10
+acetazolamide,C,Febrile infection-related epilepsy syndrome,other_known,9
+acetazolamide,C,Neurosarcoidosis,other_known,9
+acetazolamide,C,Intraocular pressure test,other_known,8
+acetazolamide,C,Eye disorder,other_known,8
+acetazolamide,C,Familial periodic paralysis,other_known,8
+acetazolamide,C,Uveitis,other_known,8
+acetazolamide,C,Macular cyst,other_known,8
+acetazolamide,C,Ocular discomfort,other_known,7
+acetazolamide,C,Brain oedema,other_known,7
+acetazolamide,C,Paralysis,other_known,7
+acetazolamide,C,Cystoid macular oedema,other_known,7
+acetazolamide,C,Evidence based treatment,other_known,7
+acetazolamide,C,Partial seizures,other_known,6
+acetazolamide,C,Polyuria,other_known,6
+acetazolamide,C,Mass,other_known,6
+acetazolamide,C,Retinal dystrophy,other_known,6
+acetazolamide,C,Severe myoclonic epilepsy of infancy,other_known,6
+acetazolamide,C,Cardiac failure chronic,other_known,5
+acetazolamide,C,Status epilepticus,other_known,5
+acetazolamide,C,Respiratory failure,other_known,5
+acetazolamide,C,Macular oedema,other_known,5
+acetazolamide,C,Postoperative care,other_known,5
+acetazolamide,C,Lennox-Gastaut syndrome,other_known,5
+acetazolamide,C,Acid base balance,other_known,5
+acetazolamide,C,Subdural empyema,other_known,5
+acetazolamide,C,Retinal detachment,other_known,5
+acetazolamide,C,Cataract operation,other_known,5
+acetazolamide,C,Upper airway obstruction,other_known,5
+acetazolamide,C,Fistula,other_known,5
+acetazolamide,C,Sleep apnoea syndrome,other_known,4
+acetazolamide,C,Head discomfort,other_known,4
+acetazolamide,C,Partial seizures with secondary generalisation,other_known,4
+acetazolamide,C,Swelling,other_known,4
+acetazolamide,C,Alkalosis hypochloraemic,other_known,4
+acetazolamide,C,Ataxia,other_known,4
+acetazolamide,C,Brain stem glioma,other_known,4
+acetazolamide,C,Respiratory acidosis,other_known,3
+acetazolamide,C,Intraocular pressure test abnormal,other_known,3
+acetazolamide,C,Vitreous haemorrhage,other_known,3
+acetazolamide,C,Parkinson's disease,other_known,3
+acetazolamide,C,Visual impairment,other_known,3
+acetazolamide,C,Pulmonary hypertension,other_known,3
+acetazolamide,C,Renal failure,other_known,3
+acetazolamide,C,Cerebral disorder,other_known,3
+acetazolamide,C,Juvenile idiopathic arthritis,other_known,3
+acetazolamide,C,Iridocyclitis,other_known,3
+acetazolamide,C,Alkalosis,other_known,3
+acetazolamide,C,Jeavons syndrome,other_known,3
+acetazolamide,C,Sarcoidosis,other_known,3
+acetazolamide,C,Convulsion,other_known,2
+acetazolamide,C,CSF test abnormal,other_known,2
+acetazolamide,C,CSF volume increased,other_known,2
+acetazolamide,C,Reduction of increased intracranial pressure,other_known,2
+acetazolamide,C,Eye inflammation,other_known,2
+acetazolamide,C,Arthralgia,other_known,2
+acetazolamide,C,Ear disorder,other_known,2
+acetazolamide,C,Cardiac failure congestive,other_known,2
+acetazolamide,C,Adverse event,other_known,2
+acetazolamide,C,Intraocular pressure decreased,other_known,2
+acetazolamide,C,CSF pressure abnormal,other_known,2
+acetazolamide,C,Tinnitus,other_known,2
+acetazolamide,C,Blood pressure measurement,other_known,2
+acetazolamide,C,Diabetes mellitus,other_known,2
+acetazolamide,C,Supportive care,other_known,2
+acetazolamide,C,Herpes simplex meningitis,other_known,2
+acetazolamide,C,Motion sickness,other_known,2
+acetazolamide,C,Diabetic retinopathy,other_known,2
+acetazolamide,C,Cerebral venous thrombosis,other_known,2
+acetazolamide,C,Eye operation,other_known,2
+acetazolamide,C,Nephrolithiasis,other_known,2
+acetazolamide,C,Long QT syndrome,other_known,2
+acetazolamide,C,Off label use,other_known,2
+acetazolamide,C,Frontal lobe epilepsy,other_known,2
+acetazolamide,C,Subdural abscess,other_known,2
+acetazolamide,C,Hypervolaemia,other_known,2
+acetazolamide,C,COVID-19,other_known,2
+acetazolamide,C,Optic neuritis,other_known,2
+acetazolamide,C,Diplopia,other_known,2
+acetazolamide,C,Type 2 diabetes mellitus,other_known,2
+acetazolamide,C,Temporal lobe epilepsy,other_known,2
+acetazolamide,C,Maternal exposure timing unspecified,other_known,2
+acetazolamide,C,Migraine with aura,other_known,2
+acetazolamide,C,Preoperative care,other_known,2
+acetazolamide,C,Nervous system disorder,other_known,2
+acetazolamide,C,Breath holding,other_known,2
+acetazolamide,C,Generalised oedema,other_known,2
+acetazolamide,C,Asthma,other_known,2
+acetazolamide,C,Normal pressure hydrocephalus,other_known,2
+acetazolamide,C,Episcleritis,other_known,2
+acetazolamide,C,Generalised tonic-clonic seizure,other_known,2
+acetazolamide,C,Orthostatic tremor,other_known,2
+acetazolamide,C,Herpes virus infection,other_known,2
+acetazolamide,C,Choroidal effusion,other_known,2
+acetazolamide,C,BEHCET'S SYNDROME,other_known,1
+acetazolamide,C,Myoclonic epilepsy,other_known,1
+acetazolamide,C,Sleep disorder,other_known,1
+acetazolamide,C,Glioblastoma,other_known,1
+acetazolamide,C,Brain natriuretic peptide increased,other_known,1
+acetazolamide,C,Osteosarcoma,other_known,1
+acetazolamide,C,Head injury,other_known,1
+acetazolamide,C,Acid base balance abnormal,other_known,1
+acetazolamide,C,Mucopolysaccharidosis II,other_known,1
+acetazolamide,C,Metastases to meninges,other_known,1
+acetazolamide,C,Obesity,other_known,1
+acetazolamide,C,Heart rate abnormal,other_known,1
+acetazolamide,C,Cerebrospinal fistula,other_known,1
+acetazolamide,C,Blood pressure increased,other_known,1
+acetazolamide,C,Complex partial seizures,other_known,1
+acetazolamide,C,Alopecia,other_known,1
+acetazolamide,C,Respiratory disorder,other_known,1
+acetazolamide,C,Dry eye,other_known,1
+acetazolamide,C,Lymphoma,other_known,1
+acetazolamide,C,Constipation,other_known,1
+acetazolamide,C,Hypoacusis,other_known,1
+acetazolamide,C,Malaise,other_known,1
+acetazolamide,C,Pain,other_known,1
+acetazolamide,C,Acute lymphocytic leukaemia recurrent,other_known,1
+acetazolamide,C,Pyrexia,other_known,1
+acetazolamide,C,Rhinorrhoea,other_known,1
+acetazolamide,C,Ophthalmic fluid drainage,other_known,1
+acetazolamide,C,Tumour pseudoprogression,other_known,1
+acetazolamide,C,Myasthenic syndrome,other_known,1
+acetazolamide,C,Eye oedema,other_known,1
+acetazolamide,C,Keratitis,other_known,1
+acetazolamide,C,Cardiac disorder,other_known,1
+acetazolamide,C,Hypersomnia,other_known,1
+acetazolamide,C,Drug therapy,other_known,1
+acetazolamide,C,Acanthamoeba keratitis,other_known,1
+acetazolamide,C,Hypotension,other_known,1
+acetazolamide,C,Syringomyelia,other_known,1
+acetazolamide,C,Acute lymphocytic leukaemia,other_known,1
+acetazolamide,C,Pneumonia aspiration,other_known,1
+acetazolamide,C,Dizziness,other_known,1
+acetazolamide,C,Chronic obstructive pulmonary disease,other_known,1
+acetazolamide,C,Prostatomegaly,other_known,1
+acetazolamide,C,Atrial fibrillation,other_known,1
+acetazolamide,C,Premenstrual syndrome,other_known,1
+acetazolamide,C,Oedema peripheral,other_known,1
+acetazolamide,C,Hypoxia,other_known,1
+acetazolamide,C,Retinal oedema,other_known,1
+acetazolamide,C,Pseudomeningocele,other_known,1
+acetazolamide,C,Chorioretinopathy,other_known,1
+acetazolamide,C,Metabolic myopathy,other_known,1
+acetazolamide,C,Myalgia,other_known,1
+acetazolamide,C,Necrotising scleritis,other_known,1
+acetazolamide,C,Premature baby,other_known,1
+acetazolamide,C,Encephalitis,other_known,1
+acetazolamide,C,Macular degeneration,other_known,1
+acetazolamide,C,Optic nerve disorder,other_known,1
+acetazolamide,C,Fluid overload,other_known,1
+acetazolamide,C,Granulomatosis with polyangiitis,other_known,1
+acetazolamide,C,Calcinosis,other_known,1
+acetazolamide,C,Blood potassium decreased,other_known,1
+acetazolamide,C,pH urine abnormal,other_known,1
+acetazolamide,C,Lung disorder,other_known,1
+acetazolamide,C,Foetal exposure during pregnancy,other_known,1
+acetazolamide,C,Cerebral venous sinus thrombosis,other_known,1
+acetazolamide,C,Weight decreased,other_known,1
+acetazolamide,C,Antibiotic level,other_known,1
+acetazolamide,C,Speech disorder,other_known,1
+acetazolamide,C,Antibiotic prophylaxis,other_known,1
+acetazolamide,C,Staphylococcal infection,other_known,1
+acetazolamide,C,Corneal abscess,other_known,1
+acetazolamide,C,Optic neuropathy,other_known,1
+acetazolamide,C,Anaemia,other_known,1
+acetazolamide,C,Chronic respiratory failure,other_known,1
+acetazolamide,C,CSF volume decreased,other_known,1
+acetazolamide,C,Premedication,other_known,1
+acetazolamide,C,Infection prophylaxis,other_known,1
+acetazolamide,C,Gastric pH decreased,other_known,1
+acetazolamide,C,Inflammation,other_known,1
+acetazolamide,C,Renal impairment,other_known,1
+acetazolamide,C,Drug abuse,other_known,1
+acetazolamide,C,Hereditary ataxia,other_known,1
+acetazolamide,C,Migraine without aura,other_known,1
+acetazolamide,C,Developmental delay,other_known,1
+acetazolamide,C,Depression,other_known,1
+acetazolamide,C,Hereditary angioedema,other_known,1
+acetazolamide,C,Cerebrospinal fluid circulation disorder,other_known,1
+acetazolamide,C,Blood disorder,other_known,1
+acetazolamide,C,Ocular ischaemic syndrome,other_known,1
+acetazolamide,C,Iris neovascularisation,other_known,1
+acetazolamide,C,Renal disorder,other_known,1
+acetazolamide,C,Middle ear effusion,other_known,1
+acetazolamide,C,Metabolic acidosis,other_known,1
+acetazolamide,C,Nausea,other_known,1
+acetazolamide,C,Dystonia,other_known,1
+acetazolamide,C,Asthmatic crisis,other_known,1
+acetazolamide,C,Paronychia,other_known,1
+acetazolamide,C,Renal vein compression,other_known,1
+acetazolamide,C,CSF pressure increased,other_known,1
+acetazolamide,C,Langerhans' cell histiocytosis,other_known,1
+acetazolamide,C,Hypothyroidism,other_known,1
+acetazolamide,C,Vertigo,other_known,1
+acetazolamide,C,Migraine prophylaxis,other_known,1
+acetazolamide,C,Meningitis,other_known,1
+acetazolamide,C,Nephrotic syndrome,other_known,1
+acetazolamide,C,Hypoventilation,other_known,1
+acetazolamide,C,Antiinflammatory therapy,other_known,1
+acetazolamide,C,Listeria encephalitis,other_known,1
+acetazolamide,C,Cataract subcapsular,other_known,1
+acetazolamide,C,Encephalitis autoimmune,other_known,1
+acetazolamide,C,Ocular melanoma,other_known,1
+acetazolamide,C,Ear discomfort,other_known,1
+acetazolamide,C,Memory impairment,other_known,1
+acetazolamide,C,Hidradenitis,other_known,1
+acetazolamide,C,Raynaud's phenomenon,other_known,1
+acetazolamide,C,Neuropathy peripheral,other_known,1
+acetazolamide,C,Autoimmune thyroiditis,other_known,1
+acetazolamide,C,Gastrooesophageal reflux disease,other_known,1
+acetazolamide,C,Hypersensitivity,other_known,1
+acetazolamide,C,Blepharitis,other_known,1
+acetazolamide,C,Renal lithiasis prophylaxis,other_known,1
+acetazolamide,C,Behcet's syndrome,other_known,1
+acetazolamide,C,Ocular hyperaemia,other_known,1
+acetazolamide,C,Choroiditis,other_known,1
+acetazolamide,C,Surgery,other_known,1
+acetazolamide,C,Granuloma,other_known,1
+acetazolamide,C,Craniocerebral injury,other_known,1
+acetazolamide,C,Right ventricular failure,other_known,1
+acetazolamide,C,Subretinal fluid,other_known,1
+acetazolamide,C,Dermatomyositis,other_known,1
+acetazolamide,C,Inner ear disorder,other_known,1
+acetazolamide,C,Hyperphosphataemia,other_known,1
+acetazolamide,C,Ocular cancer metastatic,other_known,1
+acetazolamide,C,Central serous chorioretinopathy,other_known,1
+acetazolamide,C,Urine output decreased,other_known,1
+acetazolamide,C,Blood cholesterol,other_known,1
+acetazolamide,C,Conjunctival haemorrhage,other_known,1
+acetazolamide,C,Autism spectrum disorder,other_known,1
+acetazolamide,C,Tumour lysis syndrome,other_known,1
+acetazolamide,C,Adverse drug reaction,other_known,1
+acetazolamide,C,Retinal vein occlusion,other_known,1
+acetazolamide,C,Autoimmune retinopathy,other_known,1
+acetazolamide,C,Seizure prophylaxis,other_known,1
+acetazolamide,C,Calcium metabolism disorder,other_known,1
+acetazolamide,C,Hemiplegic migraine,other_known,1
+acetazolamide,C,Trigeminal neuralgia,other_known,1
+acetazolamide,C,Exophthalmos,other_known,1
+acetazolamide,C,Corneal disorder,other_known,1
+acetazolamide,C,Pulmonary tuberculosis,other_known,1
+acetazolamide,C,Conjunctival hyperaemia,other_known,1
+acetazolamide,C,Retinal degeneration,other_known,1
+acetazolamide,C,Product used for unknown indication,unknown,1675
+acetazolamide,C,Drug use for unknown indication,unknown,3
+acetazolamide,I,Ocular hypertension,glaucoma,5
+acetazolamide,I,Glaucoma,glaucoma,3
+acetazolamide,I,Intraocular pressure increased,glaucoma,2
+acetazolamide,I,Open angle glaucoma,glaucoma,2
+acetazolamide,I,Idiopathic intracranial hypertension,iih,2
+acetazolamide,I,Cardiac failure,other_known,9
+acetazolamide,I,Hypercapnia,other_known,6
+acetazolamide,I,Oedema,other_known,5
+acetazolamide,I,Alkalosis,other_known,4
+acetazolamide,I,Intracranial pressure increased,other_known,2
+acetazolamide,I,Fluid overload,other_known,2
+acetazolamide,I,Urine alkalinisation therapy,other_known,1
+acetazolamide,I,Restless legs syndrome,other_known,1
+acetazolamide,I,Optic nerve compression,other_known,1
+acetazolamide,I,CSF volume increased,other_known,1
+acetazolamide,I,Ocular retrobulbar haemorrhage,other_known,1
+acetazolamide,I,Prophylaxis,other_known,1
+acetazolamide,I,Cardiac failure congestive,other_known,1
+acetazolamide,I,Catamenial epilepsy,other_known,1
+acetazolamide,I,Cardiac failure acute,other_known,1
+acetazolamide,I,Product used for unknown indication,unknown,9
+acetazolamide,PS,Hypobarism,altitude,56
+acetazolamide,PS,Mountain sickness acute,altitude,4
+acetazolamide,PS,HIGH ALTITUDE ILLNESS,altitude,1
+acetazolamide,PS,Glaucoma,glaucoma,104
+acetazolamide,PS,Intraocular pressure increased,glaucoma,84
+acetazolamide,PS,Open angle glaucoma,glaucoma,36
+acetazolamide,PS,Ocular hypertension,glaucoma,17
+acetazolamide,PS,Angle closure glaucoma,glaucoma,17
+acetazolamide,PS,Malignant glaucoma,glaucoma,3
+acetazolamide,PS,GLAUCOMA,glaucoma,1
+acetazolamide,PS,Developmental glaucoma,glaucoma,1
+acetazolamide,PS,Pigmentary glaucoma,glaucoma,1
+acetazolamide,PS,Idiopathic intracranial hypertension,iih,263
+acetazolamide,PS,Benign intracranial hypertension,iih,15
+acetazolamide,PS,Intracranial pressure increased,other_known,111
+acetazolamide,PS,Prophylaxis,other_known,34
+acetazolamide,PS,Headache,other_known,29
+acetazolamide,PS,Papilloedema,other_known,28
+acetazolamide,PS,Intraocular pressure test,other_known,21
+acetazolamide,PS,Epilepsy,other_known,18
+acetazolamide,PS,Hereditary ataxia,other_known,18
+acetazolamide,PS,Cystoid macular oedema,other_known,17
+acetazolamide,PS,Familial periodic paralysis,other_known,17
+acetazolamide,PS,Metabolic alkalosis,other_known,15
+acetazolamide,PS,Cataract operation,other_known,14
+acetazolamide,PS,Cerebrospinal fluid leakage,other_known,12
+acetazolamide,PS,Renal vein compression,other_known,12
+acetazolamide,PS,Migraine,other_known,9
+acetazolamide,PS,Paralysis,other_known,7
+acetazolamide,PS,Osteo-meningeal breaches,other_known,7
+acetazolamide,PS,Iridocyclitis,other_known,7
+acetazolamide,PS,Seizure,other_known,6
+acetazolamide,PS,Alkalosis,other_known,5
+acetazolamide,PS,Status epilepticus,other_known,5
+acetazolamide,PS,Cardiac failure,other_known,5
+acetazolamide,PS,Respiratory failure,other_known,5
+acetazolamide,PS,Drug provocation test,other_known,5
+acetazolamide,PS,Dyskinesia,other_known,5
+acetazolamide,PS,Retinoschisis,other_known,5
+acetazolamide,PS,Hydrocephalus,other_known,5
+acetazolamide,PS,Central serous chorioretinopathy,other_known,5
+acetazolamide,PS,Preoperative care,other_known,4
+acetazolamide,PS,Neoplasm,other_known,4
+acetazolamide,PS,Normal pressure hydrocephalus,other_known,4
+acetazolamide,PS,Mass,other_known,4
+acetazolamide,PS,Urine alkalinisation therapy,other_known,4
+acetazolamide,PS,Hyperphosphataemia,other_known,4
+acetazolamide,PS,Vision blurred,other_known,4
+acetazolamide,PS,Eye disorder,other_known,3
+acetazolamide,PS,Intraocular pressure test abnormal,other_known,3
+acetazolamide,PS,Dizziness,other_known,3
+acetazolamide,PS,Cataract,other_known,3
+acetazolamide,PS,Vertigo,other_known,3
+acetazolamide,PS,Chronic obstructive pulmonary disease,other_known,3
+acetazolamide,PS,Acute respiratory failure,other_known,3
+acetazolamide,PS,Dyspnoea,other_known,3
+acetazolamide,PS,Nervous system disorder,other_known,3
+acetazolamide,PS,Posterior capsule opacification,other_known,3
+acetazolamide,PS,Hypertension,other_known,3
+acetazolamide,PS,Drug therapy,other_known,3
+acetazolamide,PS,Ophthalmic herpes simplex,other_known,3
+acetazolamide,PS,Fluid retention,other_known,2
+acetazolamide,PS,Sleep apnoea syndrome,other_known,2
+acetazolamide,PS,Vitrectomy,other_known,2
+acetazolamide,PS,Hypermetropia,other_known,2
+acetazolamide,PS,Suicide attempt,other_known,2
+acetazolamide,PS,Investigation,other_known,2
+acetazolamide,PS,Urine output decreased,other_known,2
+acetazolamide,PS,Diuretic therapy,other_known,2
+acetazolamide,PS,Meningioma,other_known,2
+acetazolamide,PS,Nephrogenic diabetes insipidus,other_known,2
+acetazolamide,PS,Hypochloraemia,other_known,2
+acetazolamide,PS,Moyamoya disease,other_known,2
+acetazolamide,PS,New daily persistent headache,other_known,2
+acetazolamide,PS,Hypoxia,other_known,2
+acetazolamide,PS,Antibiotic therapy,other_known,2
+acetazolamide,PS,Eye pain,other_known,2
+acetazolamide,PS,Hypercalcaemia,other_known,2
+acetazolamide,PS,Seizure prophylaxis,other_known,2
+acetazolamide,PS,Hypervolaemia,other_known,2
+acetazolamide,PS,Gaze palsy,other_known,2
+acetazolamide,PS,Herpes ophthalmic,other_known,2
+acetazolamide,PS,Iris transillumination defect,other_known,2
+acetazolamide,PS,Ataxia,other_known,2
+acetazolamide,PS,Neurocysticercosis,other_known,2
+acetazolamide,PS,Head injury,other_known,1
+acetazolamide,PS,Respiratory disorder,other_known,1
+acetazolamide,PS,Deafness,other_known,1
+acetazolamide,PS,Psychomotor seizures,other_known,1
+acetazolamide,PS,Pulmonary hypertension,other_known,1
+acetazolamide,PS,Intraocular lens implant,other_known,1
+acetazolamide,PS,Aura,other_known,1
+acetazolamide,PS,Glycogen storage disease type IV,other_known,1
+acetazolamide,PS,Premedication,other_known,1
+acetazolamide,PS,Transplant failure,other_known,1
+acetazolamide,PS,Inner ear disorder,other_known,1
+acetazolamide,PS,Pyrexia,other_known,1
+acetazolamide,PS,Eye laser surgery,other_known,1
+acetazolamide,PS,Diabetic ketoacidosis,other_known,1
+acetazolamide,PS,CSF pressure,other_known,1
+acetazolamide,PS,Cardiac failure congestive,other_known,1
+acetazolamide,PS,Pseudopapilloedema,other_known,1
+acetazolamide,PS,Rebound effect,other_known,1
+acetazolamide,PS,Intraocular pressure decreased,other_known,1
+acetazolamide,PS,Urine output increased,other_known,1
+acetazolamide,PS,Single photon emission computerised tomogram,other_known,1
+acetazolamide,PS,Intraoperative care,other_known,1
+acetazolamide,PS,Vitreous injury,other_known,1
+acetazolamide,PS,Severe myoclonic epilepsy of infancy,other_known,1
+acetazolamide,PS,Retinal oedema,other_known,1
+acetazolamide,PS,Procedural vomiting,other_known,1
+acetazolamide,PS,Overdose,other_known,1
+acetazolamide,PS,Spinocerebellar ataxia,other_known,1
+acetazolamide,PS,Prostatitis,other_known,1
+acetazolamide,PS,Endolymphatic hydrops,other_known,1
+acetazolamide,PS,Weight loss diet,other_known,1
+acetazolamide,PS,Cluster headache,other_known,1
+acetazolamide,PS,Myoclonic epilepsy,other_known,1
+acetazolamide,PS,Flat anterior chamber of eye,other_known,1
+acetazolamide,PS,CSF volume increased,other_known,1
+acetazolamide,PS,Primary cough headache,other_known,1
+acetazolamide,PS,Serratia infection,other_known,1
+acetazolamide,PS,Cholangiogram,other_known,1
+acetazolamide,PS,Central nervous system function test abnormal,other_known,1
+acetazolamide,PS,Meniere's disease,other_known,1
+acetazolamide,PS,Postoperative care,other_known,1
+acetazolamide,PS,Cycloplegia,other_known,1
+acetazolamide,PS,Brain oedema,other_known,1
+acetazolamide,PS,Partial seizures,other_known,1
+acetazolamide,PS,Oliguria,other_known,1
+acetazolamide,PS,Mental status changes,other_known,1
+acetazolamide,PS,Ocular discomfort,other_known,1
+acetazolamide,PS,Vascular test,other_known,1
+acetazolamide,PS,Central nervous system function test,other_known,1
+acetazolamide,PS,Blood potassium decreased,other_known,1
+acetazolamide,PS,Macular hole,other_known,1
+acetazolamide,PS,Atonic seizures,other_known,1
+acetazolamide,PS,Retinitis pigmentosa,other_known,1
+acetazolamide,PS,Vasculitis,other_known,1
+acetazolamide,PS,Dystonia,other_known,1
+acetazolamide,PS,Visual impairment,other_known,1
+acetazolamide,PS,Nystagmus,other_known,1
+acetazolamide,PS,Pseudohypoparathyroidism,other_known,1
+acetazolamide,PS,Developmental delay,other_known,1
+acetazolamide,PS,Breath holding,other_known,1
+acetazolamide,PS,Optic neuropathy,other_known,1
+acetazolamide,PS,Head discomfort,other_known,1
+acetazolamide,PS,Dystonic tremor,other_known,1
+acetazolamide,PS,Retinal degeneration,other_known,1
+acetazolamide,PS,Noonan syndrome,other_known,1
+acetazolamide,PS,Visual acuity reduced,other_known,1
+acetazolamide,PS,Resuscitation,other_known,1
+acetazolamide,PS,Congenital myasthenic syndrome,other_known,1
+acetazolamide,PS,Face injury,other_known,1
+acetazolamide,PS,Hyperhomocysteinaemia,other_known,1
+acetazolamide,PS,Specialist consultation,other_known,1
+acetazolamide,PS,VIth nerve paralysis,other_known,1
+acetazolamide,PS,Retinoschisis congenital,other_known,1
+acetazolamide,PS,Lens extraction,other_known,1
+acetazolamide,PS,Antiinflammatory therapy,other_known,1
+acetazolamide,PS,Retinal vein occlusion,other_known,1
+acetazolamide,PS,Anterior chamber inflammation,other_known,1
+acetazolamide,PS,Cryptococcal meningoencephalitis,other_known,1
+acetazolamide,PS,Haemorrhage,other_known,1
+acetazolamide,PS,Nephrotic syndrome,other_known,1
+acetazolamide,PS,Choroidal effusion,other_known,1
+acetazolamide,PS,Hypophosphatasia,other_known,1
+acetazolamide,PS,Retinal detachment,other_known,1
+acetazolamide,PS,Serous retinal detachment,other_known,1
+acetazolamide,PS,Systemic lupus erythematosus,other_known,1
+acetazolamide,PS,Diabetic eye disease,other_known,1
+acetazolamide,PS,Retinopathy,other_known,1
+acetazolamide,PS,Corneal oedema,other_known,1
+acetazolamide,PS,Lumbar spinal drainage complication,other_known,1
+acetazolamide,PS,Crohn's disease,other_known,1
+acetazolamide,PS,CSF pressure increased,other_known,1
+acetazolamide,PS,Stenosis,other_known,1
+acetazolamide,PS,Hereditary choroidal dystrophy,other_known,1
+acetazolamide,PS,Orbital oedema,other_known,1
+acetazolamide,PS,Ocular ischaemic syndrome,other_known,1
+acetazolamide,PS,Hyponatraemia,other_known,1
+acetazolamide,PS,Hypnic headache,other_known,1
+acetazolamide,PS,Blood pressure measurement,other_known,1
+acetazolamide,PS,Drug eruption,other_known,1
+acetazolamide,PS,Central sleep apnoea syndrome,other_known,1
+acetazolamide,PS,Choroidal neovascularisation,other_known,1
+acetazolamide,PS,Orthostatic tremor,other_known,1
+acetazolamide,PS,CSF test abnormal,other_known,1
+acetazolamide,PS,Macular cyst,other_known,1
+acetazolamide,PS,Pseudophakia,other_known,1
+acetazolamide,PS,Calcinosis,other_known,1
+acetazolamide,PS,Acute promyelocytic leukaemia,other_known,1
+acetazolamide,PS,Cerebrovascular stenosis,other_known,1
+acetazolamide,PS,Meningitis aseptic,other_known,1
+acetazolamide,PS,Respiratory alkalosis,other_known,1
+acetazolamide,PS,Catamenial epilepsy,other_known,1
+acetazolamide,PS,Arrhythmia prophylaxis,other_known,1
+acetazolamide,PS,Ocular retrobulbar haemorrhage,other_known,1
+acetazolamide,PS,Carotid artery stenosis,other_known,1
+acetazolamide,PS,Product used for unknown indication,unknown,143
+acetazolamide,SS,Mountain sickness acute,altitude,2
+acetazolamide,SS,Hypobarism,altitude,2
+acetazolamide,SS,Glaucoma,glaucoma,122
+acetazolamide,SS,Intraocular pressure increased,glaucoma,85
+acetazolamide,SS,Ocular hypertension,glaucoma,29
+acetazolamide,SS,Open angle glaucoma,glaucoma,28
+acetazolamide,SS,Angle closure glaucoma,glaucoma,24
+acetazolamide,SS,INTRAOCULAR PRESSURE INCREASED,glaucoma,3
+acetazolamide,SS,Glaucoma surgery,glaucoma,3
+acetazolamide,SS,Developmental glaucoma,glaucoma,2
+acetazolamide,SS,GLAUCOMA,glaucoma,1
+acetazolamide,SS,Exfoliation glaucoma,glaucoma,1
+acetazolamide,SS,Glaucoma drug therapy,glaucoma,1
+acetazolamide,SS,Glaucomatocyclitic crises,glaucoma,1
+acetazolamide,SS,Pigmentary glaucoma,glaucoma,1
+acetazolamide,SS,Idiopathic intracranial hypertension,iih,69
+acetazolamide,SS,Benign intracranial hypertension,iih,7
+acetazolamide,SS,Intracranial pressure increased,other_known,70
+acetazolamide,SS,Seizure,other_known,59
+acetazolamide,SS,Epilepsy,other_known,41
+acetazolamide,SS,Headache,other_known,37
+acetazolamide,SS,Metabolic alkalosis,other_known,31
+acetazolamide,SS,Papilloedema,other_known,20
+acetazolamide,SS,Generalised tonic-clonic seizure,other_known,15
+acetazolamide,SS,Hypercapnia,other_known,15
+acetazolamide,SS,CSF pressure increased,other_known,15
+acetazolamide,SS,Alkalosis,other_known,14
+acetazolamide,SS,Myoclonic epilepsy,other_known,14
+acetazolamide,SS,Cystoid macular oedema,other_known,13
+acetazolamide,SS,Hydrocephalus,other_known,13
+acetazolamide,SS,Diuretic therapy,other_known,12
+acetazolamide,SS,Petit mal epilepsy,other_known,12
+acetazolamide,SS,Prophylaxis,other_known,11
+acetazolamide,SS,Partial seizures,other_known,10
+acetazolamide,SS,Calcinosis,other_known,10
+acetazolamide,SS,Cardiac failure,other_known,9
+acetazolamide,SS,Dizziness,other_known,9
+acetazolamide,SS,Ataxia,other_known,9
+acetazolamide,SS,Intraocular pressure test abnormal,other_known,8
+acetazolamide,SS,Retinitis pigmentosa,other_known,8
+acetazolamide,SS,Status epilepticus,other_known,8
+acetazolamide,SS,Dystonic tremor,other_known,8
+acetazolamide,SS,Foetal exposure during pregnancy,other_known,6
+acetazolamide,SS,Cataract operation,other_known,6
+acetazolamide,SS,Cataract,other_known,6
+acetazolamide,SS,Dyskinesia,other_known,6
+acetazolamide,SS,Keratitis,other_known,6
+acetazolamide,SS,Venous stenosis,other_known,6
+acetazolamide,SS,Central serous chorioretinopathy,other_known,6
+acetazolamide,SS,Oedema,other_known,5
+acetazolamide,SS,Hypertension,other_known,5
+acetazolamide,SS,Migraine,other_known,5
+acetazolamide,SS,Brain oedema,other_known,5
+acetazolamide,SS,Paralysis,other_known,5
+acetazolamide,SS,Fluid overload,other_known,5
+acetazolamide,SS,Hyperphosphataemia,other_known,5
+acetazolamide,SS,Trigeminal neuralgia,other_known,5
+acetazolamide,SS,Cardiac failure congestive,other_known,4
+acetazolamide,SS,Pulmonary hypertension,other_known,4
+acetazolamide,SS,Myocardial infarction,other_known,4
+acetazolamide,SS,Pyrexia,other_known,4
+acetazolamide,SS,Intraocular pressure decreased,other_known,4
+acetazolamide,SS,Lennox-Gastaut syndrome,other_known,4
+acetazolamide,SS,Ulcerative keratitis,other_known,4
+acetazolamide,SS,Pseudomonas infection,other_known,4
+acetazolamide,SS,Serratia infection,other_known,4
+acetazolamide,SS,Intraocular pressure test,other_known,4
+acetazolamide,SS,Dyspnoea,other_known,3
+acetazolamide,SS,Temporal lobe epilepsy,other_known,3
+acetazolamide,SS,Deafness,other_known,3
+acetazolamide,SS,Uveitis,other_known,3
+acetazolamide,SS,Eye disorder,other_known,3
+acetazolamide,SS,Acute respiratory failure,other_known,3
+acetazolamide,SS,Respiratory failure,other_known,3
+acetazolamide,SS,Myotonia,other_known,3
+acetazolamide,SS,Migraine prophylaxis,other_known,3
+acetazolamide,SS,Dystonia,other_known,3
+acetazolamide,SS,COVID-19,other_known,3
+acetazolamide,SS,Haemorrhage,other_known,3
+acetazolamide,SS,Febrile infection-related epilepsy syndrome,other_known,3
+acetazolamide,SS,Squamous cell carcinoma,other_known,3
+acetazolamide,SS,Reduction of increased intracranial pressure,other_known,3
+acetazolamide,SS,Hereditary ataxia,other_known,3
+acetazolamide,SS,Arrhythmia prophylaxis,other_known,3
+acetazolamide,SS,Sleep apnoea syndrome,other_known,2
+acetazolamide,SS,Frontal lobe epilepsy,other_known,2
+acetazolamide,SS,Postoperative care,other_known,2
+acetazolamide,SS,Tinnitus,other_known,2
+acetazolamide,SS,Retinopathy,other_known,2
+acetazolamide,SS,Obesity,other_known,2
+acetazolamide,SS,Hyperkinesia,other_known,2
+acetazolamide,SS,Hemiplegic migraine,other_known,2
+acetazolamide,SS,Chronic obstructive pulmonary disease,other_known,2
+acetazolamide,SS,Clonic convulsion,other_known,2
+acetazolamide,SS,Juvenile idiopathic arthritis,other_known,2
+acetazolamide,SS,Toxicity to various agents,other_known,2
+acetazolamide,SS,Familial periodic paralysis,other_known,2
+acetazolamide,SS,Choroidal effusion,other_known,2
+acetazolamide,SS,Breath holding,other_known,2
+acetazolamide,SS,Gait disturbance,other_known,2
+acetazolamide,SS,Developmental delay,other_known,2
+acetazolamide,SS,Autoimmune disorder,other_known,2
+acetazolamide,SS,New onset refractory status epilepticus,other_known,2
+acetazolamide,SS,COVID-19 pneumonia,other_known,2
+acetazolamide,SS,Chemotherapy side effect prophylaxis,other_known,2
+acetazolamide,SS,Hypervolaemia,other_known,2
+acetazolamide,SS,Cryptococcal meningoencephalitis,other_known,2
+acetazolamide,SS,CSF pressure,other_known,2
+acetazolamide,SS,Infantile spasms,other_known,2
+acetazolamide,SS,Tonic convulsion,other_known,2
+acetazolamide,SS,Ear pain,other_known,2
+acetazolamide,SS,Head discomfort,other_known,2
+acetazolamide,SS,Ear discomfort,other_known,2
+acetazolamide,SS,Visual snow syndrome,other_known,2
+acetazolamide,SS,Urine alkalinisation therapy,other_known,2
+acetazolamide,SS,Juvenile myoclonic epilepsy,other_known,2
+acetazolamide,SS,Diplopia,other_known,2
+acetazolamide,SS,Drug exposure in utero,other_known,1
+acetazolamide,SS,Pulmonary oedema,other_known,1
+acetazolamide,SS,Endocrine hypertension,other_known,1
+acetazolamide,SS,Mass,other_known,1
+acetazolamide,SS,Convulsion,other_known,1
+acetazolamide,SS,Sexual abuse,other_known,1
+acetazolamide,SS,Weaning failure,other_known,1
+acetazolamide,SS,Spinocerebellar ataxia,other_known,1
+acetazolamide,SS,Retinopathy of prematurity,other_known,1
+acetazolamide,SS,Polyuria,other_known,1
+acetazolamide,SS,Cluster headache,other_known,1
+acetazolamide,SS,Mood swings,other_known,1
+acetazolamide,SS,Post procedural complication,other_known,1
+acetazolamide,SS,Hypertonia,other_known,1
+acetazolamide,SS,Eye operation,other_known,1
+acetazolamide,SS,Carbon dioxide increased,other_known,1
+acetazolamide,SS,Normal pressure hydrocephalus,other_known,1
+acetazolamide,SS,Visual impairment,other_known,1
+acetazolamide,SS,Iridocorneal endothelial syndrome,other_known,1
+acetazolamide,SS,Ear disorder,other_known,1
+acetazolamide,SS,Anterior chamber disorder,other_known,1
+acetazolamide,SS,Tuberculosis,other_known,1
+acetazolamide,SS,Sedation,other_known,1
+acetazolamide,SS,Intraoperative care,other_known,1
+acetazolamide,SS,Acoustic neuroma,other_known,1
+acetazolamide,SS,Choroidal haemorrhage,other_known,1
+acetazolamide,SS,Neuromyotonia,other_known,1
+acetazolamide,SS,Chronic inflammatory demyelinating polyradiculoneuropathy,other_known,1
+acetazolamide,SS,Visual field defect,other_known,1
+acetazolamide,SS,Ophthalmic herpes zoster,other_known,1
+acetazolamide,SS,Osteosarcoma,other_known,1
+acetazolamide,SS,Lung neoplasm,other_known,1
+acetazolamide,SS,Ocular discomfort,other_known,1
+acetazolamide,SS,Fluid retention,other_known,1
+acetazolamide,SS,Atonic seizures,other_known,1
+acetazolamide,SS,Cerebral venous thrombosis,other_known,1
+acetazolamide,SS,Prostatitis,other_known,1
+acetazolamide,SS,Loss of consciousness,other_known,1
+acetazolamide,SS,Tremor,other_known,1
+acetazolamide,SS,Mental impairment,other_known,1
+acetazolamide,SS,Macular fibrosis,other_known,1
+acetazolamide,SS,Corneal oedema,other_known,1
+acetazolamide,SS,Preoperative care,other_known,1
+acetazolamide,SS,Macular oedema,other_known,1
+acetazolamide,SS,Suspected suicide,other_known,1
+acetazolamide,SS,Suicide attempt,other_known,1
+acetazolamide,SS,Cerebrospinal fluid drainage,other_known,1
+acetazolamide,SS,Anaesthesia,other_known,1
+acetazolamide,SS,Restless legs syndrome,other_known,1
+acetazolamide,SS,Retinitis viral,other_known,1
+acetazolamide,SS,Weight decreased,other_known,1
+acetazolamide,SS,Cytomegalovirus chorioretinitis,other_known,1
+acetazolamide,SS,Meningitis aseptic,other_known,1
+acetazolamide,SS,Blood potassium decreased,other_known,1
+acetazolamide,SS,Epilepsy with myoclonic-atonic seizures,other_known,1
+acetazolamide,SS,Vertigo CNS origin,other_known,1
+acetazolamide,SS,Cardiomegaly,other_known,1
+acetazolamide,SS,Rheumatoid meningitis,other_known,1
+acetazolamide,SS,Facial spasm,other_known,1
+acetazolamide,SS,Symptomatic treatment,other_known,1
+acetazolamide,SS,Systemic lupus erythematosus,other_known,1
+acetazolamide,SS,Diabetic nephropathy,other_known,1
+acetazolamide,SS,Cerebellar ataxia,other_known,1
+acetazolamide,SS,Drug therapy,other_known,1
+acetazolamide,SS,Viral keratouveitis,other_known,1
+acetazolamide,SS,Severe myoclonic epilepsy of infancy,other_known,1
+acetazolamide,SS,Injury,other_known,1
+acetazolamide,SS,Eye pain,other_known,1
+acetazolamide,SS,Asthmatic crisis,other_known,1
+acetazolamide,SS,Pneumonia,other_known,1
+acetazolamide,SS,Multiple injuries,other_known,1
+acetazolamide,SS,Abdominal discomfort,other_known,1
+acetazolamide,SS,Obstructive sleep apnoea syndrome,other_known,1
+acetazolamide,SS,Renal vein compression,other_known,1
+acetazolamide,SS,CSF volume increased,other_known,1
+acetazolamide,SS,Optic perineuritis,other_known,1
+acetazolamide,SS,Retinal detachment,other_known,1
+acetazolamide,SS,Retinoschisis,other_known,1
+acetazolamide,SS,Dural arteriovenous fistula,other_known,1
+acetazolamide,SS,May-Thurner syndrome,other_known,1
+acetazolamide,SS,Respiratory alkalosis,other_known,1
+acetazolamide,SS,Evidence based treatment,other_known,1
+acetazolamide,SS,Ventriculo-peritoneal shunt,other_known,1
+acetazolamide,SS,Keratic precipitates,other_known,1
+acetazolamide,SS,Hiccups,other_known,1
+acetazolamide,SS,Arteriovenous fistula,other_known,1
+acetazolamide,SS,Ophthalmic herpes simplex,other_known,1
+acetazolamide,SS,New daily persistent headache,other_known,1
+acetazolamide,SS,Gene mutation,other_known,1
+acetazolamide,SS,Parophthalmia,other_known,1
+acetazolamide,SS,Generalised oedema,other_known,1
+acetazolamide,SS,Hypocalcaemia,other_known,1
+acetazolamide,SS,Medication error,other_known,1
+acetazolamide,SS,Spinal cord infarction,other_known,1
+acetazolamide,SS,Embolism,other_known,1
+acetazolamide,SS,Episcleritis,other_known,1
+acetazolamide,SS,Ocular cancer metastatic,other_known,1
+acetazolamide,SS,Retinal oedema,other_known,1
+acetazolamide,SS,Vomiting,other_known,1
+acetazolamide,SS,Pulmonary arterial hypertension,other_known,1
+acetazolamide,SS,Eye infection toxoplasmal,other_known,1
+acetazolamide,SS,Cerebrospinal fluid leakage,other_known,1
+acetazolamide,SS,Sensorimotor disorder,other_known,1
+acetazolamide,SS,Clumsiness,other_known,1
+acetazolamide,SS,Iris transillumination defect,other_known,1
+acetazolamide,SS,Pseudophakia,other_known,1
+acetazolamide,SS,Diabetes mellitus,other_known,1
+acetazolamide,SS,Neurocysticercosis,other_known,1
+acetazolamide,SS,Hyperphosphaturia,other_known,1
+acetazolamide,SS,Jeavons syndrome,other_known,1
+acetazolamide,SS,Central sleep apnoea syndrome,other_known,1
+acetazolamide,SS,Nervous system disorder,other_known,1
+acetazolamide,SS,Scleritis,other_known,1
+acetazolamide,SS,Pain,other_known,1
+acetazolamide,SS,Product used for unknown indication,unknown,439

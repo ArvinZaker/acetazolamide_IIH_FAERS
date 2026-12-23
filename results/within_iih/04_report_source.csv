@@ -1,0 +1,7 @@
+group,literature,reports,composite,percent,metabolic
+acetazolamide_IIH,FALSE,98,26,26.530612244898,13
+acetazolamide_glaucoma,TRUE,150,12,8,18
+topiramate_IIH,FALSE,59,5,8.47457627118644,1
+acetazolamide_glaucoma,FALSE,113,39,34.5132743362832,15
+topiramate_IIH,TRUE,29,0,0,3
+acetazolamide_IIH,TRUE,180,5,2.77777777777778,34
